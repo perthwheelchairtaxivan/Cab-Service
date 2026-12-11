@@ -131,7 +131,7 @@ const businessSchema = {
         longitude: SITE_CONFIG.baseLocation.longitude,
       },
       areaServed: [
-        { "@type": "City", name: "Perth", "@id": "https://en.wikipedia.org/wiki/Perth" },
+        { "@type": "City", name: "Perth, Western Australia", "@id": "https://en.wikipedia.org/wiki/Perth" },
         { "@type": "AdministrativeArea", name: "Girrawheen" },
         { "@type": "AdministrativeArea", name: "Joondalup" },
         { "@type": "AdministrativeArea", name: "Fremantle" },

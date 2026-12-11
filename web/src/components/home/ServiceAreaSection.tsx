@@ -24,7 +24,7 @@ const ServiceAreaMapClient = dynamic(
 );
 
 export const KEY_SUBURBS = [
-  { slug: "girrawheen", name: "Girrawheen", tag: "Dispatch Base (North Metro)", distance: "0 km" },
+  { slug: "girrawheen", name: "Girrawheen", tag: "North Metro Suburbs", distance: "North Metro" },
   { slug: "joondalup", name: "Joondalup", tag: "Joondalup Health Campus", distance: "14 km" },
   { slug: "nedlands", name: "Nedlands", tag: "Sir Charles Gairdner / PCH", distance: "18 km" },
   { slug: "perth-cbd", name: "Perth CBD", tag: "Royal Perth Hospital / Central", distance: "15 km" },
@@ -52,13 +52,13 @@ export default function ServiceAreaSection() {
       <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
         <SlideUp>
           <span className="text-xs font-black text-amber-400 uppercase tracking-[0.2em] mb-2 sm:mb-3 block">
-            Girrawheen Base &amp; 20 km Metro Radius
+            Greater Perth Metro Coverage
           </span>
           <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black text-white uppercase tracking-tight mb-2 sm:mb-3">
             Perth Wheelchair Taxi Service Areas
           </h2>
           <p className="text-zinc-400 text-xs sm:text-sm font-medium">
-            Based in Girrawheen WA 6064, we provide 24/7 accessible wheelchair vans and 10-seater maxi cabs across Perth and surrounding destinations.
+            We provide 24/7 accessible wheelchair vans and 10-seater maxi cabs across Greater Perth and surrounding destinations.
           </p>
         </SlideUp>
       </div>
@@ -74,7 +74,7 @@ export default function ServiceAreaSection() {
               Interactive Metropolitan Route Map
             </h3>
             <p className="text-xs sm:text-sm text-zinc-400 max-w-xl mb-6">
-              View our primary 20 km dispatch zone centred on Girrawheen, covering northern corridors, airport transfer links, and hospital transfer routes.
+              View our metropolitan Perth service zone covering northern corridors, coastal hubs, airport transfer links, and hospital transfer routes.
             </p>
             <button
               type="button"

@@ -7,16 +7,18 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { SITE_URL, SITE_CONFIG, CONFIG_FLAGS } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "How to Use PTSS for Wheelchair Taxis in WA (Formerly TUSS) | Guide",
+  title: {
+    absolute: "PTSS & TUSS Wheelchair Taxi Perth | WA Guide",
+  },
   description:
-    "Official Western Australia Passenger Transport Subsidy Scheme (PTSS) guide. Learn about the 1 October 2025 transition from TUSS vouchers to PTSS smartcards, 50% and 75% subsidy caps, and booking accessible taxis.",
+    "Learn what WA PTSS is, how it replaced paper TUSS vouchers, and how to book a wheelchair taxi in Perth, Western Australia.",
   alternates: {
     canonical: `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa`,
   },
   openGraph: {
-    title: "How to Use PTSS for Wheelchair Taxis in WA (Formerly TUSS) | Guide",
+    title: "PTSS & TUSS Wheelchair Taxi Perth | WA Guide",
     description:
-      "Understand the WA PTSS smartcard: 1 October 2025 transition from paper TUSS vouchers, 50% (up to $25) and 75% (up to $35) subsidy rates, and booking wheelchair maxi taxis in Perth.",
+      "Learn what WA PTSS is, how it replaced paper TUSS vouchers, and how to book a wheelchair taxi in Perth, Western Australia.",
     url: `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa`,
     type: "article",
     siteName: SITE_CONFIG.name,
@@ -31,6 +33,22 @@ export const metadata: Metadata = {
     ],
   },
 };
+
+// TODO: Confirm and document exact PTSS card payment/terminal process and whether any legacy TUSS transition rules still apply.
+const ptssFAQs = [
+  {
+    q: "What is PTSS in Western Australia?",
+    a: "The Passenger Transport Subsidy Scheme (PTSS) is the Western Australian scheme that replaced paper TUSS vouchers for eligible passengers.",
+  },
+  {
+    q: "How do I use PTSS with Perth Wheelchair Taxi Van?",
+    a: "Call or WhatsApp us to confirm how your trip will be booked.",
+  },
+  {
+    q: "Do old paper TUSS vouchers still work?",
+    a: "No. Paper TUSS vouchers have been replaced by the WA PTSS smartcard.",
+  },
+];
 
 const articleSchema = {
   "@context": "https://schema.org",
@@ -67,6 +85,18 @@ const articleSchema = {
           item: `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa`,
         },
       ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa#faq`,
+      mainEntity: ptssFAQs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
     },
   ],
 };
@@ -105,7 +135,16 @@ export default function HowToUsePTSSPage() {
 
           <div className="p-5 sm:p-6 bg-zinc-950 border-2 border-emerald-500/40 rounded-2xl mb-4">
             <p className="text-sm sm:text-base text-zinc-200 leading-relaxed font-normal">
-              <strong>Crucial Policy Update:</strong> Per the Western Australia Department of Transport (DoT), paper <strong>Taxi User Subsidy Scheme (TUSS) vouchers can no longer be used in taxis from 1 October 2025</strong>. All participants transition to an electronic <strong>Passenger Transport Subsidy Scheme (PTSS) smartcard</strong>. Eligible travellers receive either a 50% standard subsidy (capped at $25 per trip) or a 75% wheelchair subsidy (capped at $35 per trip in an authorized wheelchair-accessible taxi).
+              The Passenger Transport Subsidy Scheme (PTSS) is the Western Australian scheme that provides subsidised taxi travel for eligible residents. It replaced paper Taxi User Subsidy Scheme (TUSS) vouchers with an electronic smartcard. You can view official scheme details at{" "}
+              <a
+                href="https://transport.wa.gov.au/ptss"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-amber-400 underline underline-offset-4 hover:text-amber-300"
+              >
+                transport.wa.gov.au/ptss
+              </a>
+              .
             </p>
           </div>
         </SlideUp>
@@ -201,14 +240,40 @@ export default function HowToUsePTSSPage() {
             For questions regarding scheme eligibility, card issuance, or lost cards, visit the official Department of Transport resource:
           </p>
           <a
-            href="https://www.transport.wa.gov.au/taxis-on-demand-transport/passenger-transport-subsidy-scheme-ptss.asp"
+            href="https://transport.wa.gov.au/ptss"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-xs text-emerald-400 hover:text-emerald-300 font-bold underline underline-offset-4"
           >
-            <span>transport.wa.gov.au — Passenger Transport Subsidy Scheme (PTSS)</span>
+            <span>transport.wa.gov.au/ptss — Passenger Transport Subsidy Scheme (PTSS)</span>
             <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
           </a>
+        </div>
+
+        {/* PTSS FAQs */}
+        <div className="space-y-4">
+          <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight">
+            PTSS &amp; TUSS Frequently Asked Questions
+          </h2>
+          {ptssFAQs.map((faq) => (
+            <div key={faq.q} className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
+              <h3 className="text-sm font-bold text-white mb-1.5">{faq.q}</h3>
+              <p className="text-xs text-zinc-300 leading-relaxed">{faq.a}</p>
+            </div>
+          ))}
+        </div>
+
+        {/* Related Services Links */}
+        <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl flex flex-wrap gap-4 text-xs font-bold">
+          <Link href="/services/medical-ndis-transport" className="text-amber-400 hover:text-amber-300 underline underline-offset-4">
+            NDIS &amp; Medical Transport in Perth
+          </Link>
+          <Link href="/services/wheelchair-accessible-taxi" className="text-amber-400 hover:text-amber-300 underline underline-offset-4">
+            Wheelchair Accessible Taxi Service
+          </Link>
+          <Link href="/enquire" className="text-amber-400 hover:text-amber-300 underline underline-offset-4">
+            Book or Enquire Online
+          </Link>
         </div>
 
         {/* Booking CTA with Configurable Toggle */}

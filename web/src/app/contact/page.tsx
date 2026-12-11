@@ -48,9 +48,7 @@ const contactPageSchema = {
     url: SITE_URL,
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Girrawheen",
       addressRegion: "WA",
-      postalCode: "6064",
       addressCountry: "AU",
     },
   },
@@ -221,7 +219,7 @@ export default function ContactPage() {
                 <MapPin className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
                 <div>
                   <span className="font-bold text-white block">Perth Wheelchair Taxi Van</span>
-                  <span>Girrawheen WA 6064, Australia (Serving Greater Perth &amp; Airport)</span>
+                  <span>Serving Greater Perth &amp; Perth Airport (T1–T4)</span>
                 </div>
               </div>
               <div className="flex items-center gap-2">

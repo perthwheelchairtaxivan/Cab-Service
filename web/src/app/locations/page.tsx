@@ -8,16 +8,16 @@ import { SUBURBS_DATA } from "@/config/suburbs-data";
 import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Wheelchair Taxi Service Areas Perth | 20km Girrawheen",
+  title: "Wheelchair Taxi Service Areas Perth | Metro & Airport",
   description:
-    "Perth wheelchair accessible taxi and 10-seater maxi cab service coverage. Connecting 20 major hubs within 20 km of Girrawheen base. Book 24/7 on +61 493 252 766.",
+    "Perth wheelchair accessible taxi and 10-seater maxi cab service coverage across 20 major metropolitan hubs and Perth Airport. Book 24/7 on +61 493 252 766.",
   alternates: {
     canonical: `${SITE_URL}/locations`,
   },
   openGraph: {
-    title: "Wheelchair Taxi Service Areas Perth | 20km Girrawheen",
+    title: "Wheelchair Taxi Service Areas Perth | Metro & Airport",
     description:
-      "Perth wheelchair accessible taxi and 10-seater maxi cab service coverage. Connecting 20 major hubs within 20 km of Girrawheen base. Book 24/7 on +61 493 252 766.",
+      "Perth wheelchair accessible taxi and 10-seater maxi cab service coverage across 20 major metropolitan hubs and Perth Airport. Book 24/7 on +61 493 252 766.",
     url: `${SITE_URL}/locations`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wheelchair Taxi Service Areas Perth | 20km Girrawheen",
+    title: "Wheelchair Taxi Service Areas Perth | Metro & Airport",
     description:
-      "Perth wheelchair accessible taxi coverage within 20 km of Girrawheen. 24/7 phone & WhatsApp booking.",
+      "Perth wheelchair accessible taxi coverage across Greater Perth. 24/7 phone & WhatsApp booking.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
@@ -95,7 +95,7 @@ export default function LocationsPage() {
           </h1>
           {/* Answer-first 50-word opening paragraph */}
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-            Based in Girrawheen WA 6064, Perth Wheelchair Taxi Van delivers 24/7 accessible passenger transport across metropolitan Perth and a 20 km surrounding radius. We service hospitals, residential care, shopping precincts, and Perth Airport Terminals T1–T4 with rear ramp or lift access vans and 10-seater maxi cabs.
+            Perth Wheelchair Taxi Van delivers 24/7 accessible passenger transport across metropolitan Perth and surrounding suburbs. We service hospitals, residential care, shopping precincts, and Perth Airport Terminals T1–T4 with rear ramp or lift access vans and 10-seater maxi cabs.
           </p>
 
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -162,7 +162,7 @@ export default function LocationsPage() {
                     {sub.name}
                   </span>
                   <span className="text-[10px] bg-zinc-900 border border-zinc-700 text-zinc-300 px-2 py-0.5 rounded font-bold uppercase">
-                    {sub.distanceFromBaseKm === 0 ? "Dispatch Base" : `${sub.distanceFromBaseKm} km`}
+                    {sub.distanceFromBaseKm === 0 ? "North Metro" : `${sub.distanceFromBaseKm} km`}
                   </span>
                 </div>
                 <span className="text-xs text-amber-400 font-semibold block mb-3">

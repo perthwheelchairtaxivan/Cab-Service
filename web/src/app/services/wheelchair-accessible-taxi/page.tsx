@@ -5,20 +5,24 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import SlideUp from "@/components/animations/SlideUp";
 import RelatedServices from "@/components/services/RelatedServices";
+import FAQAccordion from "@/components/services/FAQAccordion";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, SITE_CONFIG, CONFIG_FLAGS } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Wheelchair Taxi Service Perth | Accessible Transport 24/7",
+  title: {
+    absolute: "Wheelchair Taxi Perth | Ramp & Lift Vans, PTSS & NDIS | 24/7",
+  },
   description:
-    "Perth wheelchair accessible taxi vans with rear ramp or hydraulic lift. Travel seated in your wheelchair. Up to 10 passengers. WA PTSS (formerly TUSS) & NDIS transport options 24/7.",
+    "Wheelchair accessible taxi vans in Perth with rear ramp or lift. Stay seated in your chair. Up to 10 passengers. PTSS and NDIS accepted. Book 24/7.",
+  keywords: null,
   alternates: {
     canonical: `${SITE_URL}/services/wheelchair-accessible-taxi`,
   },
   openGraph: {
-    title: "Wheelchair Taxi Service Perth | Accessible Transport 24/7",
+    title: "Wheelchair Taxi Perth | Ramp & Lift Vans, PTSS & NDIS | 24/7",
     description:
-      "Perth wheelchair accessible taxi vans with rear ramp or hydraulic lift. Travel seated in your wheelchair. Up to 10 passengers. WA PTSS (formerly TUSS) & NDIS transport options 24/7.",
+      "Wheelchair accessible taxi vans in Perth with rear ramp or hydraulic lift. Stay seated in your chair. Up to 10 passengers. PTSS and NDIS accepted. Book 24/7.",
     url: `${SITE_URL}/services/wheelchair-accessible-taxi`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -34,12 +38,58 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wheelchair Taxi Service Perth | Accessible Transport 24/7",
+    title: "Wheelchair Taxi Perth | Ramp & Lift Vans, PTSS & NDIS | 24/7",
     description:
-      "Perth wheelchair accessible taxi vans with rear ramp or hydraulic lift. WA PTSS (formerly TUSS) & NDIS transport options 24/7.",
+      "Wheelchair accessible taxi vans in Perth with rear ramp or hydraulic lift. Stay seated in your chair. Up to 10 passengers. PTSS and NDIS accepted. Book 24/7.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
+
+const wheelchairFAQs = [
+  {
+    q: "Can I stay in my wheelchair during the trip?",
+    a: "Yes. You travel seated in your own chair, secured with four-point floor tie-downs and a lap/sash belt.",
+  },
+  {
+    q: "What types of wheelchairs can you carry?",
+    a: "Manual chairs, electric powerchairs, transit chairs and four-wheel mobility scooters. Tell us your chair dimensions when you book.",
+  },
+  {
+    q: "How many passengers fit?",
+    a: "Up to 10 passengers in total, so carers and family can travel with you.",
+  },
+  {
+    q: "Do you accept NDIS and PTSS?",
+    a: "Yes. We issue NDIS invoices and accept WA PTSS smartcards.",
+  },
+  {
+    q: "Do you operate at night and on weekends?",
+    a: "Yes, 24/7 by advance booking.",
+  },
+  {
+    q: "Do you offer a wheelchair cab or disabled taxi service in Perth?",
+    a: "Yes. We provide a wheelchair taxi, wheelchair cab, and accessible taxi service across Perth WA with a taxi with wheelchair access 24/7.",
+  },
+];
+
+const bookingSteps = [
+  {
+    num: "01",
+    text: "Call, WhatsApp or use the booking form.",
+  },
+  {
+    num: "02",
+    text: "Tell us your wheelchair type and size.",
+  },
+  {
+    num: "03",
+    text: "We confirm your van and pickup time.",
+  },
+  {
+    num: "04",
+    text: "Your driver arrives, lowers the ramp or lift, and secures your chair.",
+  },
+];
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -75,6 +125,18 @@ const serviceSchema = {
           item: `${SITE_URL}/services/wheelchair-accessible-taxi`,
         },
       ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/services/wheelchair-accessible-taxi#faq`,
+      mainEntity: wheelchairFAQs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
     },
   ],
 };
@@ -114,7 +176,7 @@ export default function WheelchairTaxiPage() {
             </h1>
             {/* Answer-first 50-word opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              Perth Wheelchair Taxi Van provides dedicated wheelchair accessible transport across the Perth metropolitan area 24/7. Equipped with rear foldout ramps or hydraulic lifts and heavy-duty four-point floor tie-downs, our long-wheelbase vans carry manual chairs, electric powerchairs, and mobility scooters. We support WA PTSS smartcards (formerly TUSS) and provide NDIS invoices.
+              Perth Wheelchair Taxi Van provides a dedicated wheelchair taxi Perth service across the Perth metropolitan area 24/7. Equipped with rear foldout ramps or hydraulic lifts and heavy-duty four-point floor tie-downs, our long-wheelbase vans carry manual chairs, electric powerchairs, and mobility scooters. We support WA PTSS smartcards (formerly TUSS) and provide NDIS invoices.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -162,7 +224,46 @@ export default function WheelchairTaxiPage() {
               WA PTSS &amp; NDIS Billing Options
             </h3>
             <p>
-              Effective 1 October 2025, paper TUSS vouchers have been replaced by the WA Department of Transport&apos;s electronic Passenger Transport Subsidy Scheme (PTSS) card. The standard subsidy covers 50% up to $25 per trip, and the wheelchair subsidy covers 75% up to $35 per trip in an authorized wheelchair-accessible taxi. If you are an NDIS participant funded under Core Supports — Transport, we issue formal tax invoices with registered ABN and trip details.
+              Effective 1 October 2025, paper TUSS vouchers have been replaced by the WA Department of Transport&apos;s electronic Passenger Transport Subsidy Scheme (PTSS) card. The standard subsidy covers 50% up to $25 per trip, and the wheelchair subsidy covers 75% up to $35 per trip in an authorized wheelchair-accessible taxi. If you are an NDIS participant funded under Core Supports — Transport, we issue formal tax invoices with registered ABN and trip details. See our{" "}
+              <Link href="/services/medical-ndis-transport" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                medical and NDIS transport
+              </Link>{" "}
+              page or check{" "}
+              <Link href="/fares" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                wheelchair taxi fares
+              </Link>{" "}
+              and{" "}
+              <Link href="/faq" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                frequently asked questions
+              </Link>{" "}
+              or read our{" "}
+              <Link href="/guides/how-to-book-a-wheelchair-taxi-perth" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                how to book a wheelchair taxi in Perth
+              </Link>{" "}
+              guide for full details.
+            </p>
+
+            <h3 className="text-lg font-black text-white uppercase tracking-tight pt-2">
+              Metropolitan Coverage &amp; Airport Transfers
+            </h3>
+            <p>
+              We provide door-to-door wheelchair accessible transport across Greater Perth, including{" "}
+              <Link href="/locations/joondalup" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                Joondalup
+              </Link>
+              ,{" "}
+              <Link href="/locations/nedlands" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                Nedlands
+              </Link>{" "}
+              (including Sir Charles Gairdner Hospital and Perth Children&apos;s Hospital),{" "}
+              <Link href="/locations/fremantle" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                Fremantle
+              </Link>
+              , and{" "}
+              <Link href="/services/airport-transfers" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                Perth Airport transfers
+              </Link>{" "}
+              across Terminals T1–T4.
             </p>
           </div>
 
@@ -197,6 +298,43 @@ export default function WheelchairTaxiPage() {
           </div>
         </div>
       </section>
+
+      {/* ── How booking works ── */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full border-t border-zinc-900">
+        <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
+          <span className="text-xs font-black text-amber-400 uppercase tracking-[0.2em] mb-2 block">
+            Simple 4-Step Process
+          </span>
+          <h2 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">
+            How booking works
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          {bookingSteps.map((step) => (
+            <div
+              key={step.num}
+              className="bg-zinc-950 border-2 border-zinc-800 rounded-2xl p-6 flex flex-col justify-between"
+            >
+              <div>
+                <span className="inline-block text-xs font-black text-black bg-amber-400 px-2.5 py-1 rounded-full mb-4">
+                  Step {step.num}
+                </span>
+                <p className="text-sm sm:text-base font-bold text-white leading-snug">
+                  {step.text}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ── FAQ Section ── */}
+      <FAQAccordion
+        items={wheelchairFAQs}
+        title="Wheelchair Taxi FAQs"
+        badge="Common Questions"
+      />
 
       {/* ── Related Services ── */}
       <RelatedServices currentSlug="wheelchair-accessible-taxi" />

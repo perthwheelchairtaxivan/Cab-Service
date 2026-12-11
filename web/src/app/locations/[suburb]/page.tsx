@@ -36,8 +36,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const data = SUBURBS_DATA[resolvedParams.suburb.toLowerCase()];
   if (!data) return {};
 
-  const title = `${data.name} Wheelchair Taxi | Perth Maxi Cab 24/7`;
-  const description = `Wheelchair accessible taxi vans in ${data.name}, WA. Rear ramp & lift access, up to 10 passengers. PTSS (formerly TUSS) & NDIS transport options 24/7. Call or WhatsApp +61 493 252 766.`;
+  const title = `${data.name} Wheelchair Taxi Perth WA | Maxi Cab 24/7`;
+  const description = `Wheelchair taxi in ${data.name}, Perth WA. Rear ramp & lift vans, up to 10 passengers. PTSS & NDIS transport options 24/7. Call +61 493 252 766.`;
 
   return {
     title: {
@@ -136,12 +136,12 @@ export default async function SuburbPage({ params }: Props) {
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight leading-[1.02] text-white mb-4">
-              Wheelchair Accessible <span className="text-amber-400">Taxi in {data.name}</span>
+              Wheelchair Taxi <span className="text-amber-400">{data.name} Perth WA</span>
             </h1>
 
             {/* Answer-first 50-word opening paragraph unique to this suburb */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              {data.localIntro}
+              Wheelchair taxi service in {data.name}, Perth WA. {data.localIntro}
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">

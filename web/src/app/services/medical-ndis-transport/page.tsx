@@ -5,20 +5,23 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import SlideUp from "@/components/animations/SlideUp";
 import RelatedServices from "@/components/services/RelatedServices";
+import FAQAccordion from "@/components/services/FAQAccordion";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, SITE_CONFIG, CONFIG_FLAGS } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "NDIS Wheelchair Taxi Perth | PTSS & Medical Transport",
+  title: {
+    absolute: "NDIS Taxi Service Perth | Medical & Wheelchair Van 24/7",
+  },
   description:
-    "NDIS and medical appointment transport across Perth. WA PTSS smartcard information (formerly TUSS), NDIS invoice options, hospital transfers with rear ramp vans.",
+    "NDIS taxi service and medical appointment transport across Perth WA. WA PTSS smartcards (formerly TUSS) and NDIS invoices with rear ramp vans.",
   alternates: {
     canonical: `${SITE_URL}/services/medical-ndis-transport`,
   },
   openGraph: {
-    title: "NDIS Wheelchair Taxi Perth | PTSS & Medical Transport",
+    title: "NDIS Taxi Service Perth | Medical & Wheelchair Van 24/7",
     description:
-      "Specialised medical appointment and NDIS transport in Perth. Rear ramp wheelchair vans, WA PTSS subsidies (formerly TUSS), and itemised tax invoices.",
+      "NDIS taxi service and medical appointment transport across Perth WA. WA PTSS smartcards (formerly TUSS) and NDIS invoices with rear ramp vans.",
     url: `${SITE_URL}/services/medical-ndis-transport`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -34,12 +37,24 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "NDIS Wheelchair Taxi Perth | PTSS & Medical Transport",
+    title: "NDIS Taxi Service Perth | Medical & Wheelchair Van 24/7",
     description:
-      "NDIS and medical appointment transport across Perth. WA PTSS subsidies (formerly TUSS), NDIS invoices, hospital transfers with rear ramp vans.",
+      "NDIS taxi service and medical appointment transport across Perth WA. WA PTSS smartcards (formerly TUSS) and NDIS invoices with rear ramp vans.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
+
+// Reused from existing site copy on /services/medical-ndis-transport
+const ndisFAQs = [
+  {
+    q: "Can I use my NDIS plan for transport?",
+    a: "If your NDIS plan includes funding for Core Supports — Transport (Category 02), you can use our service.",
+  },
+  {
+    q: "Do you provide NDIS tax invoices?",
+    a: "For self-managed participants, we issue digital tax invoices with registered ABN and trip details for claiming on the myplace portal. For plan-managed participants, we email invoices directly to your plan manager.",
+  },
+];
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -47,9 +62,9 @@ const serviceSchema = {
     {
       "@type": "Service",
       "@id": `${SITE_URL}/services/medical-ndis-transport#service`,
-      name: "NDIS & Medical Appointment Wheelchair Transport Perth",
+      name: "NDIS Taxi Service & Medical Appointment Transport Perth",
       description:
-        "Specialised hospital transfers, dialysis, outpatient clinics, and NDIS transport across Perth. WA PTSS (formerly TUSS) subsidy details and itemised invoicing.",
+        "NDIS taxi service and medical appointment transport across Perth WA. WA PTSS (formerly TUSS) and itemised invoicing.",
       provider: {
         "@type": "TaxiService",
         "@id": `${SITE_URL}/#business`,
@@ -71,6 +86,18 @@ const serviceSchema = {
           item: `${SITE_URL}/services/medical-ndis-transport`,
         },
       ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/services/medical-ndis-transport#faq`,
+      mainEntity: ndisFAQs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
     },
   ],
 };
@@ -108,7 +135,7 @@ export default function MedicalNDISPage() {
               Compassionate Clinical Transport
             </span>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight leading-[1.02] mb-4 text-white">
-              NDIS &amp; Medical <span className="text-amber-400">Transport in Perth</span>
+              NDIS Taxi Service <span className="text-amber-400">&amp; Medical Transport Perth</span>
             </h1>
             {/* Answer-first 50-word opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
@@ -142,8 +169,9 @@ export default function MedicalNDISPage() {
             <h2 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
               Punctual Hospital &amp; Therapy Appointments
             </h2>
+            {/* TODO: Confirm exact medical appointment/trip types before listing specific clinical procedures. */}
             <p>
-              Medical appointments require absolute punctuality. Whether heading to daily renal dialysis, oncology radiotherapy, or specialist surgical follow-ups, being late causes significant distress. Our service is scheduled directly with dedicated van drivers who arrive promptly, assist you safely down your driveway, and escort you to the clinic entrance.
+              Medical appointments require reliable, punctual transport. Our service is scheduled directly with van drivers who arrive promptly, assist you safely down your driveway, and take you to your appointment entrance in Perth WA.
             </p>
             <p>
               We wait for you or schedule an exact return pickup time, so you never spend hours waiting in public hospital discharge lounges after an exhausting treatment. Carers, family members, and support workers travel alongside free of charge in our spacious 10-seater cabin.
@@ -160,7 +188,11 @@ export default function MedicalNDISPage() {
               WA PTSS Smartcard Subsidy (Formerly TUSS)
             </h3>
             <p>
-              Effective 1 October 2025, paper TUSS vouchers have been replaced by the WA Department of Transport&apos;s electronic Passenger Transport Subsidy Scheme (PTSS) smartcard. The standard subsidy covers 50% up to $25 per trip, and the wheelchair subsidy covers 75% up to $35 per trip in an authorized wheelchair-accessible taxi. Your driver processes your PTSS card through the vehicle terminal, leaving only the remaining co-payment to settle.
+              Effective 1 October 2025, paper TUSS vouchers have been replaced by the WA Department of Transport&apos;s electronic Passenger Transport Subsidy Scheme (PTSS) smartcard. The standard subsidy covers 50% up to $25 per trip, and the wheelchair subsidy covers 75% up to $35 per trip in an authorized wheelchair-accessible taxi. Your driver processes your PTSS card through the vehicle terminal, leaving only the remaining co-payment to settle. Read our{" "}
+              <Link href="/guides/how-to-use-ptss-wheelchair-taxi-wa" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                WA PTSS &amp; TUSS wheelchair taxi guide
+              </Link>{" "}
+              for details.
             </p>
           </div>
 
@@ -191,6 +223,12 @@ export default function MedicalNDISPage() {
           </div>
         </div>
       </section>
+
+      <FAQAccordion
+        items={ndisFAQs}
+        title="NDIS Taxi Service FAQs"
+        badge="NDIS & PTSS Perth WA"
+      />
 
       <RelatedServices currentSlug="medical-ndis-transport" />
     </div>

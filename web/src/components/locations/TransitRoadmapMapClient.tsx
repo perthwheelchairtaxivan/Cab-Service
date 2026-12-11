@@ -552,7 +552,7 @@ export default function TransitRoadmapMapClient() {
         const marker = L.marker([place.lat, place.lng], {
           icon: placeIcon,
           title: `${place.name} (${place.distanceKm} km)`,
-          alt: `${place.name}, ${place.distanceKm} km from Girrawheen base`,
+          alt: `${place.name}, ${place.distanceKm} km`,
           zIndexOffset: isAirport ? 1600 : isCBD ? 1200 : 600,
         }).addTo(map);
 
@@ -725,7 +725,7 @@ export default function TransitRoadmapMapClient() {
             ref={mapContainerRef}
             className="locations-roadmap-map-container"
             tabIndex={0}
-            aria-label="Interactive Transit Roadmap showing 16 hubs within 20 km of Girrawheen base"
+            aria-label="Interactive Transit Roadmap showing 16 hubs across metropolitan Perth"
           />
 
           {/* Corner Legend */}
@@ -735,10 +735,10 @@ export default function TransitRoadmapMapClient() {
               target="_blank"
               rel="noopener noreferrer"
               className="backdrop-blur-md bg-black/90 border border-amber-400/40 hover:border-amber-400 px-2.5 py-1.5 rounded-lg flex items-center gap-1.5 text-[10px] font-bold text-amber-300 hover:text-amber-200 transition-colors shadow-sm cursor-pointer"
-              title="Open Girrawheen Base on Google Maps (31°50'46.8&quot;S 115°50'12.5&quot;E)"
+              title="Open North Metro Hub on Google Maps"
             >
               <span className="w-2.5 h-2.5 rounded-full bg-amber-400" />
-              <span>Girrawheen Base</span>
+              <span>North Metro Hub</span>
               <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="opacity-70">
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                 <polyline points="15 3 21 3 21 9"></polyline>

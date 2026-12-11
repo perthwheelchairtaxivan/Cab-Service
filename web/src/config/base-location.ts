@@ -1,6 +1,6 @@
 export const BASE_LOCATION = {
-  name: "Girrawheen Base",
-  label: "Our Base",
+  name: "North Metro Hub",
+  label: "North Metro",
   suburb: "Girrawheen",
   state: "Western Australia",
   country: "Australia",
@@ -10,7 +10,7 @@ export const BASE_LOCATION = {
   coordinatesDms: "31°50'46.8\"S 115°50'12.5\"E",
   googleMapsUrl:
     "https://www.google.com/maps?q=31%C2%B050%2746.8%22S+115%C2%B050%2712.5%22E",
-  showBaseMarker: true, // User chose: Show exact base location publicly with a yellow marker labelled "Our Base"
+  showBaseMarker: true,
 } as const;
 
 export type BaseLocationConfig = typeof BASE_LOCATION;

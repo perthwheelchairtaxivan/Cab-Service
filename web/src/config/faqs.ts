@@ -6,7 +6,7 @@ export interface FAQItem {
 export const defaultFAQs: FAQItem[] = [
   {
     q: "Do you provide wheelchair accessible taxis in Perth?",
-    a: "Yes. Wheelchair accessible transport is our main service. Our taxi vans have a rear ramp or lift, so you can travel seated in your wheelchair, and our driver is there to help you on and off. We're based in Girrawheen and cover the Perth metro area, 24/7.",
+    a: "Yes. Wheelchair accessible transport is our main service. Our taxi vans have a rear ramp or lift, so you can travel seated in your wheelchair, and our driver is there to help you on and off. We cover the Perth metro area, 24/7.",
   },
   {
     q: "What types of wheelchairs can you carry?",
@@ -31,6 +31,10 @@ export const defaultFAQs: FAQItem[] = [
   {
     q: "Do you have baby seats and booster seats?",
     a: "We can provide child seats, such as baby capsules and boosters, on request. Please tell us your child's age and weight when booking so we can prepare the right seat. Availability may vary, so ask early.",
+  },
+  {
+    q: "Do you offer a wheelchair cab or disabled taxi service in Perth?",
+    a: "Yes. We provide a wheelchair taxi, wheelchair cab, and accessible taxi service across Perth WA with a taxi with wheelchair access 24/7.",
   },
 ];
 

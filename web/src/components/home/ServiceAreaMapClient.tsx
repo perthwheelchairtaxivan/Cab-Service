@@ -256,7 +256,7 @@ export default function ServiceAreaMapClient() {
         const marker = L.marker([place.lat, place.lng], {
           icon: placeIcon,
           title: `${place.name} (${place.distanceKm} km)`,
-          alt: `${place.name}, ${place.distanceKm} km from Girrawheen base`,
+          alt: `${place.name}, ${place.distanceKm} km`,
           zIndexOffset: isAirport ? 1500 : 500,
         }).addTo(map);
 
@@ -335,7 +335,7 @@ export default function ServiceAreaMapClient() {
           ref={mapContainerRef}
           className="home-preview-map-container"
           tabIndex={0}
-          aria-label="Interactive preview map of Perth service area within 20 km of Girrawheen base"
+          aria-label="Interactive preview map of Perth metropolitan service area"
         />
 
         {/* Live Network & Click Hint overlay */}

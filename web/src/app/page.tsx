@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     absolute: "Wheelchair Taxi & Maxi Taxi Perth | Accessible Vans 24/7",
   },
   description:
-    "Perth wheelchair accessible taxi vans and 10-seater maxi cabs with rear ramp or lift access. WA PTSS (formerly TUSS) & NDIS transport options. Call or WhatsApp +61 493 252 766.",
+    "Perth wheelchair taxi vans & 10-seater maxi cabs with rear ramp or lift. WA PTSS & NDIS transport options 24/7. Call +61 493 252 766.",
   alternates: {
     canonical: "https://www.perthwheelchairtaxivan.com.au/",
   },
@@ -180,14 +180,14 @@ export default function Home() {
             {/* 24/7 Support Call Pill */}
             <a
               href={SITE_CONFIG.phoneTel}
-              className="inline-flex items-center justify-center gap-2 sm:gap-3 group backdrop-blur-md bg-black/60 sm:bg-black/50 border border-white/20 px-2.5 sm:px-5 py-1.5 sm:py-3.5 rounded-full hover:bg-black/70 transition-colors shadow-md sm:shadow-lg whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center gap-2.5 sm:gap-3.5 group backdrop-blur-md bg-black/75 sm:bg-black/65 border-2 border-amber-400/75 hover:border-amber-400 px-3.5 sm:px-6 py-2 sm:py-3.5 min-h-[44px] rounded-full hover:bg-black/85 hover:scale-105 active:scale-95 transition-all duration-200 shadow-[0_6px_20px_rgba(0,0,0,0.55)] hover:shadow-[0_10px_28px_rgba(251,191,36,0.3)] whitespace-nowrap shrink-0"
             >
-              <div className="w-5 h-5 sm:w-9 sm:h-9 rounded-full bg-amber-400/20 border border-amber-400 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform shrink-0" aria-hidden="true">
-                <Clock className="w-2.5 h-2.5 sm:w-4.5 sm:h-4.5" />
+              <div className="w-7 h-7 sm:w-10 sm:h-10 rounded-full bg-amber-400 text-black flex items-center justify-center group-hover:scale-110 transition-transform shrink-0 shadow-sm" aria-hidden="true">
+                <Phone className="w-3.5 h-3.5 sm:w-5 sm:h-5" />
               </div>
-              <div className="flex flex-col text-left leading-none sm:leading-normal">
-                <span className="text-[9px] sm:text-[11px] text-white/70 font-semibold sm:font-medium">Direct Driver (24/7)</span>
-                <span className="text-[10px] sm:text-sm md:text-base font-bold text-white tracking-wide group-hover:text-amber-400 transition-colors mt-0.5 sm:mt-0">
+              <div className="flex flex-col text-left leading-tight">
+                <span className="text-[10px] sm:text-xs text-amber-300 font-bold tracking-wide">Direct Driver (24/7)</span>
+                <span className="text-xs sm:text-base md:text-lg font-extrabold text-white tracking-wide group-hover:text-amber-400 transition-colors mt-0.5">
                   {SITE_CONFIG.phone}
                 </span>
               </div>
@@ -201,13 +201,13 @@ export default function Home() {
         {/* Answer-First Opening Paragraph (40-60 words, direct answer for users & AI search) */}
         <section className="py-10 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto w-full text-center border-b border-zinc-900">
           <span className="text-xs font-black text-amber-400 uppercase tracking-[0.2em] mb-2 sm:mb-4 block">
-            Girrawheen Base &amp; Greater Perth Metro
+            Greater Perth Metro Coverage
           </span>
           <h2 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight mb-4">
             Perth Wheelchair Accessible Taxi &amp; 10-Seater Maxi Cab Service
           </h2>
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto mb-6">
-            Looking for a dependable wheelchair taxi or 10-seater maxi cab in Perth? Based in Girrawheen WA, Perth Wheelchair Taxi Van delivers 24/7 commercial passenger transport fitted with rear ramps or hydraulic lifts and 4-point floor tie-downs. We support Western Australia PTSS smartcards (formerly TUSS), provide NDIS tax invoices, and offer upfront fixed quotes for Perth Airport transfers, medical appointments, and group travel.
+            Looking for a dependable wheelchair taxi Perth service or 10-seater maxi cab? Serving Greater Perth, Perth Wheelchair Taxi Van delivers 24/7 commercial passenger transport fitted with rear ramps or hydraulic lifts and 4-point floor tie-downs. We support Western Australia PTSS smartcards (formerly TUSS), provide NDIS tax invoices, and offer upfront fixed quotes for Perth Airport transfers, medical appointments, and group travel.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-xs sm:text-sm font-bold">
@@ -216,6 +216,22 @@ export default function Home() {
               className="inline-flex items-center gap-1.5 text-amber-400 hover:text-amber-300 underline underline-offset-4"
             >
               <span>Wheelchair Accessible Taxis</span>
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+            <span className="text-zinc-700" aria-hidden="true">•</span>
+            <Link
+              href="/guides/how-to-book-a-wheelchair-taxi-perth"
+              className="inline-flex items-center gap-1.5 text-amber-400 hover:text-amber-300 underline underline-offset-4"
+            >
+              <span>How to Book a Wheelchair Taxi</span>
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+            <span className="text-zinc-700" aria-hidden="true">•</span>
+            <Link
+              href="/guides/how-to-use-ptss-wheelchair-taxi-wa"
+              className="inline-flex items-center gap-1.5 text-amber-400 hover:text-amber-300 underline underline-offset-4"
+            >
+              <span>WA PTSS &amp; TUSS Guide</span>
               <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
             </Link>
             <span className="text-zinc-600 hidden sm:inline" aria-hidden="true">•</span>

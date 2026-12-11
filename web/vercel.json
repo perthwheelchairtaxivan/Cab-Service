@@ -1,0 +1,51 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/privacy-1",
+      "destination": "/privacy",
+      "statusCode": 308
+    },
+    {
+      "source": "/terms-1",
+      "destination": "/terms",
+      "statusCode": 308
+    },
+    {
+      "source": "/locations-1",
+      "destination": "/locations",
+      "statusCode": 308
+    },
+    {
+      "source": "/faq-1",
+      "destination": "/faq",
+      "statusCode": 308
+    },
+    {
+      "source": "/contact-1",
+      "destination": "/contact",
+      "statusCode": 308
+    },
+    {
+      "source": "/guides-1",
+      "destination": "/guides",
+      "statusCode": 308
+    },
+    {
+      "source": "/guides/maxi-taxi-vs-two-taxis-perth-2",
+      "destination": "/guides/maxi-taxi-vs-two-taxis-perth",
+      "statusCode": 308
+    },
+    {
+      "source": "/guides/how-to-use-ptss-wheelchair-taxi-wa-2",
+      "destination": "/guides/how-to-use-ptss-wheelchair-taxi-wa",
+      "statusCode": 308
+    },
+    {
+      "source": "/locations/applecross-2",
+      "destination": "/locations/applecross",
+      "statusCode": 308
+    }
+  ]
+}
+

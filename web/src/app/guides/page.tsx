@@ -61,6 +61,15 @@ export const GUIDES = [
     icon: ShieldCheck,
   },
   {
+    slug: "how-to-book-a-wheelchair-taxi-perth",
+    title: "How to Book a Wheelchair Taxi in Perth WA",
+    description:
+      "Step-by-step guide to booking a wheelchair taxi in Perth, Western Australia: what details to share and how we confirm your ride.",
+    tag: "Booking Guide",
+    readTime: "3 min read",
+    icon: BookOpen,
+  },
+  {
     slug: "maxi-taxi-vs-two-taxis-perth",
     title: "Maxi Taxi vs Two Taxis in Perth: Capacity & Cost",
     description:

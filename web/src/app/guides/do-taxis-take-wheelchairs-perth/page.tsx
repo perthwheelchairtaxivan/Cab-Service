@@ -166,7 +166,7 @@ export default function DoTaxisTakeWheelchairsPage() {
         <div className="p-6 bg-zinc-950 border border-amber-400/40 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
             <h3 className="text-base font-bold text-white uppercase">Need a Wheelchair Taxi in Perth Today?</h3>
-            <p className="text-xs text-zinc-400 mt-1">Direct dispatch based in Girrawheen serving the entire Perth metro area 24/7.</p>
+            <p className="text-xs text-zinc-400 mt-1">Direct dispatch serving the entire Perth metro area 24/7.</p>
           </div>
           <Link
             href="/enquire"

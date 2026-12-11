@@ -48,7 +48,7 @@ export interface ServiceCardProps {
 /* ── Service detail descriptions ── */
 const SERVICE_DESCRIPTIONS: Record<string, string> = {
   "Wheelchair Taxi":
-    "Wheelchair accessible taxi vans with a rear ramp or lift, based in Girrawheen and covering Perth metro 24/7. Passengers travel securely seated in their wheelchair with restraints and driver assistance.",
+    "Wheelchair accessible taxi vans with a rear ramp or lift, covering Perth metro 24/7. Passengers travel securely seated in their wheelchair with restraints and driver assistance.",
   "NDIS & Medical Transport":
     "Reliable medical and NDIS transport across Perth metro for clinic visits and therapy. WA PTSS smartcards (formerly TUSS) and itemised NDIS invoices supported on request.",
   "Group Maxi Cab":

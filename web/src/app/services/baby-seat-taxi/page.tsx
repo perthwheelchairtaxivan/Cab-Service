@@ -5,18 +5,21 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import SlideUp from "@/components/animations/SlideUp";
 import RelatedServices from "@/components/services/RelatedServices";
+import FAQAccordion from "@/components/services/FAQAccordion";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Perth Taxi with Baby Seat | Fitted Child & Booster Seats",
+  title: {
+    absolute: "Perth Taxi with Baby Seat | Child & Booster Seats",
+  },
   description:
     "Perth maxi taxi with professionally fitted baby capsules, child safety seats, and boosters. Safe family transport with luggage room across Perth.",
   alternates: {
     canonical: `${SITE_URL}/services/baby-seat-taxi`,
   },
   openGraph: {
-    title: "Perth Taxi with Baby Seat | Fitted Child & Booster Seats",
+    title: "Perth Taxi with Baby Seat | Child & Booster Seats",
     description:
       "Perth maxi taxi with professionally fitted baby capsules, child safety seats, and boosters. Safe family transport with luggage room across Perth.",
     url: `${SITE_URL}/services/baby-seat-taxi`,
@@ -34,12 +37,27 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Perth Taxi with Baby Seat | Fitted Child & Booster Seats",
+    title: "Perth Taxi with Baby Seat | Child & Booster Seats",
     description:
       "Perth maxi taxi with professionally fitted baby capsules, child safety seats, and boosters. Safe family transport across Perth.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
+
+const babySeatFAQs = [
+  {
+    q: "Can I book a Perth taxi with a baby capsule or child seat?",
+    a: "Yes. We can provide child seats, such as baby capsules and boosters, on request.",
+  },
+  {
+    q: "What should I tell you when requesting a child seat?",
+    a: "Tell us your child's age and weight when booking so we can plan the right seat.",
+  },
+  {
+    q: "Are baby seats and boosters guaranteed at short notice?",
+    a: "Availability may vary, so ask early when booking your trip in Perth WA.",
+  },
+];
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -49,7 +67,7 @@ const serviceSchema = {
       "@id": `${SITE_URL}/services/baby-seat-taxi#service`,
       name: "Perth Taxi with Baby & Child Seats",
       description:
-        "Family-friendly maxi taxi vans equipped with certified rear-facing capsules, forward-facing child seats, and boosters across Perth WA.",
+        "Family-friendly maxi taxi vans equipped with rear-facing capsules, forward-facing child seats, and boosters on request across Perth WA.",
       provider: {
         "@type": "TaxiService",
         "@id": `${SITE_URL}/#business`,
@@ -71,6 +89,18 @@ const serviceSchema = {
           item: `${SITE_URL}/services/baby-seat-taxi`,
         },
       ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/services/baby-seat-taxi#faq`,
+      mainEntity: babySeatFAQs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
     },
   ],
 };
@@ -157,6 +187,12 @@ export default function BabySeatTaxiPage() {
             <p>
               All our child restraints meet strict Australian Safety Standards (AS/NZS 1754). Harnesses, buckles, and fabrics are routinely cleaned and sanitised between journeys, ensuring your little ones enjoy a clean, hygienic ride.
             </p>
+            <h3 className="text-lg font-black text-white uppercase tracking-tight pt-2">
+              Requesting Car Seats, Baby Capsules &amp; Boosters
+            </h3>
+            <p>
+              We can provide child seats, such as baby capsules and boosters, on request. Please tell us your child&apos;s age and weight when booking. Availability may vary, so ask early.
+            </p>
           </div>
 
           <div className="lg:col-span-5 bg-zinc-950 border-2 border-zinc-800 rounded-2xl p-6 sm:p-8">
@@ -193,6 +229,12 @@ export default function BabySeatTaxiPage() {
           </div>
         </div>
       </section>
+
+      <FAQAccordion
+        items={babySeatFAQs}
+        title="Baby &amp; Child Seat FAQs"
+        badge="Family Travel Perth WA"
+      />
 
       <RelatedServices currentSlug="baby-seat-taxi" />
     </div>

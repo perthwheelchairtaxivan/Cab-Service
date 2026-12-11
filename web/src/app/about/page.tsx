@@ -29,7 +29,7 @@ const breadcrumbSchema = {
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Perth Wheelchair Taxi Van. Dedicated wheelchair accessible transport, WA accredited drivers, and 10-seater maxi cabs based in Girrawheen, Perth WA.",
+    "Learn about Perth Wheelchair Taxi Van. Dedicated wheelchair accessible transport, WA accredited drivers, and 10-seater maxi cabs serving Perth, WA.",
   alternates: {
     canonical: `${SITE_URL}/about`,
   },

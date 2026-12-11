@@ -5,20 +5,23 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import SlideUp from "@/components/animations/SlideUp";
 import RelatedServices from "@/components/services/RelatedServices";
+import FAQAccordion from "@/components/services/FAQAccordion";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Maxi Taxi Perth | 10 Seater Group Maxi Cab Booking 24/7",
+  title: {
+    absolute: "Maxi Taxi Perth | 10-Seater Group Maxi Cab 24/7",
+  },
   description:
-    "Book a 10-seater maxi taxi in Perth for groups, airport luggage, and events. Upfront fixed quotes, dual air conditioning, 24/7 availability. Call now.",
+    "Book a 10-seater maxi taxi in Perth WA for groups, luggage, and events. Call +61 493 252 766 for 24/7 availability.",
   alternates: {
     canonical: `${SITE_URL}/services/group-maxi-cab`,
   },
   openGraph: {
-    title: "Maxi Taxi Perth | 10 Seater Group Maxi Cab Booking 24/7",
+    title: "Maxi Taxi Perth | 10-Seater Group Maxi Cab 24/7",
     description:
-      "Perth 10-seater maxi taxi vans for airport departures, corporate events, wedding transfers, and group charters. Fixed quotes and 24/7 service.",
+      "Book a 10-seater maxi taxi in Perth WA for groups, luggage, and events. Call +61 493 252 766 for 24/7 availability.",
     url: `${SITE_URL}/services/group-maxi-cab`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -34,12 +37,28 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maxi Taxi Perth | 10 Seater Group Maxi Cab Booking 24/7",
+    title: "Maxi Taxi Perth | 10-Seater Group Maxi Cab 24/7",
     description:
-      "Book a 10-seater maxi taxi in Perth for groups, airport luggage, and events. Upfront fixed quotes & 24/7 booking.",
+      "Book a 10-seater maxi taxi in Perth WA for groups, luggage, and events. Call +61 493 252 766 for 24/7 availability.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
+
+// TODO: Confirm exact maximum seated passengers when one wheelchair is secured on board.
+const maxiFAQs = [
+  {
+    q: "How many passengers fit in a maxi taxi?",
+    a: "Our maxi taxi carries up to 10 passengers in total. Tell us your group size when booking and we will confirm what works.",
+  },
+  {
+    q: "How many passengers fit with a wheelchair on board?",
+    a: "Fewer than 10; tell us your group size and we'll confirm.",
+  },
+  {
+    q: "How much luggage fits in the van?",
+    a: "The van is a comfortable size but is not a bus. Luggage space depends on how many passengers and wheelchairs are on board. Tell us what you are bringing (suitcases, mobility aids, prams) and we will say what fits.",
+  },
+];
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -49,7 +68,7 @@ const serviceSchema = {
       "@id": `${SITE_URL}/services/group-maxi-cab#service`,
       name: "10-Seater Group Maxi Cab Perth",
       description:
-        "High-capacity 10-seater maxi taxi van in Perth for group travel, event charters, and airport transfers with generous luggage space.",
+        "High-capacity 10-seater maxi taxi van in Perth WA for group travel, event charters, and airport transfers.",
       provider: {
         "@type": "TaxiService",
         "@id": `${SITE_URL}/#business`,
@@ -71,6 +90,18 @@ const serviceSchema = {
           item: `${SITE_URL}/services/group-maxi-cab`,
         },
       ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/services/group-maxi-cab#faq`,
+      mainEntity: maxiFAQs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
     },
   ],
 };
@@ -158,6 +189,12 @@ export default function GroupMaxiCabPage() {
             <p>
               Attending an AFL match at Optus Stadium, a concert at RAC Arena, or a wedding celebration in the Swan Valley? Public transport and rideshare surge pricing can quickly spoil an evening out. We offer fixed-rate charter bookings with pre-arranged return pickups so your entire group arrives together and returns home safely.
             </p>
+            <h3 className="text-lg font-black text-white uppercase tracking-tight pt-2">
+              How many people fit in a maxi taxi?
+            </h3>
+            <p>
+              Our maxi taxi carries up to 10 passengers in total. A wheelchair on board takes up space, so the number of seats available may be fewer. Tell us your group size and what luggage you are bringing (suitcases, mobility aids, prams), and we will confirm what works.
+            </p>
           </div>
 
           <div className="lg:col-span-5 bg-zinc-950 border-2 border-zinc-800 rounded-2xl p-6 sm:p-8">
@@ -191,6 +228,12 @@ export default function GroupMaxiCabPage() {
           </div>
         </div>
       </section>
+
+      <FAQAccordion
+        items={maxiFAQs}
+        title="Maxi Taxi Capacity FAQs"
+        badge="Group & Luggage"
+      />
 
       <RelatedServices currentSlug="group-maxi-cab" />
     </div>

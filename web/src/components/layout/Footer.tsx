@@ -205,7 +205,7 @@ export default function Footer() {
                 </div>
                 <div className="flex flex-col text-xs text-zinc-300">
                   <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-wider">Service Coverage</span>
-                  <span className="font-semibold text-white">Based in Girrawheen WA 6064</span>
+                  <span className="font-semibold text-white">Serving Greater Perth, WA</span>
                   <span className="text-zinc-400 text-[11px] leading-relaxed mt-0.5">
                     Covering Perth Metro, Joondalup, Fremantle, Scarborough, Nedlands, Swan Valley &amp; Airport (T1–T4).
                   </span>

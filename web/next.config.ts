@@ -69,7 +69,17 @@ const nextConfig: NextConfig = {
         destination: "/guides/how-to-use-ptss-wheelchair-taxi-wa",
         permanent: true,
       },
-      // Permanent 301 redirects for legacy breadcrumb crawl URLs
+      // Permanent 308 redirects for explicit legacy breadcrumb/duplicate URLs
+      {
+        source: "/privacy-1",
+        destination: "/privacy",
+        permanent: true,
+      },
+      {
+        source: "/terms-1",
+        destination: "/terms",
+        permanent: true,
+      },
       {
         source: "/contact-1",
         destination: "/contact",
@@ -91,8 +101,18 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/guides/maxi-taxi-vs-two-taxis-perth-2",
+        destination: "/guides/maxi-taxi-vs-two-taxis-perth",
+        permanent: true,
+      },
+      {
         source: "/guides/how-to-use-ptss-wheelchair-taxi-wa-2",
         destination: "/guides/how-to-use-ptss-wheelchair-taxi-wa",
+        permanent: true,
+      },
+      {
+        source: "/locations/applecross-2",
+        destination: "/locations/applecross",
         permanent: true,
       },
       {

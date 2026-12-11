@@ -20,16 +20,18 @@ import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, SITE_CONFIG, CONFIG_FLAGS } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Maxi Taxi Perth Prices & Rates | Upfront Fixed Quotes",
+  title: {
+    absolute: "Wheelchair Taxi Cost Perth | Fares & Quotes",
+  },
   description:
-    "Understand Perth wheelchair taxi and maxi cab pricing. Learn about WA PTSS smartcard subsidies (50% up to $25 & 75% up to $35, formerly TUSS), NDIS invoicing, airport tolls, and fixed upfront quotes.",
+    "Understand wheelchair taxi cost in Perth, WA DoT tariffs, PTSS smartcard subsidies, NDIS invoicing, and upfront fixed quotes.",
   alternates: {
     canonical: `${SITE_URL}/fares`,
   },
   openGraph: {
-    title: "Maxi Taxi Perth Prices & Rates | Upfront Fixed Quotes",
+    title: "Wheelchair Taxi Cost Perth | Fares & Quotes",
     description:
-      "Clear explanation of Perth wheelchair taxi fares, WA PTSS subsidies (formerly TUSS), NDIS transport invoices, and upfront fixed pricing. Call +61 493 252 766.",
+      "Understand wheelchair taxi cost in Perth, WA DoT tariffs, PTSS smartcard subsidies, NDIS invoicing, and upfront fixed quotes.",
     url: `${SITE_URL}/fares`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -45,9 +47,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maxi Taxi Perth Prices & Rates | Upfront Fixed Quotes",
+    title: "Wheelchair Taxi Cost Perth | Fares & Quotes",
     description:
-      "Perth wheelchair taxi fares explained: WA PTSS subsidies (formerly TUSS), NDIS invoicing, and fixed upfront quotes.",
+      "Understand wheelchair taxi cost in Perth, WA DoT tariffs, PTSS smartcard subsidies, NDIS invoicing, and upfront fixed quotes.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
@@ -129,7 +131,7 @@ export default function FaresPage() {
               Transparent Perth Transport Pricing
             </span>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight leading-[1.02] mb-4 text-white">
-              Perth Maxi Taxi <span className="text-amber-400">&amp; Wheelchair Fares</span>
+              Wheelchair Taxi Cost <span className="text-amber-400">Perth &amp; Fares</span>
             </h1>
             {/* Answer-first 50-word opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-2xl mx-auto font-normal">
@@ -247,7 +249,11 @@ export default function FaresPage() {
               When travelling to scheduled medical appointments at Sir Charles Gairdner Hospital, Royal Perth Hospital, or Fiona Stanley, traffic delays can cause metered anxiety. By requesting an <strong>upfront fixed quote</strong> when reserving in advance, your travel cost is agreed beforehand regardless of red lights or motorway congestion.
             </p>
             <p>
-              For <strong>Perth Airport transfers</strong> (T1, T2, T3, and T4), a fixed quote includes passenger pickups, ample luggage stowage for up to 10 travellers, and airport ground transport access charges, allowing families, mining FIFO workers, and international wheelchair travellers to budget seamlessly.
+              For <strong>Perth Airport transfers</strong> (T1, T2, T3, and T4), a fixed quote includes passenger pickups, ample luggage stowage for up to 10 travellers, and airport ground transport access charges, allowing families, mining FIFO workers, and international wheelchair travellers to budget seamlessly. See our{" "}
+              <Link href="/guides/how-to-book-a-wheelchair-taxi-perth" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                step-by-step wheelchair taxi booking guide
+              </Link>{" "}
+              before enquiring.
             </p>
           </div>
 

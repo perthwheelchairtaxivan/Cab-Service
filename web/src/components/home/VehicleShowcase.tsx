@@ -22,19 +22,24 @@ export default function VehicleShowcase() {
 
   const gallery = [
     {
-      src: "/images/fleet-ramp-rear.jpg",
-      alt: "Rear foldout wheelchair ramp deployed on Perth maxi taxi van",
-      caption: "Rear Access Ramp Deployed",
+      src: "/images/fleet-hiace-front-wheelchair.webp",
+      alt: "White 2020 Toyota HiAce wheelchair accessible maxi taxi van front three-quarter view with Perth Wheelchair Taxi Van branding",
+      caption: "2020 Toyota HiAce Wheelchair Van",
     },
     {
-      src: "/images/fleet-interior-lift.jpg",
-      alt: "Hydraulic wheelchair lift interior view on Perth accessible taxi",
-      caption: "Spacious Cabin & Lift Mechanism",
+      src: "/images/fleet-hiace-rear-wheelchair.webp",
+      alt: "White Toyota HiAce wheelchair accessible maxi taxi van rear three-quarter view with Perth Wheelchair Taxi Van branding",
+      caption: "Rear Wheelchair Access & Cabin",
     },
     {
-      src: "/images/fleet-rear-interior.jpg",
-      alt: "Interior floor tie-down anchors and passenger seating in Perth maxi taxi",
-      caption: "4-Point Floor Restraint Anchors",
+      src: "/images/fleet-hiace-side-wheelchair.webp",
+      alt: "White Toyota HiAce 10-seater wheelchair accessible maxi taxi van full side profile with Perth Wheelchair Taxi Van branding",
+      caption: "10-Seater Maxi Cab Side Profile",
+    },
+    {
+      src: "/images/fleet-hiace-interior.webp",
+      alt: "Spacious interior cabin seating and rear hydraulic wheelchair lift inside Perth Wheelchair Taxi Van",
+      caption: "Interior Seating & Rear Lift",
     },
   ];
 
@@ -74,7 +79,7 @@ export default function VehicleShowcase() {
           </div>
 
           {/* Thumbnail strip */}
-          <div className="grid grid-cols-3 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {gallery.map((img, idx) => (
               <button
                 key={idx}
