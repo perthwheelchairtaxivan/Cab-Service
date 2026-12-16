@@ -35,7 +35,7 @@ const BASE_LOCATION: BaseData = {
   state: "WA",
   lat: -31.8463333,
   lng: 115.8368056,
-  radiusKm: 20.0,
+  radiusKm: 30.0,
   googleMapsUrl:
     "https://www.google.com/maps?q=31%C2%B050%2746.8%22S+115%C2%B050%2712.5%22E",
 };
@@ -185,7 +185,7 @@ export default function ServiceAreaMapClient() {
         className: "service-area-greyscale-tiles",
       }).addTo(map);
 
-      // Dashed yellow 20 km circle around Girrawheen base
+      // Dashed yellow 30 km circle around Girrawheen base (Metro Perth coverage)
       L.circle([BASE_LOCATION.lat, BASE_LOCATION.lng], {
         radius: BASE_LOCATION.radiusKm * 1000,
         color: "#FACC15",

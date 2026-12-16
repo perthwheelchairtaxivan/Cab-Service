@@ -36,7 +36,7 @@ const BASE_LOCATION: TransitBase = {
   state: "WA",
   lat: -31.8463333,
   lng: 115.8368056,
-  radiusKm: 20.0,
+  radiusKm: 30.0,
   googleMapsUrl:
     "https://www.google.com/maps?q=31%C2%B050%2746.8%22S+115%C2%B050%2712.5%22E",
 };
@@ -301,7 +301,7 @@ export const TRANSIT_PLACES: TransitPlace[] = [
 ];
 
 const FILTER_CHIPS = [
-  { id: "all", label: "All 16 hubs" },
+  { id: "all", label: "All Metro Hubs" },
   { id: "airport", label: "Airport Corridor" },
   { id: "metro", label: "Central Metro" },
   { id: "coastal", label: "Sunset & Beaches" },
@@ -345,7 +345,7 @@ export default function TransitRoadmapMapClient() {
         className: "roadmap-greyscale-tiles",
       }).addTo(map);
 
-      // Dashed yellow 20 km circle around Girrawheen base
+      // Dashed yellow 30 km circle around Girrawheen base (Metro Perth coverage)
       L.circle([BASE_LOCATION.lat, BASE_LOCATION.lng], {
         radius: BASE_LOCATION.radiusKm * 1000,
         color: "#FACC15",
@@ -725,7 +725,7 @@ export default function TransitRoadmapMapClient() {
             ref={mapContainerRef}
             className="locations-roadmap-map-container"
             tabIndex={0}
-            aria-label="Interactive Transit Roadmap showing 16 hubs across metropolitan Perth"
+            aria-label="Interactive Transit Roadmap covering Metro Perth, up to about 30 km from Girrawheen"
           />
 
           {/* Corner Legend */}
@@ -755,7 +755,7 @@ export default function TransitRoadmapMapClient() {
             </div>
             <div className="backdrop-blur-md bg-black/85 border border-white/10 px-2.5 py-1.5 rounded-lg flex items-center gap-1.5 text-[10px] font-bold text-zinc-300 hidden sm:flex">
               <span className="w-3 h-0.5 border-t border-dashed border-amber-400" />
-              <span>20 km Radius</span>
+              <span>Metro Perth (~30 km)</span>
             </div>
           </div>
         </div>

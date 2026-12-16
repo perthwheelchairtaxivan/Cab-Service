@@ -23,16 +23,18 @@ import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, SITE_CONFIG, CONFIG_FLAGS } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Perth Wheelchair Taxi & Maxi Cab Services | 24/7",
+  title: {
+    absolute: "Wheelchair & Maxi Taxi Services Perth | 24/7",
+  },
   description:
-    "Perth wheelchair accessible taxi vans and 10-seater maxi cabs. Rear ramp or lift, PTSS smartcards (formerly TUSS) & NDIS transport options, 24/7 airport and medical transfers.",
+    "Book 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth. Rear ramp or lift, PTSS & NDIS options. Call +61 493 252 766.",
   alternates: {
     canonical: `${SITE_URL}/services`,
   },
   openGraph: {
-    title: "Perth Wheelchair Taxi & Maxi Cab Services | 24/7",
+    title: "Wheelchair & Maxi Taxi Services Perth | 24/7",
     description:
-      "Perth wheelchair accessible taxi vans and 10-seater maxi cabs. Rear ramp or lift, PTSS smartcards (formerly TUSS) & NDIS transport options, 24/7 airport and medical transfers.",
+      "Book 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth. Rear ramp or lift, PTSS & NDIS options. Call +61 493 252 766.",
     url: `${SITE_URL}/services`,
     type: "website",
     siteName: SITE_CONFIG.name,

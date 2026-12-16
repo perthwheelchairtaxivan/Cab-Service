@@ -6,7 +6,9 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { SITE_URL } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Book a Wheelchair Taxi in Perth | Online Quote Request",
+  title: {
+    absolute: "Book a Wheelchair Taxi in Perth | Online Quote",
+  },
   description:
     "Book a wheelchair accessible taxi or 10-seater maxi cab across Perth. Transparent pricing, airport transfers, NDIS invoicing, and instant WhatsApp booking.",
   alternates: {

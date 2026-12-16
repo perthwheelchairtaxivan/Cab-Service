@@ -8,16 +8,18 @@ import { SUBURBS_DATA } from "@/config/suburbs-data";
 import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Wheelchair Taxi Service Areas Perth | Metro & Airport",
+  title: {
+    absolute: "Wheelchair Taxi Service Areas Perth | Metro WA",
+  },
   description:
-    "Perth wheelchair accessible taxi and 10-seater maxi cab service coverage across 20 major metropolitan hubs and Perth Airport. Book 24/7 on +61 493 252 766.",
+    "Perth wheelchair accessible taxi and 10-seater maxi cab coverage across Metro Perth, up to about 30 km from Girrawheen. Book 24/7 on +61 493 252 766.",
   alternates: {
     canonical: `${SITE_URL}/locations`,
   },
   openGraph: {
-    title: "Wheelchair Taxi Service Areas Perth | Metro & Airport",
+    title: "Wheelchair Taxi Service Areas Perth | Metro WA",
     description:
-      "Perth wheelchair accessible taxi and 10-seater maxi cab service coverage across 20 major metropolitan hubs and Perth Airport. Book 24/7 on +61 493 252 766.",
+      "Perth wheelchair accessible taxi and 10-seater maxi cab coverage across Metro Perth, up to about 30 km from Girrawheen. Book 24/7 on +61 493 252 766.",
     url: `${SITE_URL}/locations`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -95,7 +97,7 @@ export default function LocationsPage() {
           </h1>
           {/* Answer-first 50-word opening paragraph */}
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-            Perth Wheelchair Taxi Van delivers 24/7 accessible passenger transport across metropolitan Perth and surrounding suburbs. We service hospitals, residential care, shopping precincts, and Perth Airport Terminals T1–T4 with rear ramp or lift access vans and 10-seater maxi cabs.
+            Perth Wheelchair Taxi Van delivers 24/7 accessible passenger transport across Metro Perth, up to about 30 km from Girrawheen. We service hospitals, residential care, shopping precincts, and Perth Airport Terminals T1–T4 with rear ramp or lift access vans and 10-seater maxi cabs.
           </p>
 
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">

@@ -145,6 +145,7 @@ export default function Home() {
           <div className="max-w-xl lg:max-w-2xl flex flex-col items-start">
             <h1 className="hero-title-enter text-[clamp(2.2rem,8.5vw,3rem)] sm:text-5xl md:text-6xl lg:text-[clamp(3.2rem,5vw,4.8rem)] font-black tracking-tight leading-[1.02] text-white drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)]">
               <span className="block text-white">Wheelchair Taxi</span>
+              {" "}
               <span className="text-amber-400 drop-shadow-[0_4px_14px_rgba(0,0,0,0.6)]">
                 &amp; Maxi Taxi Van in Perth
               </span>

@@ -9,7 +9,9 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { SITE_URL } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Swan Valley Maxi Taxi | Perth Wedding & Event Transport",
+  title: {
+    absolute: "Swan Valley Maxi Taxi | Event & Charter Transport",
+  },
   description:
     "Swan Valley wine tours, wedding guest charters, and private event transport in Perth. 10-seater maxi cabs with wheelchair accessibility. Get a quote.",
   alternates: {

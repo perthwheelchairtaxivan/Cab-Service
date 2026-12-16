@@ -8,7 +8,9 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { SITE_URL, BUSINESS_EMAIL, PHONE_NUMBER } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Contact Perth Wheelchair Taxi | Call or WhatsApp 24/7",
+  title: {
+    absolute: "Contact Perth Wheelchair Taxi | Call or WhatsApp",
+  },
   description:
     "Contact Perth Wheelchair Taxi Van 24/7. Call or WhatsApp +61 493 252 766 for instant quotes on accessible vans, maxi taxis, and NDIS or airport bookings.",
   alternates: {

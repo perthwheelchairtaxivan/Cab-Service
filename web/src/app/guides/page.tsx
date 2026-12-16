@@ -7,16 +7,18 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Perth Wheelchair Taxi Guides | PTSS, NDIS & Travel Tips",
+  title: {
+    absolute: "Perth Wheelchair Taxi Guides | PTSS & NDIS Tips",
+  },
   description:
-    "Authoritative transport guides for Perth wheelchair users, carers, and group travellers. Learn how WA PTSS subsidies (formerly TUSS) work, NDIS invoices, and vehicle booking requirements.",
+    "Practical transport guides for Perth wheelchair users, carers, and groups. Learn how WA PTSS smartcards, NDIS invoicing, and accessible bookings work.",
   alternates: {
     canonical: `${SITE_URL}/guides`,
   },
   openGraph: {
-    title: "Perth Wheelchair Taxi Guides | PTSS, NDIS & Travel Tips",
+    title: "Perth Wheelchair Taxi Guides | PTSS & NDIS Tips",
     description:
-      "Authoritative transport guides for Perth wheelchair users, carers, and group travellers. Learn how WA PTSS subsidies (formerly TUSS) work, NDIS invoices, and vehicle booking requirements.",
+      "Practical transport guides for Perth wheelchair users, carers, and groups. Learn how WA PTSS smartcards, NDIS invoicing, and accessible bookings work.",
     url: `${SITE_URL}/guides`,
     type: "website",
     siteName: SITE_CONFIG.name,

@@ -7,9 +7,11 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "NDIS Transport in Perth: What to Ask Providers | Guide",
+  title: {
+    absolute: "NDIS Transport in Perth | Participant Guide",
+  },
   description:
-    "NDIS transport funding guide for Perth participants. Learn how to claim Core Supports (Category 02), invoice requirements, and key questions to ask taxi providers.",
+    "NDIS transport funding guide for Perth participants. Learn how Core Supports (Category 02) and itemised taxi invoices work for accessible travel.",
   alternates: {
     canonical: `${SITE_URL}/guides/ndis-transport-perth`,
   },

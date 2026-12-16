@@ -7,7 +7,9 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Maxi Taxi vs Two Taxis in Perth: Capacity & Cost | Guide",
+  title: {
+    absolute: "Maxi Taxi vs Two Taxis in Perth | Group Guide",
+  },
   description:
     "Is a 10-seater maxi taxi cheaper than two standard taxis in Perth? Compare passenger fares, luggage space, airport tolls, and group travel convenience.",
   alternates: {

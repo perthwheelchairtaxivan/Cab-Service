@@ -11,9 +11,11 @@ import FAQAccordion from "@/components/services/FAQAccordion";
 import { SITE_URL, BUSINESS_EMAIL, PHONE_NUMBER } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Wheelchair Taxi Perth FAQs | Equipment, PTSS & Booking",
+  title: {
+    absolute: "Wheelchair Taxi Perth FAQs | PTSS & Booking",
+  },
   description:
-    "Find clear answers on Perth wheelchair taxi ramps, wheelchair restraints, 10-seater maxi cabs, PTSS smartcards (formerly TUSS), NDIS invoicing, and airport booking procedures.",
+    "Answers on Perth wheelchair taxi ramps, 4-point tie-downs, 10-seater maxi cabs, WA PTSS smartcards, NDIS invoicing, and 24/7 airport bookings.",
   alternates: {
     canonical: `${SITE_URL}/faq`,
   },

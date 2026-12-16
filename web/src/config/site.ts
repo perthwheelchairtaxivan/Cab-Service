@@ -38,7 +38,8 @@ export const SITE_CONFIG = {
     region: "Perth Metropolitan",
     latitude: -31.8417,
     longitude: 115.8361,
-    radiusKm: 20,
+    radiusKm: 30,
+    coverageLabel: "Metro Perth, up to about 30 km from Girrawheen",
   },
   capacity: {
     maxPassengers: 10,

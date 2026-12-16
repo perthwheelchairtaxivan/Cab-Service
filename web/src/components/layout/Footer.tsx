@@ -87,7 +87,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/locations" className="text-zinc-400 hover:text-amber-400 transition-colors uppercase tracking-wider text-xs block py-0.5">
-                  Service Areas (20km)
+                  Service Areas (Metro Perth)
                 </Link>
               </li>
               <li>

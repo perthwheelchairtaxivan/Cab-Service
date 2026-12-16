@@ -9,7 +9,9 @@ import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Perth Airport Maxi Taxi | Wheelchair Airport Transfers",
+  title: {
+    absolute: "Perth Airport Maxi Taxi & Wheelchair Transfers",
+  },
   description:
     "24/7 Perth Airport maxi taxi transfers for Terminals T1, T2, T3 & T4. Wheelchair accessible vans with ramp or lift, 10 passengers & luggage. Book online.",
   alternates: {

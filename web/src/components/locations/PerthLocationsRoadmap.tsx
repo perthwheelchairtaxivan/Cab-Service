@@ -15,7 +15,7 @@ const TransitRoadmapMapClient = dynamic(
           Loading Transit Roadmap...
         </span>
         <span className="text-zinc-500 text-xs mt-1 font-medium">
-          Connecting 16 hubs across metropolitan Perth
+          Connecting Metro Perth hubs, up to about 30 km from Girrawheen
         </span>
       </div>
     ),

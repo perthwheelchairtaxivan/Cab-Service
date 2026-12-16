@@ -14,14 +14,14 @@ export const metadata: Metadata = {
     absolute: "Maxi Taxi Perth | 10-Seater Group Maxi Cab 24/7",
   },
   description:
-    "Book a 10-seater maxi taxi in Perth WA for groups, luggage, and events. Call +61 493 252 766 for 24/7 availability.",
+    "Book a 10-seater maxi taxi in Perth WA for group travel, luggage, and events across Metro Perth. Call +61 493 252 766 for 24/7 availability.",
   alternates: {
     canonical: `${SITE_URL}/services/group-maxi-cab`,
   },
   openGraph: {
     title: "Maxi Taxi Perth | 10-Seater Group Maxi Cab 24/7",
     description:
-      "Book a 10-seater maxi taxi in Perth WA for groups, luggage, and events. Call +61 493 252 766 for 24/7 availability.",
+      "Book a 10-seater maxi taxi in Perth WA for group travel, luggage, and events across Metro Perth. Call +61 493 252 766 for 24/7 availability.",
     url: `${SITE_URL}/services/group-maxi-cab`,
     type: "website",
     siteName: SITE_CONFIG.name,
