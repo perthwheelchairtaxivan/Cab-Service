@@ -24,6 +24,7 @@ import SlideUp from "@/components/animations/SlideUp";
 import FAQAccordion from "@/components/services/FAQAccordion";
 import { defaultFAQs } from "@/config/faqs";
 import TestimonialsCarousel from "@/components/home/TestimonialsCarousel";
+import CustomerReviews from "@/components/home/CustomerReviews";
 import VehicleShowcase from "@/components/home/VehicleShowcase";
 import CoreServicesCarousel from "@/components/home/CoreServicesCarousel";
 import HowItWorks from "@/components/home/HowItWorks";
@@ -288,6 +289,11 @@ export default function Home() {
         {/* Service Commitments & Verified Standards */}
         <section className="w-full border-t-4 border-black">
           <TestimonialsCarousel />
+        </section>
+
+        {/* Customer Reviews */}
+        <section className="w-full border-t-4 border-black">
+          <CustomerReviews />
         </section>
 
         {/* FAQ Accordion Section */}
