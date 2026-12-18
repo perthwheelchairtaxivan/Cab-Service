@@ -38,14 +38,14 @@ export const metadata: Metadata = {
     absolute: "Wheelchair Taxi & Maxi Taxi Perth | Accessible Vans 24/7",
   },
   description:
-    "Perth wheelchair taxi vans & 10-seater maxi cabs with rear ramp or lift. WA PTSS & NDIS transport options 24/7. Call +61 493 252 766.",
+    "Wheelchair accessible taxi vans & 10-seater maxi cabs across Metro Perth 24/7. Pre-book or same-day. Call +61 493 252 766.",
   alternates: {
     canonical: "https://www.perthwheelchairtaxivan.com.au/",
   },
   openGraph: {
     title: "Wheelchair Taxi & Maxi Taxi Perth | Accessible Vans 24/7",
     description:
-      "Perth wheelchair accessible taxi vans and 10-seater maxi cabs with rear ramp or lift access. WA PTSS (formerly TUSS) & NDIS transport options. Call or WhatsApp +61 493 252 766.",
+      "Wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth 24/7. Pre-book or same-day. Call or WhatsApp +61 493 252 766.",
     url: SITE_URL,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Wheelchair Taxi & Maxi Taxi Perth | Accessible Vans 24/7",
     description:
-      "Perth wheelchair accessible taxi vans and 10-seater maxi cabs with rear ramp or lift access. WA PTSS (formerly TUSS) & NDIS transport options. Call or WhatsApp +61 493 252 766.",
+      "Wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth 24/7. Pre-book or same-day. Call or WhatsApp +61 493 252 766.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
@@ -77,7 +77,7 @@ const homePageSchema = {
       url: SITE_URL,
       name: "Wheelchair Taxi & Maxi Taxi Perth | Accessible Vans 24/7",
       description:
-        "Perth wheelchair accessible taxi vans and 10-seater maxi cabs with rear ramp or lift access. WA PTSS (formerly TUSS) & NDIS transport options 24/7.",
+        "Wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth 24/7. Pre-book or same-day.",
       inLanguage: "en-AU",
       isPartOf: {
         "@id": `${SITE_URL}/#website`,
@@ -112,7 +112,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/perth-wheelchair-taxi-hero.jpg"
-            alt="Wheelchair accessible maxi taxi van with rear hydraulic lift in Perth WA"
+            alt="Wheelchair accessible maxi taxi van in Perth WA"
             fill
             priority
             sizes="100vw"
@@ -156,9 +156,9 @@ export default function Home() {
             <div className="mt-3 sm:mt-5 hero-tagline-enter">
               <div className="w-10 sm:w-14 h-1 rounded-full bg-amber-400 mb-3" aria-hidden="true" />
               <p className="text-[clamp(0.95rem,2.8vw,1rem)] sm:text-[1.15rem] lg:text-[clamp(1.2rem,1.7vw,1.5rem)] font-semibold sm:font-bold text-white/95 leading-snug text-balance max-w-[24rem] sm:max-w-[40ch] drop-shadow-[0_3px_12px_rgba(0,0,0,0.95)]">
-                Accessible wheelchair vans &amp; 10-seater maxi cabs across Perth.{" "}
+                Accessible wheelchair vans &amp; 10-seater maxi cabs across Metro Perth.{" "}
                 <span className="text-amber-400 [text-shadow:0_2px_10px_rgba(0,0,0,0.95)]">
-                  {CONFIG_FLAGS.ptssSubsidyAccepted ? "PTSS & NDIS accepted 24/7." : "Accessible Transport 24/7."}
+                  {CONFIG_FLAGS.ptssSubsidyAccepted ? "PTSS & NDIS accepted 24/7." : "Pre-book or same-day 24/7."}
                 </span>
               </p>
             </div>
@@ -209,7 +209,7 @@ export default function Home() {
             Perth Wheelchair Accessible Taxi &amp; 10-Seater Maxi Cab Service
           </h2>
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto mb-6">
-            Looking for a dependable wheelchair taxi Perth service or 10-seater maxi cab? Serving Greater Perth, Perth Wheelchair Taxi Van delivers 24/7 commercial passenger transport fitted with rear ramps or hydraulic lifts and 4-point floor tie-downs. We support Western Australia PTSS smartcards (formerly TUSS), provide NDIS tax invoices, and offer upfront fixed quotes for Perth Airport transfers, medical appointments, and group travel.
+            Perth Wheelchair Taxi Van provides 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth, up to about 30 km from Girrawheen. Pre-book or request a same-day trip by calling or messaging +61 493 252 766, or via our online enquiry form. Cash and card are accepted; ask when booking about WA PTSS or NDIS options.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-xs sm:text-sm font-bold">
