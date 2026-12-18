@@ -61,6 +61,16 @@ const SERVICE_DESCRIPTIONS: Record<string, string> = {
     "Accessible group transport for weddings, concerts, and Swan Valley tours carrying up to 10 passengers with dual-zone air-conditioning.",
 };
 
+const SHORT_BUTTON_LABELS: Record<string, string> = {
+  "Wheelchair Taxi": "Wheelchair",
+  "NDIS & Medical Transport": "Medical",
+  "Group Maxi Cab": "Maxi Cab",
+  "Baby Seat Taxi": "Baby Seat",
+  "Airport Transfer": "Airport",
+  "Tours & Events": "Tours",
+  "Weddings & Events": "Events",
+};
+
 export default function ServiceCard({
   title,
   tagline,
@@ -75,6 +85,7 @@ export default function ServiceCard({
   const grad = GRADIENTS[gradient];
   const solidBg = GRADIENT_SOLID[gradient];
   const [isOpen, setIsOpen] = useState(false);
+  const shortLabel = SHORT_BUTTON_LABELS[title] || title.split(" ")[0];
 
   const finalDescription = description || SERVICE_DESCRIPTIONS[title] || "";
 
@@ -163,7 +174,7 @@ export default function ServiceCard({
               ))}
             </div>
 
-            {/* CTA row — Details goes to service page, Book Now goes to /enquire */}
+            {/* CTA row */}
             <div className="flex gap-2">
               <Link
                 href={serviceHref}
@@ -171,9 +182,9 @@ export default function ServiceCard({
                   e.stopPropagation();
                 }}
                 aria-label={`About ${title}`}
-                className="flex-1 h-[36px] sm:h-[40px] flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border-2 border-white/30 text-white text-[10px] sm:text-[11px] font-black uppercase tracking-wider hover:bg-white hover:text-black active:scale-95 transition-all cursor-pointer whitespace-nowrap truncate"
+                className="flex-1 min-w-0 h-[36px] sm:h-[40px] flex items-center justify-center gap-1 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border-2 border-white/30 text-white text-[10px] sm:text-xs font-black uppercase tracking-wider hover:bg-white hover:text-black active:scale-95 transition-all cursor-pointer"
               >
-                About {title}
+                <span className="truncate">About {shortLabel}</span>
               </Link>
               <Link
                 href="/enquire"
@@ -181,9 +192,9 @@ export default function ServiceCard({
                   e.stopPropagation();
                 }}
                 aria-label={`Book ${title}`}
-                className="flex-1 h-[36px] sm:h-[40px] flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-full bg-white text-black border-2 border-black text-[10px] sm:text-[11px] font-black uppercase tracking-wider hover:bg-amber-400 active:scale-95 transition-all shadow-[2px_2px_0px_0px_#000] whitespace-nowrap cursor-pointer truncate"
+                className="flex-1 min-w-0 h-[36px] sm:h-[40px] flex items-center justify-center gap-1 px-3 py-1.5 rounded-full bg-white text-black border-2 border-black text-[10px] sm:text-xs font-black uppercase tracking-wider hover:bg-amber-400 active:scale-95 transition-all shadow-[2px_2px_0px_0px_#000] cursor-pointer"
               >
-                <span>Book {title}</span>
+                <span className="truncate">Book {shortLabel}</span>
                 <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
               </Link>
             </div>
