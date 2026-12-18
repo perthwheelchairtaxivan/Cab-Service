@@ -52,7 +52,7 @@ const NODES: RouteNode[] = [
     category: "airport",
     x: 72,
     y: 44,
-    desc: "Domestic & International arrivals, flight tracking & ramp curbside",
+    desc: "Domestic & International arrivals, flight tracking & accessible curbside pickup",
     timeFromCBD: "18 mins",
     timeFromAirport: "0 mins",
   },
@@ -328,11 +328,11 @@ export default function PerthRouteMap() {
             <div className="space-y-1.5 text-xs text-zinc-400 font-medium">
               <div className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
-                <span>Zero airport toll surcharges or late-night fees</span>
+                <span>Pre-book or same-day 24/7 dispatch</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                <span>Pre-installed wheelchair ramps &amp; child capsules</span>
+                <span>Wheelchair accessible vans &amp; child seats on request</span>
               </div>
             </div>
           </div>

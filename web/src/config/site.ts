@@ -8,18 +8,18 @@ export const PHONE_NUMBER = "+61 493 252 766";
 export const PHONE_RAW = "+61493252766";
 
 export const CONFIG_FLAGS = {
-  // Configurable via env, defaults to true for production readiness
-  ptssSubsidyAccepted: process.env.NEXT_PUBLIC_PTSS_ACCEPTED !== "false",
-  ndisBillingAccepted: process.env.NEXT_PUBLIC_NDIS_ACCEPTED !== "false",
+  // Default false until owner confirms PTSS card processing and NDIS invoicing
+  ptssSubsidyAccepted: process.env.NEXT_PUBLIC_PTSS_ACCEPTED === "true",
+  ndisBillingAccepted: process.env.NEXT_PUBLIC_NDIS_ACCEPTED === "true",
 };
 
 export const SITE_CONFIG = {
   name: "Perth Wheelchair Taxi Van",
   legalName: "Perth Wheelchair Taxi Van",
   shortName: "Perth Wheelchair Taxi",
-  tagline: "Dedicated Wheelchair Accessible Maxi Taxis in Perth & Girrawheen",
+  tagline: "Wheelchair Accessible Maxi Taxis in Perth & Girrawheen",
   description:
-    "Wheelchair accessible taxi vans and 10-seater maxi cabs in Perth, WA. Rear ramp or hydraulic lift, PTSS smartcard (formerly TUSS) & NDIS transport options. Available 24/7.",
+    "Wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth, WA. Pre-book or same-day 24/7.",
   phone: "+61 493 252 766",
   phoneRaw: "+61493252766",
   phoneTel: "tel:+61493252766",
@@ -43,8 +43,8 @@ export const SITE_CONFIG = {
   },
   capacity: {
     maxPassengers: 10,
-    wheelchairOccupants: "1 to 2 depending on chair dimensions",
-    rampType: "Rear foldout ramp or hydraulic lift with 4-point Q'Straint tie-downs",
+    wheelchairOccupants: "Confirm your wheelchair type when booking",
+    rampType: "Wheelchair accessible taxi van",
   },
   accreditations: {
     state: "Western Australia",

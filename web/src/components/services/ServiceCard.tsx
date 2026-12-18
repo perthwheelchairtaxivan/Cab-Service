@@ -48,15 +48,15 @@ export interface ServiceCardProps {
 /* ── Service detail descriptions ── */
 const SERVICE_DESCRIPTIONS: Record<string, string> = {
   "Wheelchair Taxi":
-    "Wheelchair accessible taxi vans with a rear ramp or lift, covering Perth metro 24/7. Passengers travel securely seated in their wheelchair with restraints and driver assistance.",
+    "Wheelchair accessible taxi vans covering Metro Perth 24/7. Pre-book or same-day; confirm your wheelchair type when booking.",
   "NDIS & Medical Transport":
-    "Reliable medical and NDIS transport across Perth metro for clinic visits and therapy. WA PTSS smartcards (formerly TUSS) and itemised NDIS invoices supported on request.",
+    "Reliable medical and NDIS transport across Metro Perth for clinic visits and therapy. Ask when booking about PTSS or NDIS.",
   "Group Maxi Cab":
-    "Maxi taxi vans carrying up to 10 passengers across Perth metro. Rear ramp or lift van with space for carers, family, and group outings.",
+    "Maxi taxi vans carrying up to 10 passengers across Metro Perth, with space for carers, family, and group outings.",
   "Baby Seat Taxi":
-    "Wheelchair accessible taxi vans carrying up to 10 passengers with baby capsules and child booster seats available on request across Perth.",
+    "Wheelchair accessible taxi vans carrying up to 10 passengers with child seats on request; confirm when booking.",
   "Airport Transfer":
-    "Transfers to and from Perth Airport terminals T1, T2, T3 & T4. We plan around your flight for prompt pickups with upfront quotes and luggage by arrangement.",
+    "Transfers to and from Perth Airport terminals T1, T2, T3 & T4. Pre-book or same-day with luggage by arrangement.",
   "Weddings & Events":
     "Accessible group transport for weddings, concerts, and Swan Valley tours carrying up to 10 passengers with dual-zone air-conditioning.",
 };
@@ -170,21 +170,21 @@ export default function ServiceCard({
                 onClick={(e) => {
                   e.stopPropagation();
                 }}
-                aria-label={`${title} details`}
-                className="flex-1 h-[36px] sm:h-[40px] flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border-2 border-white/30 text-white text-[11px] sm:text-xs font-black uppercase tracking-wider hover:bg-white hover:text-black active:scale-95 transition-all cursor-pointer whitespace-nowrap"
+                aria-label={`About ${title}`}
+                className="flex-1 h-[36px] sm:h-[40px] flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border-2 border-white/30 text-white text-[10px] sm:text-[11px] font-black uppercase tracking-wider hover:bg-white hover:text-black active:scale-95 transition-all cursor-pointer whitespace-nowrap truncate"
               >
-                Details
+                About {title}
               </Link>
               <Link
                 href="/enquire"
                 onClick={(e) => {
                   e.stopPropagation();
                 }}
-                aria-label={`Book ${title} now`}
-                className="flex-1 h-[36px] sm:h-[40px] flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-full bg-white text-black border-2 border-black text-[11px] sm:text-xs font-black uppercase tracking-wider hover:bg-amber-400 active:scale-95 transition-all shadow-[2px_2px_0px_0px_#000] whitespace-nowrap cursor-pointer"
+                aria-label={`Book ${title}`}
+                className="flex-1 h-[36px] sm:h-[40px] flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-full bg-white text-black border-2 border-black text-[10px] sm:text-[11px] font-black uppercase tracking-wider hover:bg-amber-400 active:scale-95 transition-all shadow-[2px_2px_0px_0px_#000] whitespace-nowrap cursor-pointer truncate"
               >
-                <span>Book {title.split(" ")[0]}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
+                <span>Book {title}</span>
+                <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
               </Link>
             </div>
           </div>

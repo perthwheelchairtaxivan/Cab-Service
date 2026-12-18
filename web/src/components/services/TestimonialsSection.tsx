@@ -14,7 +14,7 @@ const reviews = [
     name: "David H.",
     role: "NDIS Plan Manager",
     rating: 5,
-    text: "The ramp and secure restraints make my father feel completely secure. Reliable for Fiona Stanley appointments.",
+    text: "Smooth, reliable wheelchair accessible transport for Fiona Stanley appointments.",
     tag: "Wheelchair Access",
   },
   {

@@ -91,7 +91,7 @@ export default function AboutPage() {
                 {" "}PASSENGER CARE ACROSS <span className="text-amber-400">WESTERN AUSTRALIA</span>
               </p>
               <p className="mt-3 text-sm text-amber-300 font-semibold normal-case">
-                Our vehicles are fully <Link href="/services/wheelchair-accessible-taxi" className="underline underline-offset-4 hover:text-white">wheelchair accessible</Link> with rear ramp or lift access.
+                Our vehicles are <Link href="/services/wheelchair-accessible-taxi" className="underline underline-offset-4 hover:text-white">wheelchair accessible</Link> taxi vans serving Metro Perth.
               </p>
             </div>
           </div>
@@ -120,7 +120,7 @@ export default function AboutPage() {
                   <div className="relative h-full w-full bg-zinc-900 border-3 border-black rounded-xl overflow-hidden shadow-xl z-10">
                     <Image
                       src="/images/our-story-maxi.jpg"
-                      alt="Perth Wheelchair Taxi Van with passenger assistance ramp in Perth"
+                      alt="Perth Wheelchair Taxi Van accessible passenger van in Perth"
                       fill
                       sizes="(max-width: 1024px) 100vw, 40vw"
                       className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -169,12 +169,12 @@ export default function AboutPage() {
                       {
                         year: "2018",
                         title: "Fleet Expansion",
-                        description: "Expanded our fleet to include passenger vans for up to 10 passengers with pre-installed child capsules & booster seats.",
+                        description: "Expanded our fleet to include passenger vans for up to 10 passengers with child seats available on request.",
                       },
                       {
                         year: "2021",
-                        title: "NDIS & Hydraulic Standards",
-                        description: "Achieved full NDIS registration, upgrading our fleet with hydraulic ramps and certified restraint systems.",
+                        title: "Accessible Fleet Standards",
+                        description: "Dedicated wheelchair-accessible maxi taxi vans serving Metro Perth 24/7.",
                       },
                       {
                         year: "Present",
@@ -230,7 +230,7 @@ export default function AboutPage() {
                 Accessible Vehicle Showcase
               </h2>
               <p className="mt-3 text-zinc-400 text-sm max-w-xl leading-relaxed">
-                Take a look inside our purpose-built Toyota HiAce wheelchair-accessible maxi taxis — engineered with heavy-duty motorized hydraulic lifts, spacious high-roof cabins, and certified restraint systems.
+                Take a look inside our wheelchair-accessible Toyota HiAce maxi taxi vans serving Metro Perth 24/7.
               </p>
             </SlideUp>
           </div>
@@ -324,7 +324,7 @@ export default function AboutPage() {
                     <p className="text-[10px] text-zinc-300 font-medium mt-0.5 leading-snug">
                       {CONFIG_FLAGS.ptssSubsidyAccepted
                         ? "Approved PTSS smartcard operator"
-                        : "PTSS smartcards supported"}
+                        : "Ask when booking about subsidy use"}
                     </p>
                   </div>
                 </div>

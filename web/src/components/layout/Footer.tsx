@@ -34,13 +34,13 @@ export default function Footer() {
             <div className="flex items-center justify-center gap-2 text-zinc-300">
               <Accessibility className="w-4 h-4 text-amber-400 shrink-0" aria-hidden="true" />
               <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider">
-                Rear Ramp &amp; Lift
+                Wheelchair Accessible
               </span>
             </div>
             <div className="flex items-center justify-center gap-2 text-zinc-300">
               <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" aria-hidden="true" />
               <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider">
-                NDIS &amp; WA PTSS
+                Cash &amp; Card Accepted
               </span>
             </div>
             <div className="flex items-center justify-center gap-2 text-zinc-300">

@@ -23,7 +23,7 @@ const values: ValueItem[] = [
     id: "safety",
     step: "01",
     title: "SAFETY FIRST",
-    desc: "Certified restraint tie-downs & audits",
+    desc: "Careful boarding & passenger safety",
     icon: ShieldCheck,
     bgColor: "bg-[#059669]", // Vibrant emerald green
   },

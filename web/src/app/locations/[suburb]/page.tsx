@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!data) return {};
 
   const title = `${data.name} Wheelchair Taxi Perth WA | Maxi Cab 24/7`;
-  const description = `Wheelchair taxi in ${data.name}, Perth WA. Rear ramp & lift vans, up to 10 passengers. PTSS & NDIS transport options 24/7. Call +61 493 252 766.`;
+  const description = `Wheelchair taxi in ${data.name}, Metro Perth WA. Accessible vans for up to 10 passengers. Pre-book or same-day 24/7. Call +61 493 252 766.`;
 
   return {
     title: {
@@ -202,7 +202,7 @@ export default async function SuburbPage({ params }: Props) {
               </ul>
             </div>
             <div className="mt-6 pt-3 border-t border-zinc-800/80 text-[11px] text-zinc-400">
-              WA PTSS smartcards (formerly TUSS) and itemised NDIS invoices supported.
+              Cash and card accepted; ask when booking about WA PTSS or NDIS.
             </div>
           </div>
 
@@ -281,7 +281,7 @@ export default async function SuburbPage({ params }: Props) {
               {data.accessibilityFeatures}
             </p>
             <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed mb-6">
-              Our taxi vans are equipped with certified rear foldout ramps or hydraulic lifts, heavy-duty 4-point floor tie-down anchor straps, and independent lap/sash seatbelts. Passengers remain safely and comfortably seated in their manual or powered wheelchairs for the entire journey.
+              Our wheelchair accessible taxi vans serve {data.name} and Metro Perth 24/7. Confirm your wheelchair type when booking so we can plan a suitable pickup.
             </p>
 
             <div className="flex flex-wrap items-center gap-3">

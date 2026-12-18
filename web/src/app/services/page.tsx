@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Perth Wheelchair Taxi & Maxi Cab Services | 24/7",
     description:
-      "Perth wheelchair accessible taxi vans and 10-seater maxi cabs. Rear ramp or lift, PTSS & NDIS transport options 24/7.",
+      "Wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth. Pre-book or same-day 24/7.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
@@ -63,18 +63,18 @@ const servicesList = [
     tagline: "Girrawheen & Perth Metro",
     iconName: "Accessibility" as const,
     gradient: "sky" as const,
-    features: ["Ramp or Lift Access", "4-Point Tie-Downs", "Carers Welcome"],
+    features: ["Wheelchair Accessible", "Pre-Book or Same-Day", "Carers Welcome"],
     serviceHref: "/services/wheelchair-accessible-taxi",
     badgeText: "24/7",
   },
   {
     title: "NDIS & Medical Transport",
-    tagline: "NDIS · WA PTSS · Hospitals",
+    tagline: "Hospital & Clinic Travel",
     iconName: "HeartPulse" as const,
     gradient: "rose" as const,
-    features: ["Hospital Transfers", "WA PTSS Smartcards", "Itemised NDIS Invoices"],
+    features: ["Hospital Transfers", "Pre-Book or Same-Day", "Ask About PTSS/NDIS"],
     serviceHref: "/services/medical-ndis-transport",
-    badgeText: "NDIS",
+    badgeText: "Medical",
   },
   {
     title: "Group Maxi Cab",
@@ -87,10 +87,10 @@ const servicesList = [
   },
   {
     title: "Baby Seat Taxi",
-    tagline: "Pre-installed Child Seats",
+    tagline: "Child Seats on Request",
     iconName: "Baby" as const,
     gradient: "amber" as const,
-    features: ["Baby Capsules", "Child Seats", "Booster Seats"],
+    features: ["Child Seats on Request", "Confirm When Booking", "Family Travel"],
     serviceHref: "/services/baby-seat-taxi",
     badgeText: "Family",
   },
@@ -117,8 +117,8 @@ const servicesList = [
 const stats = [
   { value: "24/7", label: "Open 24/7", icon: Clock },
   { value: "10", label: "Max Passengers", icon: Users },
-  { value: "PTSS", label: "Smartcard (ex-TUSS)", icon: Star },
-  { value: "NDIS", label: "Invoices Provided", icon: ShieldCheck },
+  { value: "30 km", label: "Metro Perth Coverage", icon: Star },
+  { value: "Cash/Card", label: "Accepted", icon: ShieldCheck },
 ];
 
 const breadcrumbSchema = {
@@ -155,7 +155,7 @@ export default function ServicesPage() {
             </h1>
             {/* Answer-first opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              Perth Wheelchair Taxi Van provides accredited wheelchair accessible transport and 10-seater maxi cab services across metropolitan Perth. Whether travelling to hospital clinics, catching flights at Perth Airport (T1–T4), or heading out on Swan Valley tours, our rear ramp and lift vans ensure safe, dependable travel 24 hours a day.
+              Perth Wheelchair Taxi Van provides wheelchair accessible transport and 10-seater maxi cab services across Metro Perth, up to about 30 km from Girrawheen. Pre-book or request same-day travel 24 hours a day, with cash and card accepted.
             </p>
           </SlideUp>
         </div>

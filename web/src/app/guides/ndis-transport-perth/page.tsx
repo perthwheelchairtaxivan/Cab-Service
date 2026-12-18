@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "NDIS Transport in Perth | Participant Guide",
   },
   description:
-    "NDIS transport funding guide for Perth participants. Learn how Core Supports (Category 02) and itemised taxi invoices work for accessible travel.",
+    "General NDIS transport funding guide for Perth participants. Learn how self-managed and plan-managed transport works before booking.",
   alternates: {
     canonical: `${SITE_URL}/guides/ndis-transport-perth`,
   },
@@ -42,7 +42,7 @@ const articleSchema = {
       "@id": `${SITE_URL}/guides/ndis-transport-perth#article`,
       headline: "NDIS Transport in Perth: Essential Questions to Ask Providers",
       description:
-        "Comprehensive guide for self-managed and plan-managed NDIS participants funding commercial passenger transport under Core Supports Category 02 in Perth.",
+        "General guide for self-managed and plan-managed NDIS participants booking accessible wheelchair transport in Perth.",
       image: `${SITE_URL}/images/og-image.jpg`,
       inLanguage: "en-AU",
       mainEntityOfPage: `${SITE_URL}/guides/ndis-transport-perth`,
@@ -103,7 +103,16 @@ export default function NDISTransportGuidePage() {
 
           <div className="p-5 sm:p-6 bg-zinc-950 border-2 border-sky-500/40 rounded-2xl mb-4">
             <p className="text-sm sm:text-base text-zinc-200 leading-relaxed font-normal">
-              <strong>NDIS participants with Core Supports — Transport (Category 02) funding can claim commercial wheelchair taxi travel in Perth.</strong> Self-managed and plan-managed participants must ensure their provider supplies compliant tax invoices with an active ABN, origin, destination, and vehicle details to avoid reimbursement delays.
+              <strong>NDIS participants with transport funding in their plan may use commercial wheelchair taxi travel in Perth depending on their plan rules.</strong> See the official{" "}
+              <a
+                href="https://www.ndis.gov.au/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-amber-400 underline underline-offset-4 hover:text-amber-300"
+              >
+                NDIS website (ndis.gov.au)
+              </a>{" "}
+              and ask us when booking if you have NDIS questions.
             </p>
           </div>
         </SlideUp>
@@ -115,10 +124,19 @@ export default function NDISTransportGuidePage() {
             How NDIS Transport Funding Operates in WA
           </h2>
           <p className="mb-3">
-            Under the National Disability Insurance Scheme (NDIS), transport funding assists participants who cannot use public transport without substantial difficulty due to their disability. Transport allowances generally fall into Level 1, Level 2, or Level 3 funding tiers, paid into your NDIS plan periodically.
+            Under the National Disability Insurance Scheme (NDIS), transport funding assists participants who cannot use public transport without substantial difficulty due to their disability. Transport is treated as a stated support under NDIS plan rules.
           </p>
           <p>
-            When using commercial wheelchair taxis in Perth, self-managed participants pay for the trip directly and claim repayment via the NDIS myplace portal. Plan-managed participants can have itemised invoices forwarded directly to their plan management organisation (such as My Plan Manager, Plan Partners, or similar agencies) for payment.
+            Self-managed participants typically manage their own transport payments and keep receipts, while plan-managed participants work with their plan manager in line with their plan. Check{" "}
+            <a
+              href="https://www.ndis.gov.au/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-amber-400 underline underline-offset-4 hover:text-amber-300"
+            >
+              ndis.gov.au
+            </a>{" "}
+            for current rules.
           </p>
         </div>
 
@@ -129,37 +147,37 @@ export default function NDISTransportGuidePage() {
           <div className="space-y-4 my-4">
             <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
               <strong className="text-amber-400 font-bold block mb-1">
-                1. &ldquo;Do you supply compliant tax invoices with a registered ABN?&rdquo;
+                1. &ldquo;What payment methods do you accept?&rdquo;
               </strong>
               <p className="text-zinc-300 text-xs">
-                To claim NDIS funds, invoices must show a valid Australian Business Number (ABN), date of travel, passenger name, pickup and drop-off suburbs, vehicle identification, and itemised GST details.
+                Ask when booking about cash, card, and any NDIS or PTSS payment questions before your trip.
               </p>
             </div>
 
             <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
               <strong className="text-amber-400 font-bold block mb-1">
-                2. &ldquo;Will the van accommodate my specific powerchair dimensions?&rdquo;
+                2. &ldquo;Will the van suit my wheelchair type?&rdquo;
               </strong>
               <p className="text-zinc-300 text-xs">
-                Large powerchairs with headrests, tilt systems, or chin controls require at least 1,500 mm vertical door clearance and rated ramps. Always confirm your wheelchair height and combined weight.
+                Confirm your wheelchair type when booking so we can plan a suitable vehicle for your trip.
               </p>
             </div>
 
             <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
               <strong className="text-amber-400 font-bold block mb-1">
-                3. &ldquo;Do you have 4-point floor tie-downs and independent passenger lap/sash belts?&rdquo;
+                3. &ldquo;How many people can travel with me?&rdquo;
               </strong>
               <p className="text-zinc-300 text-xs">
-                Safety is non-negotiable. Qualified providers use commercial Q&apos;Straint or Unwin 4-point floor anchor systems plus Australian Standard occupant lap/sash safety belts.
+                Our maxi vans carry up to 10 passengers in total; tell us your group size when booking.
               </p>
             </div>
 
             <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
               <strong className="text-amber-400 font-bold block mb-1">
-                4. &ldquo;Can I book recurring transport for work, study, or therapy sessions?&rdquo;
+                4. &ldquo;Can I pre-book or request a same-day trip?&rdquo;
               </strong>
               <p className="text-zinc-300 text-xs">
-                Consistency is key for weekly hydrotherapy, physiotherapy, or vocational commitments. Booking directly with an independent van operator guarantees the same vehicle and familiar driver.
+                Yes. You can pre-book in advance or request a same-day pickup 24/7 across Metro Perth.
               </p>
             </div>
           </div>
@@ -168,7 +186,7 @@ export default function NDISTransportGuidePage() {
         <div className="p-6 bg-zinc-950 border border-sky-500/40 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
             <h3 className="text-base font-bold text-white uppercase">Need NDIS Transport in Perth?</h3>
-            <p className="text-xs text-zinc-400 mt-1">We supply itemised tax receipts for self-managed and plan-managed participants.</p>
+            <p className="text-xs text-zinc-400 mt-1">Cash and card accepted; ask when booking about NDIS or PTSS.</p>
           </div>
           <Link
             href="/services/medical-ndis-transport"

@@ -8,24 +8,24 @@ import Image from "next/image";
 const GALLERY_ITEMS = [
   {
     src: "/images/fleet-perth-skyline.webp",
-    alt: "Perth Wheelchair Taxi Van with deployed boarding ramp in front of Perth skyline",
+    alt: "Perth Wheelchair Taxi Van in front of Perth skyline",
     caption: "Perth Wheelchair Maxi Taxi",
     description:
-      "High-roof Toyota HiAce taxi van with automatic hydraulic wheelchair ramp, operating across Perth city and all suburbs.",
+      "White Toyota HiAce wheelchair-accessible maxi taxi van operating across Metro Perth.",
   },
   {
     src: "/images/fleet-ramp-deployed.webp",
-    alt: "Toyota HiAce rear entry with hydraulic lift lowered for easy wheelchair access",
-    caption: "Rear Hydraulic Wheelchair Lift",
+    alt: "Toyota HiAce rear entry for wheelchair access",
+    caption: "Rear Wheelchair Access",
     description:
-      "Heavy-duty motorized rear lift platform engineered for smooth, level boarding of manual and electric wheelchairs.",
+      "Purpose-built rear access entry for wheelchair passengers and companions across Metro Perth.",
   },
   {
     src: "/images/fleet-cabin-interior.webp",
-    alt: "Spacious interior cabin with BraunAbility lift system and comfortable seating",
-    caption: "Certified Accessible Cabin",
+    alt: "Spacious interior cabin seating inside Perth Wheelchair Taxi Van",
+    caption: "Spacious Accessible Cabin",
     description:
-      "Spacious passenger cabin equipped with certified restraint systems, heavy-duty floor anchors, and high-visibility grab handles.",
+      "Spacious passenger cabin with seating for up to 10 passengers across Metro Perth.",
   },
 ];
 

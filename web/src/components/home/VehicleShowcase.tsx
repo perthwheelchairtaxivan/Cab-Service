@@ -7,14 +7,12 @@ import Link from "next/link";
 import { SITE_CONFIG } from "@/config/site";
 
 const specs = [
-  { label: "Ramp & Lift System", value: "Rear foldout ramp or hydraulic lift with low 1:6 gradient for effortless boarding" },
-  { label: "Entrance Height", value: "1,550 mm vertical entrance clearance accommodating tall powerchairs and headrests" },
-  { label: "Restraint System", value: "4-point heavy-duty floor tie-down anchor system with lap/sash safety belt" },
-  { label: "Wheelchair Types", value: "Supports manual wheelchairs, electric powerchairs, and mobility scooters" },
-  { label: "Passenger Seating", value: "Carries up to 10 seated passengers, or wheelchair occupants plus companions" },
-  { label: "Child Restraints", value: "Rear-facing baby capsules, forward-facing child seats, and boosters on request" },
-  { label: "Climate Comfort", value: "Dual front and rear air-conditioning designed for Western Australian summers" },
-  { label: "Luggage Space", value: "Ample room for suitcases, folding mobility aids, luggage and sports gear" },
+  { label: "Accessible Van", value: "Wheelchair accessible taxi van; confirm your wheelchair type when booking" },
+  { label: "Booking Notice", value: "Pre-book in advance or request a same-day trip 24/7" },
+  { label: "Passenger Seating", value: "Up to 10 passengers in total" },
+  { label: "Child Seats", value: "Child seats on request; confirm when booking" },
+  { label: "Payment Methods", value: "Cash and card accepted; ask when booking about PTSS or NDIS" },
+  { label: "Service Area", value: "Metro Perth, up to about 30 km from Girrawheen" },
 ];
 
 export default function VehicleShowcase() {
@@ -38,8 +36,8 @@ export default function VehicleShowcase() {
     },
     {
       src: "/images/fleet-hiace-interior.webp",
-      alt: "Spacious interior cabin seating and rear hydraulic wheelchair lift inside Perth Wheelchair Taxi Van",
-      caption: "Interior Seating & Rear Lift",
+      alt: "Interior cabin seating inside Perth Wheelchair Taxi Van",
+      caption: "Interior Cabin Seating",
     },
   ];
 
@@ -53,7 +51,7 @@ export default function VehicleShowcase() {
           Accessible Vans &amp; Maxi Cabs
         </h2>
         <p className="text-zinc-400 text-xs sm:text-sm font-medium">
-          Built for safety, ease of boarding, and comfort. Up to 10 passengers with rear ramp or lift access.
+          Wheelchair accessible vans and 10-seater maxi cabs across Metro Perth, up to about 30 km from Girrawheen.
         </p>
       </div>
 
@@ -113,10 +111,10 @@ export default function VehicleShowcase() {
               </div>
               <div>
                 <h3 className="text-lg font-black text-white uppercase tracking-tight">
-                  Wheelchair Ramp &amp; Vehicle Standards
+                  Wheelchair &amp; Maxi Van Overview
                 </h3>
                 <p className="text-xs text-zinc-400">
-                  Fully compliant with Western Australia commercial passenger vehicle standards
+                  Pre-book or same-day transport across Metro Perth
                 </p>
               </div>
             </div>
@@ -137,7 +135,7 @@ export default function VehicleShowcase() {
             <div className="mt-6 pt-4 border-t border-zinc-800 flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-2 text-xs text-zinc-400">
                 <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" aria-hidden="true" />
-                <span>Certified 4-Point Tie-Down Restraints</span>
+                <span>Confirm your wheelchair type when booking</span>
               </div>
               <Link
                 href="/services/wheelchair-accessible-taxi"

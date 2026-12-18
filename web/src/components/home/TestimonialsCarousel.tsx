@@ -11,14 +11,14 @@ const standards = [
     icon: HeartHandshake,
     category: "Wheelchair Priority",
     description:
-      "Every passenger boards via a clean rear ramp or hydraulic lift. We take the time required to securely fasten all 4-point floor tie-downs and fit safety belts without rushing.",
+      "Dedicated wheelchair accessible taxi vans across Metro Perth. Confirm your wheelchair type when booking so we can plan a smooth pickup.",
   },
   {
-    title: "NDIS & PTSS Transparent Billing",
+    title: "Clear Payment & Subsidy Info",
     icon: FileText,
-    category: "Subsidies & Invoicing",
+    category: "Cash & Card",
     description:
-      "We support WA PTSS smartcards (effective 1 Oct 2025 replacing paper TUSS vouchers) and supply itemised tax invoices for NDIS participants.",
+      "We accept cash and card. Ask when booking about WA PTSS or NDIS transport options, or read our official WA DoT and NDIS guides.",
   },
   {
     title: "Punctual Advance Bookings",

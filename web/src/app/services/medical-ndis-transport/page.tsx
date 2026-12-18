@@ -14,14 +14,14 @@ export const metadata: Metadata = {
     absolute: "NDIS Taxi Service Perth | Medical & Wheelchair Van 24/7",
   },
   description:
-    "NDIS taxi service and medical appointment transport across Perth WA. WA PTSS smartcards (formerly TUSS) and NDIS invoices with rear ramp vans.",
+    "Medical and hospital appointment transport across Metro Perth, WA. Pre-book or same-day wheelchair accessible taxi vans. Ask when booking about PTSS or NDIS.",
   alternates: {
     canonical: `${SITE_URL}/services/medical-ndis-transport`,
   },
   openGraph: {
     title: "NDIS Taxi Service Perth | Medical & Wheelchair Van 24/7",
     description:
-      "NDIS taxi service and medical appointment transport across Perth WA. WA PTSS smartcards (formerly TUSS) and NDIS invoices with rear ramp vans.",
+      "Medical and hospital appointment transport across Metro Perth, WA. Pre-book or same-day wheelchair accessible taxi vans. Ask when booking about PTSS or NDIS.",
     url: `${SITE_URL}/services/medical-ndis-transport`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -39,20 +39,19 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "NDIS Taxi Service Perth | Medical & Wheelchair Van 24/7",
     description:
-      "NDIS taxi service and medical appointment transport across Perth WA. WA PTSS smartcards (formerly TUSS) and NDIS invoices with rear ramp vans.",
+      "Medical and hospital appointment transport across Metro Perth, WA. Pre-book or same-day wheelchair accessible taxi vans. Ask when booking about PTSS or NDIS.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
 
-// Reused from existing site copy on /services/medical-ndis-transport
 const ndisFAQs = [
   {
     q: "Can I use my NDIS plan for transport?",
-    a: "If your NDIS plan includes funding for Core Supports — Transport (Category 02), you can use our service.",
+    a: "NDIS participants may have transport funding in their plan; ask when booking and check the official NDIS guidelines at ndis.gov.au for your plan rules.",
   },
   {
-    q: "Do you provide NDIS tax invoices?",
-    a: "For self-managed participants, we issue digital tax invoices with registered ABN and trip details for claiming on the myplace portal. For plan-managed participants, we email invoices directly to your plan manager.",
+    q: "Do you accept cash, card, PTSS or NDIS?",
+    a: "We accept cash and card. Please ask when booking about WA PTSS subsidy use or NDIS payment options.",
   },
 ];
 
@@ -64,7 +63,7 @@ const serviceSchema = {
       "@id": `${SITE_URL}/services/medical-ndis-transport#service`,
       name: "NDIS Taxi Service & Medical Appointment Transport Perth",
       description:
-        "NDIS taxi service and medical appointment transport across Perth WA. WA PTSS (formerly TUSS) and itemised invoicing.",
+        "Medical and hospital appointment transport across Metro Perth, WA. Wheelchair accessible vans available 24/7.",
       provider: {
         "@type": "TaxiService",
         "@id": `${SITE_URL}/#business`,
@@ -139,7 +138,7 @@ export default function MedicalNDISPage() {
             </h1>
             {/* Answer-first 50-word opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              Perth Wheelchair Taxi Van provides dedicated medical transport and NDIS travel across all Perth hospitals and therapy clinics. We support Western Australia PTSS smartcards (formerly TUSS), supply compliant itemised NDIS invoices, and ensure punctual curbside pickup with rear ramps and certified tie-downs.
+              Perth Wheelchair Taxi Van provides medical and hospital transport across Metro Perth 24/7. Pre-book or request same-day pickups in our wheelchair accessible vans, with cash and card accepted. Ask when booking about PTSS or NDIS options.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -178,21 +177,30 @@ export default function MedicalNDISPage() {
             </p>
 
             <h3 className="text-lg font-black text-white uppercase tracking-tight pt-2">
-              NDIS Core Support (Category 02) Invoicing
+              NDIS &amp; Transport Funding Information
             </h3>
             <p>
-              If your NDIS plan includes funding for <strong>Core Supports — Transport (Category 02)</strong>, you can use our service. For self-managed participants, we issue digital tax invoices with registered ABN and trip details for claiming on the myplace portal. For plan-managed participants, we email invoices directly to your plan manager for automated payment.
+              Under the National Disability Insurance Scheme (NDIS), transport funding depends on your individual plan and management type. See the official{" "}
+              <a
+                href="https://www.ndis.gov.au/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-amber-400 underline underline-offset-4 hover:text-amber-300"
+              >
+                NDIS website (ndis.gov.au)
+              </a>{" "}
+              for current transport rules, and ask us when booking if you have NDIS questions.
             </p>
 
             <h3 className="text-lg font-black text-white uppercase tracking-tight pt-2">
-              WA PTSS Smartcard Subsidy (Formerly TUSS)
+              WA PTSS Subsidies (Formerly TUSS)
             </h3>
             <p>
-              Effective 1 October 2025, paper TUSS vouchers have been replaced by the WA Department of Transport&apos;s electronic Passenger Transport Subsidy Scheme (PTSS) smartcard. The standard subsidy covers 50% up to $25 per trip, and the wheelchair subsidy covers 75% up to $35 per trip in an authorized wheelchair-accessible taxi. Your driver processes your PTSS card through the vehicle terminal, leaving only the remaining co-payment to settle. Read our{" "}
+              Effective 1 October 2025, paper TUSS vouchers were replaced by the WA Department of Transport&apos;s electronic Passenger Transport Subsidy Scheme (PTSS) smartcard (50% up to $25 standard; 75% up to $35 in a wheelchair-accessible taxi, with interstate paper vouchers still accepted). Ask when booking about subsidy use, and read our{" "}
               <Link href="/guides/how-to-use-ptss-wheelchair-taxi-wa" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
-                WA PTSS &amp; TUSS wheelchair taxi guide
+                Read our WA PTSS (formerly TUSS) guide
               </Link>{" "}
-              for details.
+              for official WA DoT details.
             </p>
           </div>
 

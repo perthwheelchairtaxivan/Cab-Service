@@ -24,7 +24,7 @@ const serviceSchema = {
   "@type": "Service",
   name: "Swan Valley Maxi Taxi & Perth Event Transport",
   description:
-    "Swan Valley wine tours, wedding guest charters, and private event transport in Perth. 10-seater maxi cabs with rear wheelchair ramp access.",
+    "Swan Valley wine tours, wedding guest charters, and private event transport in Perth. Wheelchair accessible 10-seater maxi cabs.",
   provider: {
     "@type": "TaxiService",
     name: "Perth Wheelchair Taxi Van",
@@ -92,7 +92,7 @@ export default function ToursAndEventsTransportPage() {
                 Looking for a private Swan Valley wine tour or event maxi taxi in Perth? We provide dedicated 10-seater maxi vans with full wheelchair accessibility for winery day tours, wedding guest transfers, RAC Arena concerts, and Crown Perth celebrations. Enjoy fixed charter pricing, door-to-door multi-stop pickups, and guaranteed return transport 24 hours a day.
               </p>
               <p className="mt-3 text-sm text-amber-300 font-semibold">
-                Every vehicle includes a certified rear ramp and 4-point Q&apos;Straint tie-downs alongside seating for up to 10 ambulatory passengers.
+                Wheelchair accessible maxi taxi vans carrying up to 10 passengers across Metro Perth.
               </p>
             </SlideUp>
 
@@ -133,7 +133,7 @@ export default function ToursAndEventsTransportPage() {
                   Planning a special day out shouldn&apos;t be stressful. Whether you are arranging a full-day Swan Valley winery tour, attending an AFL match at Optus Stadium, or celebrating a wedding reception, our high-roof maxi vans ensure everyone travels comfortably together.
                 </p>
                 <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
-                  Our ramp-equipped vehicles accommodate manual and powered wheelchairs, with room for companions to ride alongside in dual-zone climate-controlled comfort (carrying up to 10 passengers in total).
+                  Our wheelchair accessible vans accommodate companions and groups of up to 10 passengers in dual-zone climate-controlled comfort. Confirm your wheelchair type when booking.
                 </p>
               </div>
 

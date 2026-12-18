@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     absolute: "Perth Airport Maxi Taxi & Wheelchair Transfers",
   },
   description:
-    "24/7 Perth Airport maxi taxi transfers for Terminals T1, T2, T3 & T4. Wheelchair accessible vans with ramp or lift, 10 passengers & luggage. Book online.",
+    "24/7 Perth Airport maxi taxi transfers for Terminals T1, T2, T3 & T4. Wheelchair accessible vans for up to 10 passengers. Book online.",
   alternates: {
     canonical: `${SITE_URL}/services/airport-transfers`,
   },
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Perth Airport Maxi Taxi | Wheelchair Airport Transfers",
     description:
-      "24/7 Perth Airport maxi taxi transfers for Terminals T1, T2, T3 & T4. Wheelchair accessible vans with ramp or lift, 10 passengers & luggage.",
+      "24/7 Perth Airport maxi taxi transfers for Terminals T1, T2, T3 & T4. Wheelchair accessible vans for up to 10 passengers.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
@@ -51,7 +51,7 @@ const serviceSchema = {
       "@id": `${SITE_URL}/services/airport-transfers#service`,
       name: "Perth Airport Maxi Taxi & Wheelchair Transfers",
       description:
-        "Specialised airport transfer service connecting metropolitan Perth to Terminals T1, T2, T3, and T4 with wheelchair accessible ramps and 10-seater capacity.",
+        "Specialised airport transfer service connecting Metro Perth to Terminals T1, T2, T3, and T4 with wheelchair accessible vans and 10-seater capacity.",
       provider: {
         "@type": "TaxiService",
         "@id": `${SITE_URL}/#business`,
@@ -110,7 +110,7 @@ export default function AirportTransfersPage() {
             </h1>
             {/* Answer-first 50-word opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              Need a 24/7 Perth Airport maxi taxi or wheelchair accessible airport transfer? Perth Wheelchair Taxi Van provides direct curbside drop-offs and pickups across Terminals T1, T2, T3, and T4. With flight monitoring, rear foldout ramps, space for 10 passengers, and ample luggage volume, we guarantee punctual airport transport.
+              Need a 24/7 Perth Airport maxi taxi or wheelchair accessible airport transfer? Perth Wheelchair Taxi Van provides pickups and drop-offs across Terminals T1, T2, T3, and T4. Pre-book or request same-day travel for up to 10 passengers, with cash and card accepted.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -158,7 +158,7 @@ export default function AirportTransfersPage() {
               FIFO Workers &amp; Family Holiday Travel
             </h3>
             <p>
-              Western Australia&apos;s mining industry relies on dependable FIFO transfers. Our vans carry FIFO crews with large gear bags to Terminal 2 with zero fuss. Travelling families also enjoy pre-installed baby capsules, child seats, and booster seats upon request, ensuring complete compliance with WA road safety legislation.
+              Western Australia&apos;s mining industry relies on dependable FIFO transfers. Our vans carry FIFO crews with gear bags to Terminal 2. Travelling families can also request child seats; confirm when booking.
             </p>
           </div>
 

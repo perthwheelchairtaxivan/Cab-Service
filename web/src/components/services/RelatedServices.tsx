@@ -11,22 +11,22 @@ const ALL_SERVICES: ServiceLinkItem[] = [
   {
     title: "Wheelchair Accessible Taxi",
     slug: "wheelchair-accessible-taxi",
-    desc: "Rear ramp or lift van with restraints for manual and powered wheelchairs across Perth.",
+    desc: "Wheelchair accessible taxi vans across Metro Perth 24/7. Confirm your wheelchair type when booking.",
   },
   {
     title: "NDIS & Medical Transport",
     slug: "medical-ndis-transport",
-    desc: "Hospital visits, therapy appointments, itemised NDIS invoices and WA PTSS smartcards.",
+    desc: "Hospital visits and therapy appointments across Metro Perth. Ask when booking about PTSS or NDIS.",
   },
   {
     title: "Group Maxi Cab Charters",
     slug: "group-maxi-cab",
-    desc: "Taxi vans for up to 10 passengers with flexible seating for family, carers, and groups.",
+    desc: "Taxi vans for up to 10 passengers for family, carers, and groups across Metro Perth.",
   },
   {
     title: "Baby Seat Maxi Taxi",
     slug: "baby-seat-taxi",
-    desc: "Baby capsules and booster seats on request for safe family travel across Perth.",
+    desc: "Child seats on request; confirm when booking for family travel across Metro Perth.",
   },
   {
     title: "Perth Airport Transfers",

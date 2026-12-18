@@ -105,7 +105,7 @@ export default function ServiceAreaSection() {
             href="/locations"
             className="inline-flex items-center gap-1.5 text-xs font-black text-amber-400 hover:text-amber-300 uppercase tracking-wider"
           >
-            <span>View All Suburbs</span>
+            <span>View all 20 Perth service areas</span>
             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
           </Link>
         </div>

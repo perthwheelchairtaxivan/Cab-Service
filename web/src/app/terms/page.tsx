@@ -81,14 +81,14 @@ export default function TermsAndConditionsPage() {
             <div>
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">3. Airport Pickups &amp; Flight Delays</h2>
               <p>
-                For Perth Airport (T1, T2, T3, T4) pickups, our dispatch plans around your flight schedule. Passengers are met at the designated terminal commercial pickup area with ramps or lift prepped.
+                For Perth Airport (T1, T2, T3, T4) pickups, our dispatch plans around your flight schedule. Passengers are met at the designated terminal commercial pickup area.
               </p>
             </div>
 
             <div>
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">4. Wheelchair &amp; Restraint Compliance</h2>
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">4. Wheelchair &amp; Safety Guidelines</h2>
               <p>
-                Safety is paramount. All wheelchairs, electric powerchairs, and mobility scooters are secured using certified 4-point chassis tie-downs and Australian standard passenger lap/sash belts. Passengers must follow the driver&apos;s safety instructions during ramp loading and restraint fastening.
+                Safety is paramount. Confirm your wheelchair type when booking so we can plan a suitable vehicle, and please follow the driver&apos;s safety instructions during boarding and travel.
               </p>
             </div>
 

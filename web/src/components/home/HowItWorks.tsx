@@ -25,7 +25,7 @@ const steps = [
     step: "3",
     title: "Punctual Pickup",
     description:
-      "Driver arrives early with ramps or pre-installed child seats, ready for smooth transit.",
+      "Driver arrives at your scheduled pickup time across Metro Perth, ready for smooth transit.",
     hoverColor: "group-hover:bg-sky-400 group-hover:text-black",
     colorAccent: "text-sky-400",
   },

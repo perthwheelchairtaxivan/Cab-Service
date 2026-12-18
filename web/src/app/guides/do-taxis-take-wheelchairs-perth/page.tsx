@@ -11,14 +11,14 @@ export const metadata: Metadata = {
     absolute: "Do Taxis Take Wheelchairs in Perth? | 24/7 Guide",
   },
   description:
-    "Do Perth taxis carry wheelchairs? Learn which vehicles fit powerchairs, rear ramp requirements, WA PTSS smartcards, and how to pre-book 24/7.",
+    "Do Perth taxis carry wheelchairs? Learn about standard sedans vs wheelchair accessible vans, confirming your chair type, and how to pre-book 24/7.",
   alternates: {
     canonical: `${SITE_URL}/guides/do-taxis-take-wheelchairs-perth`,
   },
   openGraph: {
     title: "Do Taxis Take Wheelchairs in Perth? | Accessible Taxi Guide",
     description:
-      "Everything you need to know about wheelchair transport in Perth: ramp access, vehicle types, and booking advice.",
+      "Everything you need to know about wheelchair transport in Perth: vehicle types and booking advice.",
     url: `${SITE_URL}/guides/do-taxis-take-wheelchairs-perth`,
     type: "article",
     siteName: SITE_CONFIG.name,
@@ -42,7 +42,7 @@ const articleSchema = {
       "@id": `${SITE_URL}/guides/do-taxis-take-wheelchairs-perth#article`,
       headline: "Do Taxis Take Wheelchairs in Perth, Western Australia?",
       description:
-        "Comprehensive guide explaining wheelchair taxi accessibility, ramp systems, four-point tie-downs, and booking procedures across Perth.",
+        "Comprehensive guide explaining wheelchair taxi accessibility and booking procedures across Metro Perth.",
       image: `${SITE_URL}/images/og-image.jpg`,
       inLanguage: "en-AU",
       mainEntityOfPage: `${SITE_URL}/guides/do-taxis-take-wheelchairs-perth`,
@@ -104,7 +104,7 @@ export default function DoTaxisTakeWheelchairsPage() {
           {/* Answer-first 50-word opening paragraph */}
           <div className="p-5 sm:p-6 bg-zinc-950 border-2 border-amber-400/40 rounded-2xl mb-4">
             <p className="text-sm sm:text-base text-zinc-200 leading-relaxed font-normal">
-              <strong>Yes, specialised wheelchair accessible taxis and maxi cabs take wheelchairs in Perth.</strong> Standard passenger sedans only carry folding wheelchairs in the boot. For passengers who travel seated in their manual or powered wheelchair, purpose-built maxi taxi vans fitted with rear foldout ramps or hydraulic lifts and certified four-point tie-downs are required.
+              <strong>Yes, specialised wheelchair accessible taxis and maxi cabs take wheelchairs in Perth.</strong> Standard passenger sedans only carry folding wheelchairs in the boot, whereas dedicated wheelchair accessible vans are built for passengers who need accessible boarding. Confirm your wheelchair type when booking.
             </p>
           </div>
         </SlideUp>
@@ -119,29 +119,29 @@ export default function DoTaxisTakeWheelchairsPage() {
             Many first-time visitors and newly injured passengers assume any Perth taxi can accommodate a wheelchair. Under Western Australia commercial vehicle regulations, regular sedans and standard rideshares cannot transport passengers while seated in a wheelchair. A passenger must be physically able to transfer into the car seat, and the wheelchair must fold into the boot.
           </p>
           <p>
-            For passengers using electric powerchairs, tilt-in-space chairs, or mobility scooters—or those unable to transfer safely—a dedicated <strong>wheelchair accessible taxi van</strong> is necessary. These vehicles feature reinforced chassis, commercial door clearances (over 1,500 mm), and specialized boarding equipment.
+            For passengers who cannot transfer safely into a standard car seat, a dedicated <strong>wheelchair accessible taxi van</strong> is necessary. Confirm your wheelchair type when booking so we can plan a suitable vehicle.
           </p>
         </div>
 
         <div>
           <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
-            How Ramps and Restraint Systems Work
+            How to Book a Wheelchair Accessible Van
           </h2>
           <p className="mb-3">
-            Boarding an accessible van is straightforward with an accredited driver:
+            Pre-book or request a same-day pickup across Metro Perth:
           </p>
           <ul className="space-y-2.5 my-4 pl-2">
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" aria-hidden="true" />
-              <span><strong>Rear Boarding:</strong> The vehicle deploys a counterbalanced aluminium ramp or hydraulic lift directly onto the curbside or road surface.</span>
+              <span><strong>Confirm Wheelchair Type:</strong> Let us know your wheelchair type when booking so we can plan your pickup.</span>
             </li>
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" aria-hidden="true" />
-              <span><strong>4-Point Floor Anchors:</strong> Heavy-duty retractable Q&apos;Straint or Unwin straps lock the front and rear of the wheelchair frame to the vehicle floor.</span>
+              <span><strong>Group &amp; Companions:</strong> Up to 10 passengers in total can travel; tell us your group size when booking.</span>
             </li>
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" aria-hidden="true" />
-              <span><strong>Occupant Lap/Sash Belt:</strong> A dedicated commercial vehicle seatbelt secures the passenger independently of the wheelchair&apos;s own postural harness.</span>
+              <span><strong>Payment &amp; Subsidies:</strong> Cash and card are accepted; ask when booking about WA PTSS or NDIS options.</span>
             </li>
           </ul>
         </div>

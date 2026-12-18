@@ -74,14 +74,14 @@ export default function PrivacyPolicyPage() {
             <div>
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">2. How We Use Your Information</h2>
               <p>
-                Your personal details are used exclusively to coordinate your transport, allocate the appropriate vehicle, monitor arrival times, issue booking confirmations and tax receipts, and facilitate NDIS or TUSS claims where applicable. We never sell, rent, or trade your personal information to third parties.
+                Your personal details are used exclusively to coordinate your transport, allocate the appropriate vehicle, monitor arrival times, and issue booking confirmations and tax receipts. We never sell, rent, or trade your personal information to third parties.
               </p>
             </div>
 
             <div>
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">3. Payment &amp; Security</h2>
               <p>
-                In-vehicle payments are processed through secure, bank-grade EFTPOS terminals compliant with Australian payment standards. We do not store full credit card numbers on our servers. Invoices sent for NDIS plan management contain only necessary service verification data.
+                In-vehicle payments are processed through secure, bank-grade EFTPOS terminals compliant with Australian payment standards. We do not store full credit card numbers on our servers.
               </p>
             </div>
 

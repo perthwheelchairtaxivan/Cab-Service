@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     template: "%s | Perth Wheelchair Taxi Van",
   },
   description:
-    "Perth wheelchair accessible taxi vans and 10-seater maxi cabs with rear ramp or lift access. WA PTSS (formerly TUSS) & NDIS transport options. Call or WhatsApp +61 493 252 766.",
+    "Wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth, WA. Pre-book or same-day. Call or WhatsApp +61 493 252 766.",
   applicationName: "Perth Wheelchair Taxi Van",
   authors: [{ name: "Perth Wheelchair Taxi Van" }],
   generator: "Next.js",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: "Wheelchair Taxi & Maxi Taxi Perth | Accessible Vans 24/7",
     description:
-      "Perth wheelchair accessible taxi vans and 10-seater maxi cabs with rear ramp or lift access. WA PTSS (formerly TUSS) & NDIS transport options. Call or WhatsApp +61 493 252 766.",
+      "Wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth, WA. Pre-book or same-day. Call or WhatsApp +61 493 252 766.",
     images: [
       {
         url: `${SITE_URL}/images/perth-wheelchair-taxi-hero.jpg`,
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Wheelchair Taxi & Maxi Taxi Perth | Accessible Vans 24/7",
     description:
-      "Perth wheelchair accessible taxi vans and 10-seater maxi cabs with rear ramp or lift access. WA PTSS (formerly TUSS) & NDIS transport options. Call or WhatsApp +61 493 252 766.",
+      "Wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth, WA. Pre-book or same-day. Call or WhatsApp +61 493 252 766.",
     images: [`${SITE_URL}/images/perth-wheelchair-taxi-hero.jpg`],
   },
   verification: {
@@ -105,7 +105,7 @@ const businessSchema = {
       currenciesAccepted: "AUD",
       paymentAccepted: CONFIG_FLAGS.ptssSubsidyAccepted && CONFIG_FLAGS.ndisBillingAccepted
         ? "Cash, Credit Card, EFTPOS, WA PTSS Smartcard, NDIS Itemized Invoice"
-        : "Cash, Credit Card, EFTPOS, WA PTSS Smartcard, NDIS Invoicing",
+        : "Cash, Credit Card, EFTPOS",
       address: {
         "@type": "PostalAddress",
         addressLocality: SITE_CONFIG.baseLocation.suburb,
@@ -138,17 +138,12 @@ const businessSchema = {
       amenityFeature: [
         {
           "@type": "LocationFeatureSpecification",
-          name: "Wheelchair Accessible Rear Ramp or Hydraulic Lift",
+          name: "Wheelchair Accessible Taxi Vans",
           value: true,
         },
         {
           "@type": "LocationFeatureSpecification",
-          name: "4-Point Heavy-Duty Floor Tie-Down Anchors",
-          value: true,
-        },
-        {
-          "@type": "LocationFeatureSpecification",
-          name: "Baby Capsules and Child Booster Seats Available",
+          name: "Child Seats Available on Request",
           value: true,
         },
         {
@@ -213,7 +208,7 @@ const businessSchema = {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
-              name: "Taxi with Baby and Booster Seats",
+              name: "Taxi with Child Seats on Request",
               url: `${SITE_URL}/services/baby-seat-taxi`,
             },
           },

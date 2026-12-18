@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     absolute: "Wheelchair Taxi Perth FAQs | PTSS & Booking",
   },
   description:
-    "Answers on Perth wheelchair taxi ramps, 4-point tie-downs, 10-seater maxi cabs, WA PTSS smartcards, NDIS invoicing, and 24/7 airport bookings.",
+    "Answers on Perth wheelchair taxi vans, 10-seater maxi cabs, child seats on request, WA PTSS & NDIS info, and 24/7 bookings.",
   alternates: {
     canonical: `${SITE_URL}/faq`,
   },
@@ -76,7 +76,7 @@ export default function FAQPage() {
               Wheelchair &amp; Maxi Taxi Perth FAQs
             </h1>
             <p className="text-lg lg:text-xl text-slate-300 leading-relaxed">
-              Answers to essential questions about Perth wheelchair taxis, vehicle specifications, and booking policies. Learn how our rear ramps accommodate wheelchairs, how WA PTSS smartcards (formerly TUSS) work, and how to reserve a 10-seater maxi cab 24 hours a day.
+              Answers to essential questions about Perth wheelchair taxis, 10-seater maxi cabs, and booking policies. Learn how pre-book and same-day bookings work, and what to confirm before your trip.
             </p>
           </SlideUp>
         </div>
