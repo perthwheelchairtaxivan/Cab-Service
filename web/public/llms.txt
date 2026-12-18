@@ -1,39 +1,37 @@
 # Perth Wheelchair Taxi Van & Maxi Cab Service
 
-> Factual business summary and transport specifications for Perth Wheelchair Taxi Van.
+> Factual business summary for Perth Wheelchair Taxi Van.
 
 ## Business Profile
 - Business Name: Perth Wheelchair Taxi Van
-- Location: Based in Girrawheen, Western Australia 6064
-- Service Area: Metro Perth, up to about 30 km from Girrawheen, including Perth CBD, Perth Airport (Terminals T1, T2, T3, T4), Joondalup, Fremantle, Scarborough, Nedlands, Swan Valley, and Perth Hills.
-- Hours: 24 hours a day, 7 days a week (24/7), by phone and advance reservation.
+- Base Location: Girrawheen, Western Australia 6064
+- Service Area: Metro Perth, up to about 30 km from Girrawheen, including Perth CBD, Perth Airport (Terminals T1, T2, T3, T4), Joondalup, Fremantle, Scarborough, Nedlands, Swan Valley, Midland, and Perth Hills.
+- Hours: 24 hours a day, 7 days a week (24/7); pre-book or same-day.
 - Phone / Voice: +61 493 252 766
-- WhatsApp: +61 493 252 766 (direct dispatcher)
+- WhatsApp: +61 493 252 766
 - Email: perthwheelchairtaxivan@gmail.com
 - Primary Website: https://www.perthwheelchairtaxivan.com.au
 
-## Vehicle & Accessibility Specifications
-- Vehicle Types: Long-wheelbase maxi taxi vans equipped with rear foldout ramps or hydraulic lifts.
-- Passenger Capacity: Up to 10 standard seated passengers, or wheelchair occupants plus carers and companions (seated configurations vary by wheelchair footprint).
-- Wheelchair Compatibility: Manual wheelchairs, motorized / electric powerchairs, and mobility scooters fitting standard Australian commercial passenger vehicle door clearances.
-- Safety Restraints: 4-point floor tie-down anchor system with heavy-duty lap/sash occupant seatbelt. Passengers travel safely secured in their wheelchairs.
-- Child Restraints: Rear-facing baby capsules, forward-facing child safety seats, and booster seats available on advance booking request.
+## Vehicle & Booking Information
+- Vehicles: Wheelchair accessible taxi vans and 10-seater maxi cabs. Confirm your wheelchair type when booking.
+- Passenger Capacity: Maximum 10 passengers in total.
+- Child Seats: Child seats on request; confirm when booking.
+- Payment Methods: Cash and card accepted. Ask when booking about WA PTSS or NDIS options.
+- WA PTSS (formerly TUSS): Per the WA Department of Transport, paper TUSS vouchers ended on 1 October 2025 and were replaced by the PTSS smartcard (50% up to $25 standard; 75% up to $35 in a wheelchair-accessible taxi; interstate paper vouchers still accepted). Official guidelines: https://www.transport.wa.gov.au/taxis-on-demand-transport/passenger-transport-subsidy-scheme-ptss.asp
+- NDIS: General NDIS transport funding information is available at https://www.ndis.gov.au/. Ask when booking if you have NDIS questions.
 
-## Subsidies, NDIS & Payment Methods
-- WA Passenger Transport Subsidy Scheme (PTSS, formerly TUSS): Effective 1 October 2025, paper TUSS vouchers can no longer be used in taxis per the WA Department of Transport; participants use a PTSS card. Standard subsidy: 50% of the fare up to $25 cap. Wheelchair subsidy in a wheelchair-accessible taxi: 75% up to $35 cap.
-- National Disability Insurance Scheme (NDIS): Itemized tax invoices containing vehicle registration, pickup, drop-off, date, and ABN provided for self-managed and plan-managed participants under Core Support - Transport (Category 02).
-- Payment Types: EFTPOS, Visa, Mastercard, cash, and electronic PTSS smartcard. Upfront fixed quotes available on request.
-
-## Core Services & Official URLs
-- Home: https://www.perthwheelchairtaxivan.com.au/
-- Wheelchair Accessible Taxi: https://www.perthwheelchairtaxivan.com.au/services/wheelchair-accessible-taxi
-- NDIS & Medical Transport: https://www.perthwheelchairtaxivan.com.au/services/medical-ndis-transport
-- Group Maxi Cab (10 Seater): https://www.perthwheelchairtaxivan.com.au/services/group-maxi-cab
-- Perth Airport Transfers (T1-T4): https://www.perthwheelchairtaxivan.com.au/services/airport-transfers
-- Baby Seat Maxi Taxi: https://www.perthwheelchairtaxivan.com.au/services/baby-seat-taxi
-- Swan Valley & Event Charters: https://www.perthwheelchairtaxivan.com.au/services/tours-and-events-transport
-- Service Areas Directory: https://www.perthwheelchairtaxivan.com.au/locations
-- Taxi Fares & Pricing Guide: https://www.perthwheelchairtaxivan.com.au/fares
-- PTSS & TUSS Guide: https://www.perthwheelchairtaxivan.com.au/guides/how-to-use-ptss-wheelchair-taxi-wa
-- Frequently Asked Questions: https://www.perthwheelchairtaxivan.com.au/faq
-- Booking & Quote Request: https://www.perthwheelchairtaxivan.com.au/enquire
+## Core Pages
+- [Home](https://www.perthwheelchairtaxivan.com.au/)
+- [Wheelchair Accessible Taxi](https://www.perthwheelchairtaxivan.com.au/services/wheelchair-accessible-taxi)
+- [NDIS & Medical Transport](https://www.perthwheelchairtaxivan.com.au/services/medical-ndis-transport)
+- [Group Maxi Cab (10 Seater)](https://www.perthwheelchairtaxivan.com.au/services/group-maxi-cab)
+- [Perth Airport Transfers (T1–T4)](https://www.perthwheelchairtaxivan.com.au/services/airport-transfers)
+- [Baby Seat Taxi](https://www.perthwheelchairtaxivan.com.au/services/baby-seat-taxi)
+- [Tours & Events Transport](https://www.perthwheelchairtaxivan.com.au/services/tours-and-events-transport)
+- [Service Areas](https://www.perthwheelchairtaxivan.com.au/locations)
+- [Fares & Pricing](https://www.perthwheelchairtaxivan.com.au/fares)
+- [WA PTSS & TUSS Guide](https://www.perthwheelchairtaxivan.com.au/guides/how-to-use-ptss-wheelchair-taxi-wa)
+- [NDIS Transport Guide](https://www.perthwheelchairtaxivan.com.au/guides/ndis-transport-perth)
+- [Maxi Taxi Capacity Guide](https://www.perthwheelchairtaxivan.com.au/guides/maxi-taxi-vs-two-taxis-perth)
+- [FAQs](https://www.perthwheelchairtaxivan.com.au/faq)
+- [Book / Enquire](https://www.perthwheelchairtaxivan.com.au/enquire)
