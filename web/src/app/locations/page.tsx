@@ -97,7 +97,15 @@ export default function LocationsPage() {
           </h1>
           {/* Answer-first 50-word opening paragraph */}
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-            Perth Wheelchair Taxi Van delivers 24/7 accessible passenger transport across Metro Perth, up to about 30 km from Girrawheen. We service hospitals, residential care, shopping precincts, and Perth Airport Terminals T1–T4 with rear ramp or lift access vans and 10-seater maxi cabs.
+            Perth Wheelchair Taxi Van provides 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth, up to about 30 km from Girrawheen. Pre-book or request a same-day trip for hospital visits, local outings, and{" "}
+            <Link href="/services/airport-transfers" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              Perth Airport transfers
+            </Link>
+            , or{" "}
+            <Link href="/guides/how-to-use-ptss-wheelchair-taxi-wa" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              read our WA PTSS (formerly TUSS) guide
+            </Link>
+            .
           </p>
 
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
