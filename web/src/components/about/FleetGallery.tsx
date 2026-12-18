@@ -11,11 +11,11 @@ const GALLERY_ITEMS = [
     alt: "Perth Wheelchair Taxi Van in front of Perth skyline",
     caption: "Perth Wheelchair Maxi Taxi",
     description:
-      "White Toyota HiAce wheelchair-accessible maxi taxi van operating across Metro Perth.",
+      "Wheelchair-accessible maxi taxi van operating across Metro Perth.",
   },
   {
     src: "/images/fleet-ramp-deployed.webp",
-    alt: "Toyota HiAce rear entry for wheelchair access",
+    alt: "Wheelchair accessible taxi van rear entry",
     caption: "Rear Wheelchair Access",
     description:
       "Purpose-built rear access entry for wheelchair passengers and companions across Metro Perth.",

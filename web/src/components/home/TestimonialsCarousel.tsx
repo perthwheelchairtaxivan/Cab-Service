@@ -23,14 +23,14 @@ const standards = [
   {
     title: "Punctual Advance Bookings",
     icon: Clock,
-    category: "Reliability Guarantee",
+    category: "Pre-Book & Same-Day",
     description:
       "Medical appointments and airport flights cannot wait. When you reserve in advance, your vehicle is scheduled directly with your driver so you are never left wondering.",
   },
   {
     title: "Safety & Driver Care",
     icon: ShieldCheck,
-    category: "Accredited Service",
+    category: "Metro Perth Service",
     description:
       "Our vehicles are maintained to Western Australian commercial passenger standards, equipped with dual air-conditioning, clean interior cabins, and certified child safety restraints.",
   },

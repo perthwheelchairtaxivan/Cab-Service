@@ -10,18 +10,18 @@ import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Wheelchair Taxi Perth | White Toyota Hiace Vans 24/7",
+    absolute: "Wheelchair Taxi Perth | Accessible Vans 24/7",
   },
   description:
-    "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen). Pre-book or same-day White Toyota Hiace accessible cabs. Call +61 493 252 766.",
+    "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen). Pre-book or same-day accessible cabs for up to 10 passengers. Call +61 493 252 766.",
   keywords: null,
   alternates: {
     canonical: `${SITE_URL}/services/wheelchair-accessible-taxi`,
   },
   openGraph: {
-    title: "Wheelchair Taxi Perth | White Toyota Hiace Vans 24/7",
+    title: "Wheelchair Taxi Perth | Accessible Vans 24/7",
     description:
-      "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen). Pre-book or same-day White Toyota Hiace accessible cabs. Call +61 493 252 766.",
+      "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen). Pre-book or same-day accessible cabs for up to 10 passengers. Call +61 493 252 766.",
     url: `${SITE_URL}/services/wheelchair-accessible-taxi`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wheelchair Taxi Perth | White Toyota Hiace Vans 24/7",
+    title: "Wheelchair Taxi Perth | Accessible Vans 24/7",
     description:
-      "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen). Pre-book or same-day White Toyota Hiace accessible cabs. Call +61 493 252 766.",
+      "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen). Pre-book or same-day accessible cabs for up to 10 passengers. Call +61 493 252 766.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
@@ -134,7 +134,7 @@ const serviceSchema = {
 
 export default function WheelchairTaxiPage() {
   const specs = [
-    { title: "Accessible Vehicle", detail: "White Toyota Hiace wheelchair accessible taxi van serving Metro Perth 24/7" },
+    { title: "Accessible Vehicle", detail: "Wheelchair accessible taxi van serving Metro Perth 24/7" },
     { title: "Wheelchair Booking", detail: "Confirm your wheelchair type when booking so we can plan a suitable pickup" },
     { title: "Passenger Capacity", detail: "Maximum 10 passengers in total, allowing carers and family to travel together" },
     { title: "Booking Notice", detail: "Pre-book in advance or request a same-day trip via phone, WhatsApp, or online" },
@@ -166,7 +166,7 @@ export default function WheelchairTaxiPage() {
               Wheelchair Taxi <span className="text-amber-400">Service in Perth</span>
             </h1>
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              Perth Wheelchair Taxi Van operates wheelchair accessible White Toyota Hiace vans across Metro Perth, up to about 30 km from Girrawheen, 24/7. Pre-book or request a same-day pickup for up to 10 passengers, and confirm your wheelchair type when booking. Cash and card are accepted.
+              Perth Wheelchair Taxi Van operates wheelchair accessible vans across Metro Perth, up to about 30 km from Girrawheen, 24/7. Pre-book or request a same-day pickup for up to 10 passengers, and confirm your wheelchair type when booking. Cash and card are accepted.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">

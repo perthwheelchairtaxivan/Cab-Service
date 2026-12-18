@@ -29,7 +29,7 @@ const breadcrumbSchema = {
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Perth Wheelchair Taxi Van. Dedicated wheelchair accessible transport, WA accredited drivers, and 10-seater maxi cabs serving Perth, WA.",
+    "Learn about Perth Wheelchair Taxi Van. Dedicated wheelchair accessible transport and 10-seater maxi cabs serving Metro Perth, WA.",
   alternates: {
     canonical: `${SITE_URL}/about`,
   },
@@ -230,7 +230,7 @@ export default function AboutPage() {
                 Accessible Vehicle Showcase
               </h2>
               <p className="mt-3 text-zinc-400 text-sm max-w-xl leading-relaxed">
-                Take a look inside our wheelchair-accessible Toyota HiAce maxi taxi vans serving Metro Perth 24/7.
+                Take a look inside our wheelchair-accessible maxi taxi vans serving Metro Perth 24/7.
               </p>
             </SlideUp>
           </div>
@@ -278,22 +278,11 @@ export default function AboutPage() {
               <div className="flex items-center justify-between gap-4">
                 <div>
                   <span className="inline-block bg-black text-amber-400 text-[9px] font-black uppercase tracking-widest px-2.5 py-0.5 rounded-full mb-1.5">
-                    Accreditation &amp; Trust
+                    Service Standards
                   </span>
                   <h2 className="text-xl sm:text-2xl lg:text-3xl font-black uppercase tracking-tight text-black">
-                    Fully Licensed &amp; Certified
+                    Wheelchair Accessible Transport
                   </h2>
-                </div>
-
-                {/* Clean NDIS Logo placed in front of pills */}
-                <div className="shrink-0">
-                  <Image
-                    src="/images/ndis-badge.png"
-                    alt="Official NDIS Registered Provider badge"
-                    width={96}
-                    height={96}
-                    className="w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24 object-contain rounded-xl shadow-md border-2 border-black"
-                  />
                 </div>
               </div>
 
@@ -305,10 +294,10 @@ export default function AboutPage() {
                   </div>
                   <div>
                     <h3 className="text-xs font-black uppercase tracking-wide text-amber-400">
-                      WA DoT Licensed
+                      24/7 Service
                     </h3>
                     <p className="text-[10px] text-zinc-300 font-medium mt-0.5 leading-snug">
-                      Authorized On-Demand Passenger Transport in WA
+                      Pre-book or same-day across Metro Perth
                     </p>
                   </div>
                 </div>
@@ -335,10 +324,10 @@ export default function AboutPage() {
                   </div>
                   <div>
                     <h3 className="text-xs font-black uppercase tracking-wide text-amber-400">
-                      Police Cleared
+                      10-Seater Maxi
                     </h3>
                     <p className="text-[10px] text-zinc-300 font-medium mt-0.5 leading-snug">
-                      Annual mechanical checks &amp; WWC verified drivers
+                      Cash and card accepted
                     </p>
                   </div>
                 </div>

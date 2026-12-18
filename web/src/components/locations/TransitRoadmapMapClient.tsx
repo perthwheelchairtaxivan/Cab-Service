@@ -246,7 +246,7 @@ export const TRANSIT_PLACES: TransitPlace[] = [
     corridorLabel: "Airport Corridor",
     estTime: "22-28 mins",
     arterial: "Tonkin Hwy & Airport Dr",
-    highlight: "Guaranteed wheelchair pickup & dropoff at all terminals",
+    highlight: "Wheelchair accessible pickup & dropoff at all terminals",
     googleMapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Perth%20Airport%20(Terminals%20T1-T4),-31.9415,115.9656",
   },

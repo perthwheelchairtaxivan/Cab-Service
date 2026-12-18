@@ -18,7 +18,7 @@ const breadcrumbSchema = {
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "Terms and conditions for Perth Wheelchair Taxi Van bookings, cancellations, fixed fare guarantees, passenger safety, and commercial transport services.",
+    "Terms and conditions for Perth Wheelchair Taxi Van bookings, cancellations, upfront pricing, passenger safety, and commercial transport services.",
   alternates: {
     canonical: `${SITE_URL}/terms`,
   },

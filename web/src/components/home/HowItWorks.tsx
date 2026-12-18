@@ -15,7 +15,7 @@ const steps = [
   },
   {
     step: "2",
-    title: "Instant Fixed Quote",
+    title: "Upfront Quote",
     description:
       "We confirm vehicle availability and send an upfront quote.",
     hoverColor: "group-hover:bg-emerald-500 group-hover:text-black",

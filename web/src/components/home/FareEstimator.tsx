@@ -50,7 +50,7 @@ export default function FareEstimator() {
       <div className="flex items-center justify-between mb-4">
         <div className="flex items-center gap-2 text-emerald-400 text-xs font-mono">
           <Calculator className="w-4 h-4" />
-          <span>TRANSPARENT FARE ESTIMATOR</span>
+          <span>PERTH FARE ESTIMATOR</span>
         </div>
         <span className="text-[11px] bg-slate-800 text-slate-300 px-2.5 py-1 rounded-full font-medium">
           Upfront Quotes

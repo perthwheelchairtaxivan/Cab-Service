@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     absolute: "Book a Wheelchair Taxi in Perth | Online Quote",
   },
   description:
-    "Book a wheelchair accessible taxi or 10-seater maxi cab across Perth. Transparent pricing, airport transfers, NDIS invoicing, and instant WhatsApp booking.",
+    "Book a wheelchair accessible taxi or 10-seater maxi cab across Metro Perth. Pre-book or same-day 24/7 via online form or WhatsApp.",
   alternates: {
     canonical: `${SITE_URL}/enquire`,
   },
@@ -66,7 +66,7 @@ export default function EnquirePage() {
           </h1>
 
           <p className="text-sm sm:text-base text-zinc-300 font-semibold leading-relaxed max-w-xl mx-auto">
-            Direct owner dispatch with upfront fixed fares or metered rates. Instant confirmation for wheelchair transfers, NDIS travel, and Perth Airport trips 24/7.
+            Direct owner dispatch for pre-booked and same-day wheelchair transfers, airport trips, and group travel 24/7.
           </p>
         </div>
       </section>

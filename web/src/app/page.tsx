@@ -257,7 +257,7 @@ export default function Home() {
               href="/enquire"
               className="inline-flex items-center gap-1.5 text-white hover:text-amber-400 underline underline-offset-4"
             >
-              <span>Instant WhatsApp Quote</span>
+              <span>WhatsApp Quote</span>
               <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
             </Link>
           </div>

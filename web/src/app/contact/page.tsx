@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: "Contact Perth Wheelchair Taxi | Call or WhatsApp",
   },
   description:
-    "Contact Perth Wheelchair Taxi Van 24/7. Call or WhatsApp +61 493 252 766 for instant quotes on accessible vans, maxi taxis, and NDIS or airport bookings.",
+    "Contact Perth Wheelchair Taxi Van 24/7. Call or WhatsApp +61 493 252 766 for quotes on accessible vans, maxi taxis, and airport bookings.",
   alternates: {
     canonical: `${SITE_URL}/contact`,
   },
@@ -83,7 +83,7 @@ export default function ContactPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-zinc-300 font-semibold leading-relaxed max-w-2xl mx-auto">
-            Need an immediate wheelchair taxi or maxi cab in Perth? Contact Perth Wheelchair Taxi Van directly on +61 493 252 766 or send an instant WhatsApp message. We provide 24/7 door-to-door transport across Greater Perth with zero automated call centre wait times.
+            Need an immediate wheelchair taxi or maxi cab in Perth? Contact Perth Wheelchair Taxi Van directly on +61 493 252 766 or send a WhatsApp message. We provide 24/7 door-to-door transport across Metro Perth.
           </p>
         </div>
       </section>
@@ -125,7 +125,7 @@ export default function ContactPage() {
                 Direct Contact Channels
               </h2>
               <p className="text-xs text-zinc-400 font-medium leading-relaxed">
-                Connect instantly with owner-drivers. Zero call center delays, guaranteed fixed fares.
+                Direct contact by phone or WhatsApp 24/7 across Metro Perth.
               </p>
             </div>
 

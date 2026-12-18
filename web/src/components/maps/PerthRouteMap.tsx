@@ -283,7 +283,7 @@ export default function PerthRouteMap() {
                 Active Zone
               </span>
               <span className="text-xs text-zinc-400 font-semibold">
-                Guaranteed Fixed Fare
+                Upfront Fare Quote
               </span>
             </div>
 

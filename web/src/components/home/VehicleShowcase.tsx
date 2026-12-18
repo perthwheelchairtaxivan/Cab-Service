@@ -21,17 +21,17 @@ export default function VehicleShowcase() {
   const gallery = [
     {
       src: "/images/fleet-hiace-front-wheelchair.webp",
-      alt: "White 2020 Toyota HiAce wheelchair accessible maxi taxi van front three-quarter view with Perth Wheelchair Taxi Van branding",
-      caption: "2020 Toyota HiAce Wheelchair Van",
+      alt: "Wheelchair accessible maxi taxi van front three-quarter view with Perth Wheelchair Taxi Van branding",
+      caption: "Wheelchair Accessible Van",
     },
     {
       src: "/images/fleet-hiace-rear-wheelchair.webp",
-      alt: "White Toyota HiAce wheelchair accessible maxi taxi van rear three-quarter view with Perth Wheelchair Taxi Van branding",
+      alt: "Wheelchair accessible maxi taxi van rear three-quarter view with Perth Wheelchair Taxi Van branding",
       caption: "Rear Wheelchair Access & Cabin",
     },
     {
       src: "/images/fleet-hiace-side-wheelchair.webp",
-      alt: "White Toyota HiAce 10-seater wheelchair accessible maxi taxi van full side profile with Perth Wheelchair Taxi Van branding",
+      alt: "10-seater wheelchair accessible maxi taxi van full side profile with Perth Wheelchair Taxi Van branding",
       caption: "10-Seater Maxi Cab Side Profile",
     },
     {

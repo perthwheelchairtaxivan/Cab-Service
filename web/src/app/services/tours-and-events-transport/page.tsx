@@ -89,7 +89,7 @@ export default function ToursAndEventsTransportPage() {
                 Swan Valley &amp; Perth Event Maxi Taxi
               </h1>
               <p className="text-lg lg:text-xl text-slate-300 leading-relaxed">
-                Looking for a private Swan Valley wine tour or event maxi taxi in Perth? We provide dedicated 10-seater maxi vans with full wheelchair accessibility for winery day tours, wedding guest transfers, RAC Arena concerts, and Crown Perth celebrations. Enjoy fixed charter pricing, door-to-door multi-stop pickups, and guaranteed return transport 24 hours a day.
+                Looking for a private Swan Valley wine tour or event maxi taxi in Perth? We provide dedicated 10-seater maxi vans with wheelchair accessibility for winery day tours, wedding guest transfers, RAC Arena concerts, and Crown Perth celebrations across Metro Perth, 24 hours a day.
               </p>
               <p className="mt-3 text-sm text-amber-300 font-semibold">
                 Wheelchair accessible maxi taxi vans carrying up to 10 passengers across Metro Perth.

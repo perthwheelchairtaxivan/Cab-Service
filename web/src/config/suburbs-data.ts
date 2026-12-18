@@ -26,7 +26,7 @@ export const SUBURBS_DATA: Record<string, SuburbDetail> = {
     accessibilityFeatures: "Prompt pickup across Girrawheen and neighbouring northern suburbs in wheelchair accessible taxi vans.",
     typicalTrips: ["Local medical visits", "Shopping at Warwick Grove", "Direct transfers to Perth Airport via Reid Highway", "NDIS transport for community access"],
     description: "Girrawheen is a key northern suburbs service area with prompt wheelchair taxi pickup and immediate access to Reid Highway and Wanneroo Road.",
-    localIntro: "We provide reliable wheelchair accessible transport and 10-seater maxi cabs across Girrawheen and Perth's northern suburbs, supporting local residents, carers, and support coordinators with prompt pickups and guaranteed bookings.",
+    localIntro: "We provide reliable wheelchair accessible transport and 10-seater maxi cabs across Girrawheen and Perth's northern suburbs, supporting local residents, carers, and support coordinators with pre-booked and same-day pickups.",
   },
   joondalup: {
     slug: "joondalup",

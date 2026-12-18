@@ -11,14 +11,14 @@ export const metadata: Metadata = {
     absolute: "Perth Wheelchair Taxi Guides | PTSS & NDIS Tips",
   },
   description:
-    "Practical transport guides for Perth wheelchair users, carers, and groups. Learn how WA PTSS smartcards, NDIS invoicing, and accessible bookings work.",
+    "Practical transport guides for Perth wheelchair users, carers, and groups. Learn how WA PTSS and NDIS transport works across Metro Perth.",
   alternates: {
     canonical: `${SITE_URL}/guides`,
   },
   openGraph: {
     title: "Perth Wheelchair Taxi Guides | PTSS & NDIS Tips",
     description:
-      "Practical transport guides for Perth wheelchair users, carers, and groups. Learn how WA PTSS smartcards, NDIS invoicing, and accessible bookings work.",
+      "Practical transport guides for Perth wheelchair users, carers, and groups. Learn how WA PTSS and NDIS transport works across Metro Perth.",
     url: `${SITE_URL}/guides`,
     type: "website",
     siteName: SITE_CONFIG.name,
