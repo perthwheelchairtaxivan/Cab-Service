@@ -27,14 +27,14 @@ export const metadata: Metadata = {
     absolute: "Wheelchair & Maxi Taxi Services Perth | 24/7",
   },
   description:
-    "Book 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth. Rear ramp or lift, PTSS & NDIS options. Call +61 493 252 766.",
+    "Book 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth. Pre-book or same-day. Call +61 493 252 766.",
   alternates: {
     canonical: `${SITE_URL}/services`,
   },
   openGraph: {
     title: "Wheelchair & Maxi Taxi Services Perth | 24/7",
     description:
-      "Book 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth. Rear ramp or lift, PTSS & NDIS options. Call +61 493 252 766.",
+      "Book 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth. Pre-book or same-day. Call +61 493 252 766.",
     url: `${SITE_URL}/services`,
     type: "website",
     siteName: SITE_CONFIG.name,

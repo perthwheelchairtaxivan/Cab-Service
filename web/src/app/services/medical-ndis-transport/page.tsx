@@ -14,14 +14,14 @@ export const metadata: Metadata = {
     absolute: "NDIS Taxi Service Perth | Medical & Wheelchair Van 24/7",
   },
   description:
-    "Medical and hospital appointment transport across Metro Perth, WA. Pre-book or same-day wheelchair accessible taxi vans. Ask when booking about PTSS or NDIS.",
+    "Medical and hospital appointment transport across Metro Perth, WA. Pre-book or same-day wheelchair accessible vans. Ask when booking about PTSS or NDIS.",
   alternates: {
     canonical: `${SITE_URL}/services/medical-ndis-transport`,
   },
   openGraph: {
     title: "NDIS Taxi Service Perth | Medical & Wheelchair Van 24/7",
     description:
-      "Medical and hospital appointment transport across Metro Perth, WA. Pre-book or same-day wheelchair accessible taxi vans. Ask when booking about PTSS or NDIS.",
+      "Medical and hospital appointment transport across Metro Perth, WA. Pre-book or same-day wheelchair accessible vans. Ask when booking about PTSS or NDIS.",
     url: `${SITE_URL}/services/medical-ndis-transport`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "NDIS Taxi Service Perth | Medical & Wheelchair Van 24/7",
     description:
-      "Medical and hospital appointment transport across Metro Perth, WA. Pre-book or same-day wheelchair accessible taxi vans. Ask when booking about PTSS or NDIS.",
+      "Medical and hospital appointment transport across Metro Perth, WA. Pre-book or same-day wheelchair accessible vans. Ask when booking about PTSS or NDIS.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };

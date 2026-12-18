@@ -39,7 +39,7 @@ export const GUIDES = [
     slug: "do-taxis-take-wheelchairs-perth",
     title: "Do Taxis Take Wheelchairs in Perth?",
     description:
-      "A complete guide to booking wheelchair transport in Perth: the difference between standard sedans and accessible vans, ramp requirements, and booking advice.",
+      "A complete guide to booking wheelchair transport in Perth: the difference between standard sedans and accessible vans, and booking advice.",
     tag: "Accessibility Advice",
     readTime: "4 min read",
     icon: Accessibility,

@@ -74,7 +74,7 @@ export default function TermsAndConditionsPage() {
             <div>
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">2. Upfront Pricing</h2>
               <p>
-                Quoted prices are honored as stated, with upfront rates agreed before travel. Standard airport parking fees or bridge/toll charges, if incurred, are disclosed upfront. Department of Transport regulated meter fares are available upon passenger request prior to trip departure.
+                Quoted prices are honored as stated, with upfront rates agreed before travel. Department of Transport regulated meter fares are available upon passenger request prior to trip departure.
               </p>
             </div>
 
