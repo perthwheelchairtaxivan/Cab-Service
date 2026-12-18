@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, ExternalLink, ShieldCheck, CreditCard, AlertCircle } from "lucide-react";
+import { ArrowRight, ExternalLink, AlertCircle } from "lucide-react";
 import SlideUp from "@/components/animations/SlideUp";
 import JsonLd from "@/components/seo/JsonLd";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
-import { SITE_URL, SITE_CONFIG, CONFIG_FLAGS } from "@/config/site";
+import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "PTSS & TUSS Wheelchair Taxi Perth | WA Guide",
+    absolute: "How to Use PTSS (Formerly TUSS) Wheelchair Taxi | WA",
   },
   description:
-    "Learn what WA PTSS is, how it replaced paper TUSS vouchers, and how to book a wheelchair taxi in Perth, Western Australia.",
+    "Learn how WA PTSS smartcards replaced paper TUSS vouchers (50% up to $25, 75% up to $35 wheelchair), interstate voucher rules, and how to book in Perth.",
   alternates: {
     canonical: `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa`,
   },
   openGraph: {
-    title: "PTSS & TUSS Wheelchair Taxi Perth | WA Guide",
+    title: "How to Use PTSS (Formerly TUSS) Wheelchair Taxi | WA",
     description:
-      "Learn what WA PTSS is, how it replaced paper TUSS vouchers, and how to book a wheelchair taxi in Perth, Western Australia.",
+      "Learn how WA PTSS smartcards replaced paper TUSS vouchers (50% up to $25, 75% up to $35 wheelchair), interstate voucher rules, and how to book in Perth.",
     url: `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa`,
     type: "article",
     siteName: SITE_CONFIG.name,
@@ -34,19 +34,22 @@ export const metadata: Metadata = {
   },
 };
 
-// TODO: Confirm and document exact PTSS card payment/terminal process and whether any legacy TUSS transition rules still apply.
 const ptssFAQs = [
   {
     q: "What is PTSS in Western Australia?",
-    a: "The Passenger Transport Subsidy Scheme (PTSS) is the Western Australian scheme that replaced paper TUSS vouchers for eligible passengers.",
+    a: "The Passenger Transport Subsidy Scheme (PTSS) is the WA Department of Transport scheme that replaced paper TUSS vouchers with an electronic smartcard for eligible residents.",
   },
   {
-    q: "How do I use PTSS with Perth Wheelchair Taxi Van?",
-    a: "Call or WhatsApp us to confirm how your trip will be booked.",
+    q: "How much is the WA PTSS subsidy?",
+    a: "Per WA Department of Transport guidelines, PTSS covers 50% of the metered fare up to $25 in a conventional taxi, and 75% up to $35 in a wheelchair-accessible taxi.",
   },
   {
-    q: "Do old paper TUSS vouchers still work?",
-    a: "No. Paper TUSS vouchers have been replaced by the WA PTSS smartcard.",
+    q: "Do old WA paper TUSS vouchers still work?",
+    a: "No. Paper TUSS voucher booklets for WA participants ended on 1 October 2025, replaced by the electronic PTSS smartcard. However, WA taxi drivers must still accept valid paper taxi subsidy vouchers from eligible interstate visitors.",
+  },
+  {
+    q: "How do I check PTSS use with Perth Wheelchair Taxi Van?",
+    a: "Cash and card are accepted. Please ask when booking via +61 493 252 766 or our enquiry form about PTSS subsidy use for your trip.",
   },
 ];
 
@@ -56,13 +59,13 @@ const articleSchema = {
     {
       "@type": "Article",
       "@id": `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa#article`,
-      headline: "How to Use the Passenger Transport Subsidy Scheme (PTSS, Formerly TUSS) for Wheelchair Trips in WA",
+      headline: "How to Use PTSS in a Wheelchair Taxi in WA (Formerly TUSS)",
       description:
-        "Guide to Western Australia's Passenger Transport Subsidy Scheme (PTSS) smartcard rules, 50% ($25 cap) and 75% ($35 cap) co-payment subsidies, and accessible taxi bookings.",
+        "Guide to Western Australia's Passenger Transport Subsidy Scheme (PTSS) smartcard rules, 50% ($25 cap) and 75% ($35 cap) subsidies, and interstate paper voucher rules.",
       image: `${SITE_URL}/images/og-image.jpg`,
       inLanguage: "en-AU",
       mainEntityOfPage: `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa`,
-      dateModified: "2025-10-01",
+      dateModified: "2026-12-18",
       publisher: {
         "@type": "Organization",
         name: SITE_CONFIG.name,
@@ -125,41 +128,40 @@ export default function HowToUsePTSSPage() {
             </span>
             <span className="text-xs text-zinc-500">• 5 min read</span>
             <span className="text-xs text-zinc-400 bg-zinc-900 px-2.5 py-0.5 rounded-full border border-zinc-800">
-              Last verified: October 2025
+              Last verified: December 2026
             </span>
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight leading-[1.05] text-white mb-6">
-            How to Use PTSS for Wheelchair Taxi Trips in Western Australia (Formerly TUSS)
+            How to Use PTSS in a Wheelchair Taxi in WA (Formerly TUSS)
           </h1>
 
           <div className="p-5 sm:p-6 bg-zinc-950 border-2 border-emerald-500/40 rounded-2xl mb-4">
             <p className="text-sm sm:text-base text-zinc-200 leading-relaxed font-normal">
-              The Passenger Transport Subsidy Scheme (PTSS) is the Western Australian scheme that provides subsidised taxi travel for eligible residents. It replaced paper Taxi User Subsidy Scheme (TUSS) vouchers with an electronic smartcard. You can view official scheme details at{" "}
+              The Passenger Transport Subsidy Scheme (PTSS) is the Western Australian Department of Transport scheme that replaced paper TUSS vouchers on 1 October 2025. Eligible WA participants use a PTSS smartcard for a 50% subsidy (up to $25) in conventional taxis or 75% (up to $35) in wheelchair-accessible taxis. View official rules at{" "}
               <a
-                href="https://transport.wa.gov.au/ptss"
+                href="https://www.transport.wa.gov.au/taxis-on-demand-transport/passenger-transport-subsidy-scheme-ptss.asp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-amber-400 underline underline-offset-4 hover:text-amber-300"
               >
-                transport.wa.gov.au/ptss
-              </a>
-              .
+                transport.wa.gov.au
+              </a>{" "}
+              and ask when booking about subsidy use.
             </p>
           </div>
         </SlideUp>
       </header>
 
       <section className="py-12 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto w-full space-y-8 text-xs sm:text-sm text-zinc-300 leading-relaxed">
-        {/* Critical Transition Alert */}
         <div className="p-5 bg-amber-500/10 border border-amber-500/30 rounded-xl flex items-start gap-3">
           <AlertCircle className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
           <div>
             <h2 className="text-sm font-black text-amber-300 uppercase tracking-wide">
-              Notice: TUSS Paper Vouchers Phased Out
+              What changed from TUSS paper vouchers?
             </h2>
             <p className="text-xs text-zinc-300 mt-1 leading-relaxed">
-              Paper TUSS voucher booklets were retired on 1 October 2025. If you hold old paper vouchers, contact the WA Department of Transport to ensure your PTSS smartcard has been activated before booking on-demand transport.
+              Paper TUSS voucher booklets for WA residents ended on 1 October 2025 and were replaced by the electronic PTSS smartcard. However, WA taxi drivers must still accept valid paper taxi subsidy vouchers from eligible interstate visitors travelling in Western Australia.
             </p>
             <a
               href="https://www.transport.wa.gov.au/taxis-on-demand-transport/passenger-transport-subsidy-scheme-ptss.asp"
@@ -167,7 +169,7 @@ export default function HowToUsePTSSPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-xs text-amber-400 hover:text-amber-300 font-bold mt-2 underline underline-offset-4"
             >
-              <span>View official WA DoT PTSS transition details</span>
+              <span>Read official WA DoT PTSS guidelines</span>
               <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
             </a>
           </div>
@@ -175,27 +177,18 @@ export default function HowToUsePTSSPage() {
 
         <div>
           <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
-            What is the Passenger Transport Subsidy Scheme (PTSS)?
+            How much is the WA PTSS subsidy?
           </h2>
           <p className="mb-3">
-            The Passenger Transport Subsidy Scheme (PTSS, formerly known as TUSS) is administered by the <strong>Western Australia Department of Transport (DoT)</strong>. It provides subsidized taxi travel for Western Australian residents with permanent disabilities that prevent them from accessing conventional public bus or train networks.
+            The WA Department of Transport sets two subsidy tiers based on participant eligibility and vehicle type:
           </p>
-          <p>
-            Instead of carrying physical paper voucher booklets, members now use a secure PTSS chip/tap card that is processed through authorized point-of-sale payment terminals inside registered on-demand passenger transport vehicles.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
-            Subsidy Tiers &amp; Regulated Caps
-          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-4">
             <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
               <span className="text-emerald-400 font-bold uppercase text-xs block mb-1">
                 Standard Subsidy: 50% (Up to $25)
               </span>
               <p className="text-zinc-300 text-xs leading-relaxed">
-                Allocated to participants who have severe mobility impairments or medical conditions that prevent public transport use, but do not require travel seated in a wheelchair. The government pays 50% of the metered fare, capped at a maximum subsidy of <strong>$25.00 per trip</strong>.
+                Covers 50% of the metered fare up to a maximum subsidy of <strong>$25.00 per trip</strong> in a conventional taxi.
               </p>
             </div>
             <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
@@ -203,7 +196,7 @@ export default function HowToUsePTSSPage() {
                 Wheelchair Subsidy: 75% (Up to $35)
               </span>
               <p className="text-zinc-300 text-xs leading-relaxed">
-                Allocated to participants who are permanently confined to a wheelchair or require specialised wheelchair accessible transport (WAT). The government pays 75% of the metered fare, capped at a maximum subsidy of <strong>$35.00 per trip</strong>.
+                Covers 75% of the metered fare up to a maximum subsidy of <strong>$35.00 per trip</strong> in an authorised wheelchair-accessible taxi.
               </p>
             </div>
           </div>
@@ -211,49 +204,40 @@ export default function HowToUsePTSSPage() {
 
         <div>
           <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
-            Step-by-Step: Using Your PTSS Card on a Journey
+            How does PTSS work in a wheelchair taxi?
           </h2>
           <ol className="space-y-3 pl-2">
             <li className="flex items-start gap-3">
               <span className="w-6 h-6 rounded-full bg-amber-400 text-black font-black text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
-              <span><strong>Book in Advance:</strong> When reserving via phone or WhatsApp, inform dispatch that you intend to use a PTSS card so the driver can ensure an active, authorized terminal is ready.</span>
+              <span><strong>Ask When Booking:</strong> Let us know you plan to use PTSS when you pre-book or request a same-day trip via {SITE_CONFIG.phone} or WhatsApp.</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="w-6 h-6 rounded-full bg-amber-400 text-black font-black text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
-              <span><strong>Carry Your Card:</strong> The approved PTSS cardholder must be present in the vehicle for the duration of the journey. Cards cannot be transferred or loaned to others.</span>
+              <span><strong>Carry Your Smartcard:</strong> The eligible PTSS participant must be present for the trip with their personal PTSS smartcard.</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="w-6 h-6 rounded-full bg-amber-400 text-black font-black text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
-              <span><strong>Card Tap / Processing:</strong> At your destination, tap or insert your PTSS card into the driver&apos;s approved terminal. The terminal calculates and applies the 50% or 75% government subsidy up to the $25 or $35 cap.</span>
+              <span><strong>Card Tap via PTSS Equipment:</strong> Per WA DoT rules, the driver scans/taps your PTSS smartcard using approved PTSS driver equipment/app to apply the 50% or 75% subsidy.</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="w-6 h-6 rounded-full bg-amber-400 text-black font-black text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
-              <span><strong>Pay Remaining Co-Payment:</strong> Settle the balance with debit/credit card, EFTPOS, or cash.</span>
+              <span><strong>Pay the Remaining Balance:</strong> You pay the remaining co-payment by cash or card.</span>
             </li>
           </ol>
         </div>
 
-        {/* Verification & Official Link */}
-        <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl space-y-2">
-          <h3 className="text-sm font-bold text-white uppercase">Official WA Government References</h3>
-          <p className="text-xs text-zinc-400">
-            For questions regarding scheme eligibility, card issuance, or lost cards, visit the official Department of Transport resource:
+        <div>
+          <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
+            Do WA taxis still accept interstate paper vouchers?
+          </h2>
+          <p>
+            Yes. Under WA Department of Transport guidelines, while WA-issued paper TUSS vouchers ended on 1 October 2025, WA taxi drivers must still accept valid interstate paper taxi subsidy vouchers presented alongside the passenger&apos;s home-state subsidy card.
           </p>
-          <a
-            href="https://transport.wa.gov.au/ptss"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs text-emerald-400 hover:text-emerald-300 font-bold underline underline-offset-4"
-          >
-            <span>transport.wa.gov.au/ptss — Passenger Transport Subsidy Scheme (PTSS)</span>
-            <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-          </a>
         </div>
 
-        {/* PTSS FAQs */}
         <div className="space-y-4">
           <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight">
-            PTSS &amp; TUSS Frequently Asked Questions
+            Frequently Asked Questions About PTSS &amp; TUSS
           </h2>
           {ptssFAQs.map((faq) => (
             <div key={faq.q} className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
@@ -263,31 +247,25 @@ export default function HowToUsePTSSPage() {
           ))}
         </div>
 
-        {/* Related Services Links */}
         <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl flex flex-wrap gap-4 text-xs font-bold">
-          <Link href="/services/medical-ndis-transport" className="text-amber-400 hover:text-amber-300 underline underline-offset-4">
-            NDIS &amp; Medical Transport in Perth
-          </Link>
           <Link href="/services/wheelchair-accessible-taxi" className="text-amber-400 hover:text-amber-300 underline underline-offset-4">
-            Wheelchair Accessible Taxi Service
+            Wheelchair Accessible Taxi Service Perth
+          </Link>
+          <Link href="/fares" className="text-amber-400 hover:text-amber-300 underline underline-offset-4">
+            Wheelchair Taxi Cost &amp; Fares Guide
           </Link>
           <Link href="/enquire" className="text-amber-400 hover:text-amber-300 underline underline-offset-4">
             Book or Enquire Online
           </Link>
         </div>
 
-        {/* Booking CTA with Configurable Toggle */}
         <div className="p-6 bg-zinc-950 border border-emerald-500/40 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
             <h3 className="text-base font-bold text-white uppercase">
-              {CONFIG_FLAGS.ptssSubsidyAccepted
-                ? "Book an Accessible Ride with PTSS"
-                : "Book an Accessible Taxi"}
+              Need a Wheelchair Taxi in Metro Perth?
             </h3>
             <p className="text-xs text-zinc-400 mt-1">
-              {CONFIG_FLAGS.ptssSubsidyAccepted
-                ? "We accept WA PTSS smartcards across Greater Perth 24 hours a day."
-                : "Accessible taxi vans available 24/7 across Perth metropolitan areas."}
+              Pre-book or request a same-day trip 24/7. Ask when booking about PTSS subsidy use.
             </p>
           </div>
           <Link
