@@ -1,5 +1,4 @@
-import { Baby, CheckCircle2, ShieldCheck, HeartHandshake, Phone, ArrowRight, Car } from "lucide-react";
-import WhatsAppIcon from "@/components/icons/WhatsAppIcon";
+import { Baby, Phone, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
@@ -11,17 +10,17 @@ import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Perth Taxi with Baby Seat | Child & Booster Seats",
+    absolute: "Perth Taxi with Baby Seat | Child Seats on Request",
   },
   description:
-    "Perth maxi taxi with professionally fitted baby capsules, child safety seats, and boosters. Safe family transport with luggage room across Perth.",
+    "Pre-book or request a same-day 10-seater maxi taxi in Metro Perth with child seats on request; confirm when booking. Call +61 493 252 766.",
   alternates: {
     canonical: `${SITE_URL}/services/baby-seat-taxi`,
   },
   openGraph: {
-    title: "Perth Taxi with Baby Seat | Child & Booster Seats",
+    title: "Perth Taxi with Baby Seat | Child Seats on Request",
     description:
-      "Perth maxi taxi with professionally fitted baby capsules, child safety seats, and boosters. Safe family transport with luggage room across Perth.",
+      "Pre-book or request a same-day 10-seater maxi taxi in Metro Perth with child seats on request; confirm when booking. Call +61 493 252 766.",
     url: `${SITE_URL}/services/baby-seat-taxi`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -31,31 +30,31 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/images/og-image.jpg`,
         width: 1200,
         height: 630,
-        alt: "Perth Taxi with Fitted Baby and Child Seats",
+        alt: "Perth Taxi with Child Seats on Request",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Perth Taxi with Baby Seat | Child & Booster Seats",
+    title: "Perth Taxi with Baby Seat | Child Seats on Request",
     description:
-      "Perth maxi taxi with professionally fitted baby capsules, child safety seats, and boosters. Safe family transport across Perth.",
+      "Pre-book or request a same-day 10-seater maxi taxi in Metro Perth with child seats on request; confirm when booking. Call +61 493 252 766.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
 
 const babySeatFAQs = [
   {
-    q: "Can I book a Perth taxi with a baby capsule or child seat?",
-    a: "Yes. We can provide child seats, such as baby capsules and boosters, on request.",
+    q: "Can I book a Perth taxi with a child seat?",
+    a: "Yes. Child seats are available on request; confirm when booking so we can check availability for your trip.",
   },
   {
     q: "What should I tell you when requesting a child seat?",
-    a: "Tell us your child's age and weight when booking so we can plan the right seat.",
+    a: "Tell us your child's age and weight, your group size (up to 10 passengers), and your pickup time when booking.",
   },
   {
-    q: "Are baby seats and boosters guaranteed at short notice?",
-    a: "Availability may vary, so ask early when booking your trip in Perth WA.",
+    q: "How far in advance should I book?",
+    a: "You can pre-book in advance or request a same-day trip 24/7. Child seats are provided on request, so confirm early when booking.",
   },
 ];
 
@@ -65,9 +64,9 @@ const serviceSchema = {
     {
       "@type": "Service",
       "@id": `${SITE_URL}/services/baby-seat-taxi#service`,
-      name: "Perth Taxi with Baby & Child Seats",
+      name: "Perth Taxi with Child Seats on Request",
       description:
-        "Family-friendly maxi taxi vans equipped with rear-facing capsules, forward-facing child seats, and boosters on request across Perth WA.",
+        "10-seater maxi taxi vans across Metro Perth with child seats on request; confirm when booking.",
       provider: {
         "@type": "TaxiService",
         "@id": `${SITE_URL}/#business`,
@@ -106,10 +105,11 @@ const serviceSchema = {
 };
 
 export default function BabySeatTaxiPage() {
-  const seatOptions = [
-    { type: "Rear-Facing Capsule", age: "0 – 6 months", desc: "Designed for newborn infants with secure harness anchoring and head support" },
-    { type: "Forward-Facing Child Seat", age: "6 months – 4 years", desc: "Built-in 5-point safety harness for toddlers and young children" },
-    { type: "Booster Seat", age: "4 – 7+ years", desc: "Contoured booster seat aligning vehicle sash seatbelt across child's shoulder" },
+  const bookingChecklist = [
+    { title: "Child Seats", value: "Child seats on request; confirm when booking" },
+    { title: "Child Details", value: "Share your child's age and approximate weight when enquiring" },
+    { title: "Group Capacity", value: "Maximum 10 passengers in total, with room for families and carers" },
+    { title: "Booking Notice", value: "Pre-book or request same-day travel 24/7 across Metro Perth" },
   ];
 
   return (
@@ -130,14 +130,13 @@ export default function BabySeatTaxiPage() {
               className="mb-4"
             />
             <span className="text-xs font-black text-amber-400 uppercase tracking-[0.2em] mb-3 block">
-              Certified Child Safety Restraints
+              Family Transport Across Metro Perth
             </span>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight leading-[1.02] mb-4 text-white">
               Perth Taxi <span className="text-amber-400">with Baby Seat</span>
             </h1>
-            {/* Answer-first 50-word opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              Looking for a reliable Perth taxi with baby seats? Perth Wheelchair Taxi Van provides clean, spacious 10-seater maxi cabs equipped with professionally fitted infant capsules, forward-facing child seats, and booster seats on request. Compliant with Western Australian road safety laws, we guarantee safe family travel to Perth Airport and across the city.
+              Looking for a Perth taxi with a car seat? Perth Wheelchair Taxi Van provides 10-seater maxi vans across Metro Perth (up to about 30 km from Girrawheen) with child seats on request; confirm when booking. Pre-book or request a same-day ride 24/7.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -165,53 +164,53 @@ export default function BabySeatTaxiPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-7 space-y-6 text-xs sm:text-sm text-zinc-300 leading-relaxed">
             <h2 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
-              Safety First: Never Travel Unsecured in Perth
+              How do I request a child seat in a Perth taxi?
             </h2>
             <p>
-              In Western Australia, children under seven years of age must be secured in an approved, properly fastened child car restraint. Although standard taxis have certain exemptions, no parent wants their baby or toddler travelling without a properly anchored car seat, particularly on busy 100 km/h motorways like the Mitchell Freeway or Tonkin Highway.
-            </p>
-            <p>
-              When you book with us, we pre-install the exact child restraint appropriate for your child&apos;s age and weight before arriving at your doorstep. You don&apos;t have to lug heavy, awkward car seats through airport terminals or worry about installing them yourself in a rush.
+              Child seats are available on request; please confirm when booking so we can check what is available for your trip. Share your child&apos;s age, pickup suburb, destination, and total passenger count (up to 10 passengers).
             </p>
 
             <h3 className="text-lg font-black text-white uppercase tracking-tight pt-2">
-              Multiple Child Seats &amp; Family Van Space
+              How much booking notice is needed?
             </h3>
             <p>
-              Have twins, multiple children, or travelling with grandparents? Standard 4-seater cars cannot legally fit two car seats plus three adults. Our 10-seater maxi cabs can comfortably accommodate multiple child restraints alongside adult passengers, prams, strollers, and holiday baggage.
+              You can pre-book ahead of your trip or ask for same-day service 24/7 across Metro Perth, up to about 30 km from Girrawheen. Because child seats are provided on request, confirming early helps us plan your vehicle.
             </p>
 
             <h3 className="text-lg font-black text-white uppercase tracking-tight pt-2">
-              Sanitised &amp; Pre-Inspected Restraints
+              Payment &amp; Related Guides
             </h3>
             <p>
-              All our child restraints meet strict Australian Safety Standards (AS/NZS 1754). Harnesses, buckles, and fabrics are routinely cleaned and sanitised between journeys, ensuring your little ones enjoy a clean, hygienic ride.
-            </p>
-            <h3 className="text-lg font-black text-white uppercase tracking-tight pt-2">
-              Requesting Car Seats, Baby Capsules &amp; Boosters
-            </h3>
-            <p>
-              We can provide child seats, such as baby capsules and boosters, on request. Please tell us your child&apos;s age and weight when booking. Availability may vary, so ask early.
+              We accept cash and card. If you are travelling with a wheelchair passenger or planning an airport trip, see our{" "}
+              <Link href="/services/wheelchair-accessible-taxi" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                wheelchair accessible taxi service
+              </Link>
+              ,{" "}
+              <Link href="/services/airport-transfers" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                Perth Airport transfers
+              </Link>
+              , or{" "}
+              <Link href="/guides/how-to-use-ptss-wheelchair-taxi-wa" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                Read our WA PTSS (formerly TUSS) guide
+              </Link>
+              .
             </p>
           </div>
 
           <div className="lg:col-span-5 bg-zinc-950 border-2 border-zinc-800 rounded-2xl p-6 sm:p-8">
             <h3 className="text-base font-black text-white uppercase tracking-wider mb-4 pb-3 border-b border-zinc-800 flex items-center gap-2">
               <Baby className="w-5 h-5 text-amber-400" aria-hidden="true" />
-              <span>Available Child Restraint Types</span>
+              <span>Child Seat Booking Checklist</span>
             </h3>
 
             <div className="space-y-4">
-              {seatOptions.map((s, idx) => (
+              {bookingChecklist.map((item, idx) => (
                 <div key={idx} className="p-3.5 bg-zinc-900 rounded-xl border border-zinc-800">
-                  <div className="flex items-center justify-between mb-1">
-                    <span className="text-xs text-white font-bold">{s.type}</span>
-                    <span className="text-[10px] bg-amber-400/20 text-amber-400 border border-amber-400/30 px-2 py-0.5 rounded font-black uppercase">
-                      {s.age}
-                    </span>
-                  </div>
-                  <span className="text-[11px] text-zinc-300 leading-snug block">
-                    {s.desc}
+                  <span className="text-[10px] text-amber-400 font-bold uppercase tracking-wider block mb-1">
+                    {item.title}
+                  </span>
+                  <span className="text-xs text-zinc-200 leading-snug block">
+                    {item.value}
                   </span>
                 </div>
               ))}
@@ -222,7 +221,7 @@ export default function BabySeatTaxiPage() {
                 href="/enquire"
                 className="inline-flex items-center justify-center gap-2 w-full bg-amber-400 hover:bg-amber-300 text-black font-black text-xs uppercase tracking-wider py-3 rounded-full transition-colors"
               >
-                <span>Request Baby Seat Booking</span>
+                <span>Request Family Taxi</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
             </div>
