@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     absolute: "Wheelchair Taxi Perth | Accessible Vans 24/7",
   },
   description:
-    "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen). Pre-book or same-day accessible cabs for up to 10 passengers. Call +61 493 252 766.",
+    "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen) for up to 10 passengers. Pre-book or same-day. Call +61 493 252 766.",
   keywords: null,
   alternates: {
     canonical: `${SITE_URL}/services/wheelchair-accessible-taxi`,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Wheelchair Taxi Perth | Accessible Vans 24/7",
     description:
-      "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen). Pre-book or same-day accessible cabs for up to 10 passengers. Call +61 493 252 766.",
+      "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen) for up to 10 passengers. Pre-book or same-day. Call +61 493 252 766.",
     url: `${SITE_URL}/services/wheelchair-accessible-taxi`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Wheelchair Taxi Perth | Accessible Vans 24/7",
     description:
-      "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen). Pre-book or same-day accessible cabs for up to 10 passengers. Call +61 493 252 766.",
+      "24/7 wheelchair taxi vans across Metro Perth (up to ~30 km from Girrawheen) for up to 10 passengers. Pre-book or same-day. Call +61 493 252 766.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
