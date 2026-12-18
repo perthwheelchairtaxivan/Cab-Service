@@ -267,7 +267,7 @@ export default function EnquiryForm() {
             className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20ba59] text-white font-black text-sm uppercase tracking-wider px-8 py-4 rounded-full border-2 border-black shadow-[4px_4px_0px_0px_#000] transition-all hover:scale-105"
           >
             <WhatsAppIcon className="w-5 h-5" />
-            <span>Open in WhatsApp (Instant Confirmation)</span>
+            <span>Open in WhatsApp (Confirmation by phone or WhatsApp)</span>
           </a>
           <button
             onClick={() => {
@@ -299,7 +299,7 @@ export default function EnquiryForm() {
             Secure Your Booking
           </h2>
           <p className="text-zinc-300 text-xs sm:text-sm mt-1 font-medium">
-            Upfront transparent pricing &bull; Reliable airport pickups &bull; Immediate dispatch confirmation
+            Price agreed before travel &bull; Reliable airport pickups &bull; Confirmation by phone or WhatsApp
           </p>
         </div>
       </div>
@@ -465,7 +465,7 @@ export default function EnquiryForm() {
               onChange={handleChange}
               className="w-5 h-5 rounded text-amber-400 focus:ring-amber-400 cursor-pointer accent-amber-400"
             />
-            <span>I need a return trip (Guaranteed return pickup)</span>
+            <span>I need a return trip (Return pickup available when you book it with your trip)</span>
           </label>
 
           {formData.isReturnTrip && (
@@ -752,7 +752,7 @@ export default function EnquiryForm() {
         </span>
         <span className="flex items-center gap-1.5">
           <ShieldCheck className="w-4 h-4 text-emerald-400" />
-          Guaranteed Fixed Quote
+          Quoted price agreed before travel
         </span>
         <span className="flex items-center gap-1.5">
           <ShieldCheck className="w-4 h-4 text-emerald-400" />
