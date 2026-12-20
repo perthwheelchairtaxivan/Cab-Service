@@ -6,7 +6,7 @@ import ServiceCard from "@/components/services/ServiceCard";
 const services = [
   {
     title: "Wheelchair Taxi",
-    tagline: "Girrawheen & Perth Metro",
+    tagline: "Greater Perth Metro, WA",
     iconName: "Accessibility",
     gradient: "sky" as const,
     features: ["Wheelchair Accessible", "Pre-Book or Same-Day", "Carers Travel Together"],

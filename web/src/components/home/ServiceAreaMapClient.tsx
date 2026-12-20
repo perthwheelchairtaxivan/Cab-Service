@@ -31,7 +31,7 @@ interface BaseData {
 
 const BASE_LOCATION: BaseData = {
   name: "Perth Wheelchair Taxi Van - Our Base",
-  suburb: "Girrawheen",
+  suburb: "Perth",
   state: "WA",
   lat: -31.8463333,
   lng: 115.8368056,
@@ -218,7 +218,7 @@ export default function ServiceAreaMapClient() {
       const baseMarker = L.marker([BASE_LOCATION.lat, BASE_LOCATION.lng], {
         icon: baseIcon,
         title: BASE_LOCATION.name,
-        alt: `${BASE_LOCATION.name} in Girrawheen`,
+        alt: `${BASE_LOCATION.name} in Perth`,
         zIndexOffset: 2000,
       }).addTo(map);
 

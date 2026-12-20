@@ -136,7 +136,7 @@ export default function BabySeatTaxiPage() {
               Perth Taxi <span className="text-amber-400">with Baby Seat</span>
             </h1>
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              Looking for a Perth taxi with a car seat? Perth Wheelchair Taxi Van provides 10-seater maxi vans across Metro Perth (up to about 30 km from Girrawheen) with child seats on request; confirm when booking. Pre-book or request a same-day ride 24/7.
+              Looking for a Perth taxi with a car seat? Perth Wheelchair Taxi Van provides 10-seater maxi vans across Greater Perth, Western Australia with child seats on request; confirm when booking. Pre-book or request a same-day ride 24/7.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -174,7 +174,7 @@ export default function BabySeatTaxiPage() {
               How much booking notice is needed?
             </h3>
             <p>
-              You can pre-book ahead of your trip or ask for same-day service 24/7 across Metro Perth, up to about 30 km from Girrawheen. Because child seats are provided on request, confirming early helps us plan your vehicle.
+              You can pre-book ahead of your trip or ask for same-day service 24/7 across Greater Perth, Western Australia. Because child seats are provided on request, confirming early helps us plan your vehicle.
             </p>
 
             <h3 className="text-lg font-black text-white uppercase tracking-tight pt-2">

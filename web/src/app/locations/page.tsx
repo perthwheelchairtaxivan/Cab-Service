@@ -12,14 +12,14 @@ export const metadata: Metadata = {
     absolute: "Wheelchair Taxi Service Areas Perth | Metro WA",
   },
   description:
-    "Perth wheelchair accessible taxi and 10-seater maxi cab coverage across Metro Perth, up to about 30 km from Girrawheen. Book 24/7 on +61 493 252 766.",
+    "Perth wheelchair accessible taxi and 10-seater maxi cab coverage across Greater Perth, Western Australia. Book 24/7 on +61 493 252 766.",
   alternates: {
     canonical: `${SITE_URL}/locations`,
   },
   openGraph: {
     title: "Wheelchair Taxi Service Areas Perth | Metro WA",
     description:
-      "Perth wheelchair accessible taxi and 10-seater maxi cab coverage across Metro Perth, up to about 30 km from Girrawheen. Book 24/7 on +61 493 252 766.",
+      "Perth wheelchair accessible taxi and 10-seater maxi cab coverage across Greater Perth, Western Australia. Book 24/7 on +61 493 252 766.",
     url: `${SITE_URL}/locations`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -97,7 +97,7 @@ export default function LocationsPage() {
           </h1>
           {/* Answer-first 50-word opening paragraph */}
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-            Perth Wheelchair Taxi Van provides 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth, up to about 30 km from Girrawheen. Pre-book or request a same-day trip for hospital visits, local outings, and{" "}
+            Perth Wheelchair Taxi Van provides 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Greater Perth, Western Australia. Pre-book or request a same-day trip for hospital visits, local outings, and{" "}
             <Link href="/services/airport-transfers" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
               Perth Airport transfers
             </Link>
@@ -137,7 +137,7 @@ export default function LocationsPage() {
             Metropolitan Hub Connections
           </h2>
           <p className="text-xs sm:text-sm text-zinc-400">
-            Interactive roadmap showing regional connectors between Girrawheen, coastal hubs, and airport terminals.
+            Interactive roadmap showing regional connectors across Greater Perth suburbs, coastal hubs, and airport terminals.
           </p>
         </div>
         <PerthLocationsRoadmap />

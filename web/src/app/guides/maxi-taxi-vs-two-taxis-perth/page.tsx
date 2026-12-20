@@ -162,7 +162,7 @@ export default function MaxiTaxiVsTwoTaxisPage() {
             </li>
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" aria-hidden="true" />
-              <span><strong>Pre-Book or Same-Day:</strong> Available 24/7 across Metro Perth, up to about 30 km from Girrawheen.</span>
+              <span><strong>Pre-Book or Same-Day:</strong> Available 24/7 across Greater Perth, Western Australia.</span>
             </li>
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" aria-hidden="true" />

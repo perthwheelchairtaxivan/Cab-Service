@@ -32,7 +32,7 @@ export interface TransitBase {
 
 const BASE_LOCATION: TransitBase = {
   name: "Perth Wheelchair Taxi Van - Our Base",
-  suburb: "Girrawheen",
+  suburb: "Perth",
   state: "WA",
   lat: -31.8463333,
   lng: 115.8368056,
@@ -498,7 +498,7 @@ export default function TransitRoadmapMapClient() {
       const baseMarker = L.marker([BASE_LOCATION.lat, BASE_LOCATION.lng], {
         icon: baseIcon,
         title: BASE_LOCATION.name,
-        alt: `${BASE_LOCATION.name} in Girrawheen`,
+        alt: `${BASE_LOCATION.name} in Perth`,
         zIndexOffset: 2500,
       }).addTo(map);
 
@@ -725,7 +725,7 @@ export default function TransitRoadmapMapClient() {
             ref={mapContainerRef}
             className="locations-roadmap-map-container"
             tabIndex={0}
-            aria-label="Interactive Transit Roadmap covering Metro Perth, up to about 30 km from Girrawheen"
+            aria-label="Interactive Transit Roadmap covering Greater Perth Metro, Western Australia"
           />
 
           {/* Corner Legend */}

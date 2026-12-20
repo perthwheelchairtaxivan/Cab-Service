@@ -124,7 +124,7 @@ export default function GuidesHubPage() {
               Perth Accessible <span className="text-amber-400">Transport Guides</span>
             </h1>
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed font-normal">
-              Practical, plain-English guides for wheelchair users, carers, NDIS participants, and families travelling across Metro Perth, up to about 30 km from Girrawheen. Learn how WA PTSS subsidies replaced TUSS vouchers, how to compare 10-seater maxi taxi capacity, and what to confirm when booking a{" "}
+              Practical, plain-English guides for wheelchair users, carers, NDIS participants, and families travelling across Greater Perth, Western Australia. Learn how WA PTSS subsidies replaced TUSS vouchers, how to compare 10-seater maxi taxi capacity, and what to confirm when booking a{" "}
               <Link href="/services/wheelchair-accessible-taxi" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
                 wheelchair accessible taxi
               </Link>{" "}

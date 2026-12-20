@@ -1,7 +1,7 @@
 export const BASE_LOCATION = {
   name: "North Metro Hub",
   label: "North Metro",
-  suburb: "Girrawheen",
+  suburb: "Perth",
   state: "Western Australia",
   country: "Australia",
   latitude: -31.8463333,

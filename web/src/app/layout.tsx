@@ -94,7 +94,7 @@ const businessSchema = {
       "@id": `${SITE_URL}/#business`,
       name: SITE_CONFIG.name,
       legalName: SITE_CONFIG.legalName,
-      alternateName: ["Perth Wheelchair Taxi", "Perth Accessible Maxi Cab", "Girrawheen Maxi Taxi"],
+      alternateName: ["Perth Wheelchair Taxi", "Perth Accessible Maxi Cab"],
       description: SITE_CONFIG.description,
       url: SITE_URL,
       telephone: SITE_CONFIG.phoneRaw,
@@ -110,7 +110,6 @@ const businessSchema = {
         "@type": "PostalAddress",
         addressLocality: SITE_CONFIG.baseLocation.suburb,
         addressRegion: SITE_CONFIG.baseLocation.state,
-        postalCode: SITE_CONFIG.baseLocation.postcode,
         addressCountry: SITE_CONFIG.baseLocation.country,
       },
       geo: {

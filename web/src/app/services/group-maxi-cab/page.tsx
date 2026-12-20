@@ -13,14 +13,14 @@ export const metadata: Metadata = {
     absolute: "Maxi Taxi Perth | 10-Seater Group Maxi Cab 24/7",
   },
   description:
-    "Book a 10-seater maxi cab across Metro Perth (up to ~30 km from Girrawheen) 24/7. Pre-book or same-day group travel. Call +61 493 252 766.",
+    "Book a 10-seater maxi cab across Greater Perth, WA 24/7. Pre-book or same-day group travel. Call +61 493 252 766.",
   alternates: {
     canonical: `${SITE_URL}/services/group-maxi-cab`,
   },
   openGraph: {
     title: "Maxi Taxi Perth | 10-Seater Group Maxi Cab 24/7",
     description:
-      "Book a 10-seater maxi cab across Metro Perth (up to ~30 km from Girrawheen) 24/7. Pre-book or same-day group travel. Call +61 493 252 766.",
+      "Book a 10-seater maxi cab across Greater Perth, WA 24/7. Pre-book or same-day group travel. Call +61 493 252 766.",
     url: `${SITE_URL}/services/group-maxi-cab`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Maxi Taxi Perth | 10-Seater Group Maxi Cab 24/7",
     description:
-      "Book a 10-seater maxi cab across Metro Perth (up to ~30 km from Girrawheen) 24/7. Pre-book or same-day group travel. Call +61 493 252 766.",
+      "Book a 10-seater maxi cab across Greater Perth, WA 24/7. Pre-book or same-day group travel. Call +61 493 252 766.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
@@ -50,7 +50,7 @@ const maxiFAQs = [
   },
   {
     q: "Can I pre-book or request a same-day maxi taxi?",
-    a: "Yes. You can pre-book in advance or request a same-day trip 24/7 across Metro Perth, up to about 30 km from Girrawheen.",
+    a: "Yes. You can pre-book in advance or request a same-day trip 24/7 across Greater Perth, Western Australia.",
   },
   {
     q: "How much luggage fits in the van?",
@@ -66,7 +66,7 @@ const serviceSchema = {
       "@id": `${SITE_URL}/services/group-maxi-cab#service`,
       name: "10-Seater Group Maxi Cab Perth",
       description:
-        "10-seater maxi taxi vans across Metro Perth (up to about 30 km from Girrawheen) for group travel, events, and airport transfers.",
+        "10-seater maxi taxi vans across Greater Perth, Western Australia for group travel, events, and airport transfers.",
       provider: {
         "@type": "TaxiService",
         "@id": `${SITE_URL}/#business`,
@@ -108,7 +108,7 @@ export default function GroupMaxiCabPage() {
   const perks = [
     { title: "10 Passenger Capacity", desc: "Maximum 10 passengers in one vehicle without splitting into two separate cars" },
     { title: "Luggage by Arrangement", desc: "Tell us what suitcases, prams, or mobility aids you are bringing when booking" },
-    { title: "Pre-Book or Same-Day", desc: "Available 24/7 across Metro Perth, up to about 30 km from Girrawheen" },
+    { title: "Pre-Book or Same-Day", desc: "Available 24/7 across Greater Perth, Western Australia" },
     { title: "Cash & Card Accepted", desc: "Pay by cash or card; ask when booking about WA PTSS or NDIS options" },
   ];
 
@@ -136,7 +136,7 @@ export default function GroupMaxiCabPage() {
               10-Seater Maxi Taxi <span className="text-amber-400">in Perth</span>
             </h1>
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              Need a 10-seater maxi cab in Perth? Perth Wheelchair Taxi Van provides group transport for up to 10 passengers across Metro Perth (up to about 30 km from Girrawheen) 24/7. Pre-book or request a same-day ride, with cash and card accepted.
+              Need a 10-seater maxi cab in Perth? Perth Wheelchair Taxi Van provides group transport for up to 10 passengers across Greater Perth, Western Australia 24/7. Pre-book or request a same-day ride, with cash and card accepted.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -177,7 +177,7 @@ export default function GroupMaxiCabPage() {
               Where and when can I book a 10-seater maxi taxi?
             </h3>
             <p>
-              We operate 24/7 across Metro Perth, up to about 30 km from Girrawheen, for airport transfers, Swan Valley outings, family events, and local trips. Pre-book ahead or request same-day pickup.
+              We operate 24/7 across Greater Perth, Western Australia, for airport transfers, Swan Valley outings, family events, and local trips. Pre-book ahead or request same-day pickup.
             </p>
             <p>
               <Link href="/guides/maxi-taxi-vs-two-taxis-perth" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">

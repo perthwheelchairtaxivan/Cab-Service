@@ -60,7 +60,7 @@ export const metadata: Metadata = {
 const servicesList = [
   {
     title: "Wheelchair Taxi",
-    tagline: "Girrawheen & Perth Metro",
+    tagline: "Greater Perth Metro, WA",
     iconName: "Accessibility" as const,
     gradient: "sky" as const,
     features: ["Wheelchair Accessible", "Pre-Book or Same-Day", "Carers Welcome"],
@@ -155,7 +155,7 @@ export default function ServicesPage() {
             </h1>
             {/* Answer-first opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto font-normal">
-              Perth Wheelchair Taxi Van provides wheelchair accessible transport and 10-seater maxi cab services across Metro Perth, up to about 30 km from Girrawheen. Pre-book or request same-day travel 24 hours a day, with cash and card accepted.
+              Perth Wheelchair Taxi Van provides wheelchair accessible transport and 10-seater maxi cab services across Greater Perth, Western Australia. Pre-book or request same-day travel 24 hours a day, with cash and card accepted.
             </p>
           </SlideUp>
         </div>

@@ -209,7 +209,7 @@ export default function Home() {
             Perth Wheelchair Accessible Taxi &amp; 10-Seater Maxi Cab Service
           </h2>
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mx-auto mb-6">
-            Perth Wheelchair Taxi Van provides 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth, up to about 30 km from Girrawheen. Pre-book or request a same-day trip by calling or messaging +61 493 252 766, or via our online enquiry form. Cash and card are accepted; ask when booking about WA PTSS or NDIS options.
+            Perth Wheelchair Taxi Van provides 24/7 wheelchair accessible taxi vans and 10-seater maxi cabs across Greater Perth, Western Australia. Pre-book or request a same-day trip by calling or messaging +61 493 252 766, or via our online enquiry form. Cash and card are accepted; ask when booking about WA PTSS or NDIS options.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-xs sm:text-sm font-bold">

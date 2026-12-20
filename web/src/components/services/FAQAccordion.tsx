@@ -95,10 +95,12 @@ export default function FAQAccordion({
               >
                 {/* Trigger Header Button (12px 14px padding on mobile) */}
                 <button
+                  id={`faq-question-${index}`}
                   type="button"
                   onClick={() => toggle(index)}
                   className="w-full py-3 px-3.5 sm:p-5 text-left flex items-center justify-between gap-2.5 sm:gap-4 focus:outline-none focus:bg-zinc-800/80 transition-colors cursor-pointer select-none"
                   aria-expanded={isOpen}
+                  aria-controls={`faq-answer-${index}`}
                 >
                   <span className="font-bold sm:font-black text-white text-[0.85rem] sm:text-lg flex items-start sm:items-center gap-2 sm:gap-3 tracking-[0.2px] sm:tracking-wide leading-[1.35] normal-case sm:uppercase">
                     <HelpCircle

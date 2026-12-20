@@ -52,7 +52,7 @@ export default function Footer() {
             <div className="flex items-center justify-center gap-2 text-zinc-300">
               <MapPin className="w-4 h-4 text-amber-400 shrink-0" aria-hidden="true" />
               <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider">
-                Girrawheen &amp; Perth Metro
+                Greater Perth Metro, WA
               </span>
             </div>
           </div>
@@ -221,7 +221,6 @@ export default function Footer() {
             Popular areas
           </h3>
           <ul className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-zinc-400 font-medium">
-            <li><Link href="/locations/girrawheen" className="hover:text-amber-400 transition-colors">Girrawheen</Link></li>
             <li><Link href="/locations/joondalup" className="hover:text-amber-400 transition-colors">Joondalup</Link></li>
             <li><Link href="/locations/nedlands" className="hover:text-amber-400 transition-colors">Nedlands</Link></li>
             <li><Link href="/locations/perth-cbd" className="hover:text-amber-400 transition-colors">Perth CBD</Link></li>

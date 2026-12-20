@@ -17,7 +17,7 @@ export const SITE_CONFIG = {
   name: "Perth Wheelchair Taxi Van",
   legalName: "Perth Wheelchair Taxi Van",
   shortName: "Perth Wheelchair Taxi",
-  tagline: "Wheelchair Accessible Maxi Taxis in Perth & Girrawheen",
+  tagline: "Wheelchair Accessible Maxi Taxis in Perth, WA",
   description:
     "Wheelchair accessible taxi vans and 10-seater maxi cabs across Metro Perth, WA. Pre-book or same-day 24/7.",
   phone: "+61 493 252 766",
@@ -30,16 +30,16 @@ export const SITE_CONFIG = {
   email: BUSINESS_EMAIL,
   siteUrl: SITE_URL,
   baseLocation: {
-    suburb: "Girrawheen",
+    suburb: "Perth",
     state: "WA",
-    postcode: "6064",
+    postcode: "",
     country: "AU",
     countryName: "Australia",
     region: "Perth Metropolitan",
     latitude: -31.8417,
     longitude: 115.8361,
     radiusKm: 30,
-    coverageLabel: "Metro Perth, up to about 30 km from Girrawheen",
+    coverageLabel: "Greater Perth Metro, Western Australia",
   },
   capacity: {
     maxPassengers: 10,

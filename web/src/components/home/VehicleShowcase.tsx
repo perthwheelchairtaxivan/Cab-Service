@@ -12,7 +12,7 @@ const specs = [
   { label: "Passenger Seating", value: "Up to 10 passengers in total" },
   { label: "Child Seats", value: "Child seats on request; confirm when booking" },
   { label: "Payment Methods", value: "Cash and card accepted; ask when booking about PTSS or NDIS" },
-  { label: "Service Area", value: "Metro Perth, up to about 30 km from Girrawheen" },
+  { label: "Service Area", value: "Greater Perth Metro, Western Australia" },
 ];
 
 export default function VehicleShowcase() {
@@ -51,7 +51,7 @@ export default function VehicleShowcase() {
           Accessible Vans &amp; Maxi Cabs
         </h2>
         <p className="text-zinc-400 text-xs sm:text-sm font-medium">
-          Wheelchair accessible vans and 10-seater maxi cabs across Metro Perth, up to about 30 km from Girrawheen.
+          Wheelchair accessible vans and 10-seater maxi cabs across Greater Perth, Western Australia.
         </p>
       </div>
 
