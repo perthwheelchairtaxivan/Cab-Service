@@ -61,7 +61,7 @@ const fareFAQs = [
   },
   {
     q: "How does the WA Passenger Transport Subsidy Scheme (PTSS, formerly TUSS) work with fares?",
-    a: "From 1 October 2025, paper TUSS vouchers have been replaced by the WA Department of Transport's electronic PTSS smartcard. Eligible residents receive a 50% subsidy (up to $25 per trip) for standard travel or 75% (up to $35 per trip in an authorized wheelchair-accessible taxi). Drivers process your card at destination through an approved terminal, and you only pay the remaining co-payment.",
+    a: "PTSS is a WA Government subsidy for eligible people with disability travelling in taxis, and it replaced the paper Taxi User Subsidy Scheme (TUSS) vouchers. Standard subsidy (yellow card) covers 50% of the fare, up to a maximum subsidy of $25, in a conventional taxi. Wheelchair subsidy (purple card) covers 75% of the fare, up to a maximum subsidy of $35, when travelling in a wheelchair in a wheelchair-accessible taxi. PTSS participants use their PTSS card on the driver's approved PTSS equipment. Contact us before booking to confirm whether PTSS can be used for your trip. Cash and card accepted. Check transport.wa.gov.au/ptss for the current rules.",
   },
   {
     q: "Can I pay for transport using my NDIS plan?",
@@ -135,7 +135,7 @@ export default function FaresPage() {
             </h1>
             {/* Answer-first 50-word opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-2xl mx-auto font-normal">
-              Perth wheelchair accessible taxi and maxi cab fares are set by Western Australia Department of Transport meter tariffs or upfront agreed fixed quotes. We explain the WA PTSS 50% ($25 cap) and 75% ($35 cap) subsidy scheme (formerly TUSS), NDIS transport invoicing, and guarantee transparent pricing with no hidden arrival surprises.
+              Perth wheelchair accessible taxi and maxi cab fares are set by Western Australia Department of Transport meter tariffs or upfront agreed fixed quotes. We explain WA PTSS (which replaced paper TUSS vouchers), NDIS transport invoicing, and upfront quoting before you travel.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -196,13 +196,13 @@ export default function FaresPage() {
                 2. WA PTSS Subsidies (Formerly TUSS)
               </h3>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-normal">
-                Effective 1 October 2025, WA Department of Transport replaced paper TUSS vouchers with the electronic Passenger Transport Subsidy Scheme (PTSS) card. The standard subsidy covers 50% up to $25 per trip; wheelchair users in a wheelchair-accessible taxi receive 75% up to $35 per trip. PTSS cards are processed directly at journey's end.
+                PTSS replaced the paper Taxi User Subsidy Scheme (TUSS) vouchers. Check transport.wa.gov.au/ptss for the current rules. Standard subsidy (yellow card): 50% of the fare, up to a maximum subsidy of $25, in a conventional taxi. Wheelchair subsidy (purple card): 75% of the fare, up to a maximum subsidy of $35, when travelling in a wheelchair in a wheelchair-accessible taxi. PTSS participants use their PTSS card on the driver&apos;s approved PTSS equipment. Contact us before booking to confirm whether PTSS can be used for your trip. Cash and card accepted.
               </p>
             </div>
             <div className="mt-4 pt-3 border-t border-zinc-800/80 text-[11px] text-zinc-400 space-y-1">
-              <div>Last verified: October 2025 (WA DoT)</div>
+              <div>Based on WA Department of Transport guidelines. Check transport.wa.gov.au/ptss for current rules.</div>
               <a
-                href="https://www.transport.wa.gov.au/taxis-on-demand-transport/passenger-transport-subsidy-scheme-ptss.asp"
+                href="https://www.transport.wa.gov.au/ptss"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 font-bold underline"
