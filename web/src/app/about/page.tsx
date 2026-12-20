@@ -119,8 +119,8 @@ export default function AboutPage() {
                   {/* Main Image Container */}
                   <div className="relative h-full w-full bg-zinc-900 border-3 border-black rounded-xl overflow-hidden shadow-xl z-10">
                     <Image
-                      src="/images/our-story-maxi.jpg"
-                      alt="Perth Wheelchair Taxi Van with passenger assistance ramp in Perth"
+                      src="/images/about-our-journey-van.webp"
+                      alt="Wheelchair accessible Perth Wheelchair Taxi Van with rear hydraulic lift deployed"
                       fill
                       sizes="(max-width: 1024px) 100vw, 40vw"
                       className="object-cover object-center group-hover:scale-105 transition-transform duration-500"

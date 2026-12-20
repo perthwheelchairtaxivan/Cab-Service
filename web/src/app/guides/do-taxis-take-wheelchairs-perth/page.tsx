@@ -154,11 +154,21 @@ export default function DoTaxisTakeWheelchairsPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
             <div className="p-4 bg-zinc-950 border border-zinc-800 rounded-xl">
               <strong className="text-white block mb-1">Hospital &amp; Clinical Appointments</strong>
-              <span className="text-zinc-400 text-xs">Arrive on time at Sir Charles Gairdner, Royal Perth, or Hollywood Private Hospital without parking stress.</span>
+              <span className="text-zinc-400 text-xs">
+                Arrive on time at Sir Charles Gairdner in{" "}
+                <Link href="/locations/nedlands" className="text-amber-400 underline underline-offset-4">Nedlands</Link>, Royal Perth, or Hollywood Private Hospital with our{" "}
+                <Link href="/services/wheelchair-accessible-taxi" className="text-amber-400 underline underline-offset-4">wheelchair accessible taxi service</Link>.
+              </span>
             </div>
             <div className="p-4 bg-zinc-950 border border-zinc-800 rounded-xl">
               <strong className="text-white block mb-1">Perth Airport Flights (T1–T4)</strong>
-              <span className="text-zinc-400 text-xs">Direct terminal drop-off and pickup timed around your flight schedule.</span>
+              <span className="text-zinc-400 text-xs">
+                Direct{" "}
+                <Link href="/services/airport-transfers" className="text-amber-400 underline underline-offset-4">Perth Airport wheelchair transfers</Link>{" "}
+                to{" "}
+                <Link href="/locations/perth-airport" className="text-amber-400 underline underline-offset-4">Perth Airport Terminals T1–T4</Link>{" "}
+                timed around your flight schedule.
+              </span>
             </div>
           </div>
         </div>

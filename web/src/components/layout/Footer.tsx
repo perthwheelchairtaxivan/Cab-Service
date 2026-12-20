@@ -215,6 +215,23 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* Popular Areas */}
+        <div className="border-t border-zinc-900 pt-6 mt-6">
+          <h3 className="text-white text-xs font-black uppercase tracking-[0.2em] mb-3">
+            Popular areas
+          </h3>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-zinc-400 font-medium">
+            <li><Link href="/locations/girrawheen" className="hover:text-amber-400 transition-colors">Girrawheen</Link></li>
+            <li><Link href="/locations/joondalup" className="hover:text-amber-400 transition-colors">Joondalup</Link></li>
+            <li><Link href="/locations/nedlands" className="hover:text-amber-400 transition-colors">Nedlands</Link></li>
+            <li><Link href="/locations/perth-cbd" className="hover:text-amber-400 transition-colors">Perth CBD</Link></li>
+            <li><Link href="/locations/perth-airport" className="hover:text-amber-400 transition-colors">Perth Airport</Link></li>
+            <li><Link href="/locations/fremantle" className="hover:text-amber-400 transition-colors">Fremantle</Link></li>
+            <li><Link href="/locations/scarborough" className="hover:text-amber-400 transition-colors">Scarborough</Link></li>
+            <li><Link href="/locations/subiaco" className="hover:text-amber-400 transition-colors">Subiaco</Link></li>
+          </ul>
+        </div>
+
         {/* ─────────────────────────────────────────────────────────────
             3. BOTTOM STRIP: Legal, Subsidies & Back To Top
            ───────────────────────────────────────────────────────────── */}

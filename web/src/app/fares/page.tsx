@@ -273,6 +273,77 @@ export default function FaresPage() {
         </div>
       </section>
 
+      {/* ── How Our Fares Work & Popular Trips We Quote For ── */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full border-t border-zinc-900">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="lg:col-span-7 p-6 sm:p-8 bg-zinc-950 border-2 border-zinc-800 rounded-2xl space-y-5">
+            <h2 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
+              How our fares work
+            </h2>
+            <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+              We don&apos;t use a fixed fare table. Every trip is quoted upfront when you book, so you know the price before you travel. To get your quote, tell us your pickup and drop-off locations, date and time, number of passengers, and your wheelchair type. Call or WhatsApp +61 493 252 766, or use our online enquiry form.
+            </p>
+            <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+              <Link href="/guides/how-to-use-ptss-wheelchair-taxi-wa" className="text-amber-400 underline underline-offset-4 hover:text-amber-300 font-semibold">
+                Read our guide to using PTSS in a wheelchair taxi
+              </Link>
+              .
+            </p>
+            <div className="flex flex-wrap gap-3 pt-1">
+              <Link
+                href="/enquire"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-amber-400 hover:bg-amber-300 text-black font-black text-xs uppercase tracking-wider transition-colors"
+              >
+                <span>Get an Upfront Quote</span>
+                <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </Link>
+              <a
+                href={SITE_CONFIG.whatsappUrl("Hi, I would like to request an upfront quote for a wheelchair taxi / maxi cab in Perth.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white font-black text-xs uppercase tracking-wider transition-colors"
+              >
+                <WhatsAppIcon className="w-4 h-4" aria-hidden="true" />
+                <span>WhatsApp a Quote Request</span>
+              </a>
+            </div>
+          </div>
+
+          <div className="lg:col-span-5 p-6 sm:p-8 bg-zinc-950 border-2 border-zinc-800 rounded-2xl">
+            <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-4">
+              Popular trips we quote for
+            </h2>
+            <ul className="space-y-3 text-xs sm:text-sm">
+              <li>
+                <Link href="/locations/perth-airport" className="text-amber-400 underline underline-offset-4 hover:text-amber-300 font-semibold">
+                  Girrawheen to Perth Airport
+                </Link>
+              </li>
+              <li>
+                <Link href="/locations/joondalup" className="text-amber-400 underline underline-offset-4 hover:text-amber-300 font-semibold">
+                  Girrawheen to Joondalup Health Campus
+                </Link>
+              </li>
+              <li>
+                <Link href="/locations/fremantle" className="text-amber-400 underline underline-offset-4 hover:text-amber-300 font-semibold">
+                  Girrawheen to Fremantle
+                </Link>
+              </li>
+              <li>
+                <Link href="/locations/perth-cbd" className="text-amber-400 underline underline-offset-4 hover:text-amber-300 font-semibold">
+                  Girrawheen to Royal Perth Hospital area
+                </Link>
+              </li>
+              <li>
+                <Link href="/locations/nedlands" className="text-amber-400 underline underline-offset-4 hover:text-amber-300 font-semibold">
+                  Girrawheen to Sir Charles Gairdner Hospital area
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* ── Frequently Asked Fare Questions (Crawlable & Schema Verified) ── */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto w-full border-t border-zinc-900">
         <div className="text-center mb-8">

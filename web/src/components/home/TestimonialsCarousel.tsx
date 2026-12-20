@@ -95,15 +95,25 @@ export default function TestimonialsCarousel() {
           </div>
         </div>
 
-        <a
-          href={SITE_CONFIG.whatsappUrl("Hi, I completed a trip with you and would like to share my feedback.")}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-400 hover:bg-amber-300 text-black font-black text-xs uppercase tracking-wider transition-colors shrink-0"
-        >
-          <MessageSquare className="w-4 h-4" aria-hidden="true" />
-          <span>Share Trip Feedback</span>
-        </a>
+        <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+          <a
+            href="https://g.page/r/CQ4uyyuWvK_-EBM/review"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-amber-400 hover:bg-amber-300 text-black font-black text-xs uppercase tracking-wider transition-colors shrink-0"
+          >
+            <MessageSquare className="w-4 h-4" aria-hidden="true" />
+            <span>Leave a Google Review</span>
+          </a>
+          <a
+            href="https://maps.app.goo.gl/6ZGiaCu2D9WW8bTn9"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs font-bold text-amber-400 hover:text-amber-300 underline underline-offset-4 transition-colors whitespace-nowrap"
+          >
+            See all reviews on Google
+          </a>
+        </div>
       </div>
     </section>
   );

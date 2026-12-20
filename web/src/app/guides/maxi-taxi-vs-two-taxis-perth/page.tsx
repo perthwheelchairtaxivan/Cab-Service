@@ -153,11 +153,21 @@ export default function MaxiTaxiVsTwoTaxisPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
             <div className="p-4 bg-zinc-950 border border-zinc-800 rounded-xl">
               <strong className="text-white block mb-1">Swan Valley Wine Charters</strong>
-              <span className="text-zinc-400 text-xs">Arrive together at wineries and breweries without waiting for stragglers or coordinating designated drivers.</span>
+              <span className="text-zinc-400 text-xs">
+                Arrive together at{" "}
+                <Link href="/locations/swan-valley" className="text-amber-400 underline underline-offset-4">Swan Valley wineries</Link>{" "}
+                without waiting for stragglers or coordinating designated drivers.
+              </span>
             </div>
             <div className="p-4 bg-zinc-950 border border-zinc-800 rounded-xl">
               <strong className="text-white block mb-1">Perth Airport Family Departures</strong>
-              <span className="text-zinc-400 text-xs">Parents, grandparents, children, and baby car seats all travel safely in a single, air-conditioned cabin.</span>
+              <span className="text-zinc-400 text-xs">
+                Book{" "}
+                <Link href="/services/airport-transfers" className="text-amber-400 underline underline-offset-4">Perth Airport group transfers</Link>{" "}
+                to{" "}
+                <Link href="/locations/perth-airport" className="text-amber-400 underline underline-offset-4">Perth Airport (T1–T4)</Link>{" "}
+                so parents, grandparents, and children travel in one cabin.
+              </span>
             </div>
           </div>
         </div>

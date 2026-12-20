@@ -229,7 +229,7 @@ export default function WheelchairTaxiPage() {
                 medical and NDIS transport
               </Link>{" "}
               page or check{" "}
-              <Link href="/fares" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              <Link href="/" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
                 wheelchair taxi fares
               </Link>{" "}
               and{" "}
