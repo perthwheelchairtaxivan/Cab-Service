@@ -2,32 +2,36 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import {
+  DollarSign,
   ShieldCheck,
   FileText,
   Clock,
   ArrowRight,
   HelpCircle,
+  CheckCircle2,
   Phone,
+  Plane,
+  HeartPulse,
   ExternalLink,
 } from "lucide-react";
 import SlideUp from "@/components/animations/SlideUp";
 import WhatsAppIcon from "@/components/icons/WhatsAppIcon";
 import JsonLd from "@/components/seo/JsonLd";
-import { SITE_URL, SITE_CONFIG } from "@/config/site";
+import { SITE_URL, SITE_CONFIG, CONFIG_FLAGS } from "@/config/site";
 
 export const metadata: Metadata = {
   title: {
     absolute: "Wheelchair Taxi Cost Perth | Fares & Quotes",
   },
   description:
-    "Learn how wheelchair taxi fares work in Perth, cash and card payment, WA DoT PTSS subsidy guidelines, and general NDIS transport information.",
+    "Understand wheelchair taxi cost in Perth, WA DoT tariffs, PTSS smartcard subsidies, NDIS invoicing, and upfront fixed quotes.",
   alternates: {
     canonical: `${SITE_URL}/fares`,
   },
   openGraph: {
     title: "Wheelchair Taxi Cost Perth | Fares & Quotes",
     description:
-      "Learn how wheelchair taxi fares work in Perth, cash and card payment, WA DoT PTSS subsidy guidelines, and general NDIS transport information.",
+      "Understand wheelchair taxi cost in Perth, WA DoT tariffs, PTSS smartcard subsidies, NDIS invoicing, and upfront fixed quotes.",
     url: `${SITE_URL}/fares`,
     type: "website",
     siteName: SITE_CONFIG.name,
@@ -37,7 +41,7 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/images/og-image.jpg`,
         width: 1200,
         height: 630,
-        alt: "Wheelchair Taxi Cost Perth and Fares",
+        alt: "Maxi Taxi Perth Prices and Fares",
       },
     ],
   },
@@ -45,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Wheelchair Taxi Cost Perth | Fares & Quotes",
     description:
-      "Learn how wheelchair taxi fares work in Perth, cash and card payment, WA DoT PTSS subsidy guidelines, and general NDIS transport information.",
+      "Understand wheelchair taxi cost in Perth, WA DoT tariffs, PTSS smartcard subsidies, NDIS invoicing, and upfront fixed quotes.",
     images: [`${SITE_URL}/images/og-image.jpg`],
   },
 };
@@ -53,19 +57,23 @@ export const metadata: Metadata = {
 const fareFAQs = [
   {
     q: "How are wheelchair taxi fares calculated in Perth?",
-    a: "In Western Australia, taxi fares are regulated by the WA Department of Transport based on distance, time, and tariff bands. You can ask for a quote or fare guidance when booking.",
+    a: "In Western Australia, taxi fares are regulated by the Department of Transport (DoT) based on distance, time, and standard tariff bands (Tariff 1 for standard daytime, Tariff 2 for peak/night/weekends, and Tariff 3 for high holidays). For wheelchair bookings, passengers may travel on meter or request a guaranteed upfront fixed quote so the fare is locked in before travel.",
   },
   {
-    q: "How does the WA Passenger Transport Subsidy Scheme (PTSS, formerly TUSS) work?",
-    a: "From 1 October 2025, WA paper TUSS vouchers were replaced by the electronic PTSS smartcard (50% up to $25 in conventional taxis; 75% up to $35 in wheelchair-accessible taxis, with interstate paper vouchers still accepted). Ask when booking about subsidy use.",
+    q: "How does the WA Passenger Transport Subsidy Scheme (PTSS, formerly TUSS) work with fares?",
+    a: "PTSS is a WA Government subsidy for eligible people with disability travelling in taxis, and it replaced the paper Taxi User Subsidy Scheme (TUSS) vouchers. Standard subsidy (yellow card) covers 50% of the fare, up to a maximum subsidy of $25, in a conventional taxi. Wheelchair subsidy (purple card) covers 75% of the fare, up to a maximum subsidy of $35, when travelling in a wheelchair in a wheelchair-accessible taxi. PTSS participants use their PTSS card on the driver's approved PTSS equipment. Contact us before booking to confirm whether PTSS can be used for your trip. Cash and card accepted. Check transport.wa.gov.au/ptss for the current rules.",
   },
   {
-    q: "What payment methods do you accept?",
-    a: "We accept cash and card. If you have questions about NDIS or WA PTSS subsidy use, ask when booking and check the official ndis.gov.au or transport.wa.gov.au pages.",
+    q: "Can I pay for transport using my NDIS plan?",
+    a: "Yes. Self-managed and plan-managed NDIS participants who have 'Transport' funded under Core Supports (Category 02) can use our service. We provide a tax-compliant, itemised invoice detailing driver details, vehicle registration, pickup, destination, time, and ABN so your plan manager or the NDIA portal can process the reimbursement promptly.",
   },
   {
-    q: "How do I get a fare estimate before my trip?",
-    a: "Call or WhatsApp +61 493 252 766 or use our online enquiry form with your pickup suburb, destination, group size, and wheelchair type.",
+    q: "Does a 10-seater maxi taxi cost more than a standard taxi in Perth?",
+    a: "Under WA taxi regulations, when 5 or more passengers travel together in a maxi cab, a regulated maxi tariff applies, or a group fixed charter rate is arranged. Travelling as one group of up to 10 passengers in a single maxi cab is almost always significantly cheaper and more convenient than paying for two separate 4-seater sedans or rideshares.",
+  },
+  {
+    q: "Are there airport tolls or parking fees for Perth Airport transfers?",
+    a: "Perth Airport applies a mandated ground transport access toll (curbside/terminal pickup fee) to all commercial taxis and rideshares collecting passengers at Terminals T1, T2, T3, and T4. When you request a fixed quote from us, this toll is clearly explained and integrated so there are never hidden surprises.",
   },
 ];
 
@@ -120,13 +128,14 @@ export default function FaresPage() {
               className="mb-4"
             />
             <span className="text-xs font-black text-amber-400 uppercase tracking-[0.2em] mb-3 block">
-              Perth Transport Pricing Information
+              Transparent Perth Transport Pricing
             </span>
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight leading-[1.02] mb-4 text-white">
               Wheelchair Taxi Cost <span className="text-amber-400">Perth &amp; Fares</span>
             </h1>
+            {/* Answer-first 50-word opening paragraph */}
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-2xl mx-auto font-normal">
-              Perth taxi fares follow Western Australia Department of Transport tariff rules. We accept cash and card for pre-booked and same-day trips across Metro Perth, up to about 30 km from Girrawheen. Ask when booking about WA PTSS subsidy use or NDIS options.
+              Perth wheelchair accessible taxi and maxi cab fares are set by Western Australia Department of Transport meter tariffs or upfront agreed fixed quotes. We explain WA PTSS (which replaced paper TUSS vouchers), NDIS transport invoicing, and upfront quoting before you travel.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -134,7 +143,7 @@ export default function FaresPage() {
                 href="/enquire"
                 className="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-black font-black text-xs uppercase tracking-wider px-6 py-3.5 rounded-full transition-transform hover:scale-105"
               >
-                <span>Request a Quote</span>
+                <span>Request a Fixed Quote</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
               <a
@@ -156,7 +165,7 @@ export default function FaresPage() {
             What Determines Your Trip Cost
           </span>
           <h2 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">
-            How do wheelchair taxi fares work in Perth?
+            How Pricing Works in Western Australia
           </h2>
         </div>
 
@@ -170,11 +179,11 @@ export default function FaresPage() {
                 1. Tariff Bands &amp; Distance
               </h3>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-normal">
-                Western Australia taxi tariffs reflect distance, time of day, and day of the week (such as daytime vs evening/weekend travel). Cash and card are accepted.
+                Regulated WA taxi tariffs distinguish between weekday daytime travel (Tariff 1: 6am–6pm Mon–Fri) and evening/weekend peak travel (Tariff 2: 6pm–6am Mon–Fri, all weekend, and public holidays). Fares scale with total road distance and transit time.
               </p>
             </div>
             <div className="mt-4 pt-3 border-t border-zinc-800/80 text-[11px] text-zinc-400">
-              Ask for fare guidance when you book your pickup.
+              Department of Transport regulated rates apply across metropolitan Perth.
             </div>
           </div>
 
@@ -187,18 +196,18 @@ export default function FaresPage() {
                 2. WA PTSS Subsidies (Formerly TUSS)
               </h3>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-normal">
-                Per the WA Department of Transport, paper TUSS vouchers ended on 1 October 2025 and were replaced by the electronic PTSS smartcard (50% up to $25 standard; 75% up to $35 in a wheelchair-accessible taxi; interstate paper vouchers still accepted). Ask when booking about subsidy use.
+                PTSS replaced the paper Taxi User Subsidy Scheme (TUSS) vouchers. Check transport.wa.gov.au/ptss for the current rules. Standard subsidy (yellow card): 50% of the fare, up to a maximum subsidy of $25, in a conventional taxi. Wheelchair subsidy (purple card): 75% of the fare, up to a maximum subsidy of $35, when travelling in a wheelchair in a wheelchair-accessible taxi. PTSS participants use their PTSS card on the driver&apos;s approved PTSS equipment. Contact us before booking to confirm whether PTSS can be used for your trip. Cash and card accepted.
               </p>
             </div>
             <div className="mt-4 pt-3 border-t border-zinc-800/80 text-[11px] text-zinc-400 space-y-1">
-              <div>Last verified: December 2026 (WA DoT)</div>
+              <div>Based on WA Department of Transport guidelines. Check transport.wa.gov.au/ptss for current rules.</div>
               <a
-                href="https://www.transport.wa.gov.au/taxis-on-demand-transport/passenger-transport-subsidy-scheme-ptss.asp"
+                href="https://www.transport.wa.gov.au/ptss"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 font-bold underline"
               >
-                <span>Official WA DoT PTSS guidelines</span>
+                <span>Official DoT PTSS rules</span>
                 <ExternalLink className="w-3 h-3" aria-hidden="true" />
               </a>
             </div>
@@ -210,50 +219,37 @@ export default function FaresPage() {
                 <FileText className="w-5 h-5" aria-hidden="true" />
               </div>
               <h3 className="text-lg font-black text-white uppercase tracking-tight mb-2">
-                3. NDIS Transport Information
+                3. NDIS Plan-Managed Billing
               </h3>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-normal">
-                How NDIS transport funding can be used depends on your individual NDIS plan and management type. Please check official NDIS rules and ask when booking if you have questions.
+                For participants funded under Core Supports — Transport, we provide itemised tax invoices showing date, origin, destination, vehicle plate, driver details, and registered ABN. These can be paid via card or remitted through your plan manager.
               </p>
             </div>
-            <div className="mt-4 pt-3 border-t border-zinc-800/80 text-[11px] text-zinc-400 space-y-1">
-              <div>Last verified: December 2026 (NDIS)</div>
-              <a
-                href="https://www.ndis.gov.au/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-sky-400 hover:text-sky-300 font-bold underline"
-              >
-                <span>Official NDIS website</span>
-                <ExternalLink className="w-3 h-3" aria-hidden="true" />
-              </a>
+            <div className="mt-4 pt-3 border-t border-zinc-800/80 text-[11px] text-zinc-400">
+              Invoices are emailed or WhatsApped instantly after trip completion.
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── Booking Guidance & Links ── */}
+      {/* ── Fixed Quotes vs Meter Breakdown ── */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full border-t border-zinc-900 bg-zinc-950/60">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-8">
             <span className="text-xs font-black text-amber-400 uppercase tracking-[0.2em] mb-2 block">
-              Before You Travel
+              Certainty Before You Board
             </span>
             <h2 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">
-              How can I request a quote before booking?
+              Why Ask for an Upfront Fixed Quote?
             </h2>
           </div>
 
           <div className="space-y-4 text-xs sm:text-sm text-zinc-300 leading-relaxed">
             <p>
-              Send your pickup address, destination, passenger count (up to 10 passengers), and wheelchair type when enquiring so we can confirm availability for your pre-booked or same-day trip across Metro Perth.
+              When travelling to scheduled medical appointments at Sir Charles Gairdner Hospital, Royal Perth Hospital, or Fiona Stanley, traffic delays can cause metered anxiety. By requesting an <strong>upfront fixed quote</strong> when reserving in advance, your travel cost is agreed beforehand regardless of red lights or motorway congestion.
             </p>
             <p>
-              You can also read our{" "}
-              <Link href="/guides/how-to-use-ptss-wheelchair-taxi-wa" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
-                Read our WA PTSS (formerly TUSS) guide
-              </Link>{" "}
-              or{" "}
+              For <strong>Perth Airport transfers</strong> (T1, T2, T3, and T4), a fixed quote includes passenger pickups, ample luggage stowage for up to 10 travellers, and airport ground transport access charges, allowing families, mining FIFO workers, and international wheelchair travellers to budget seamlessly. See our{" "}
               <Link href="/guides/how-to-book-a-wheelchair-taxi-perth" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
                 step-by-step wheelchair taxi booking guide
               </Link>{" "}
@@ -264,7 +260,7 @@ export default function FaresPage() {
           <div className="mt-8 p-6 bg-zinc-900 border border-amber-400/30 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
               <span className="text-white font-bold text-sm block">Ready for an immediate price check?</span>
-              <span className="text-zinc-400 text-xs">Send your pickup address and destination to enquire.</span>
+              <span className="text-zinc-400 text-xs">Send your pickup address and destination for a guaranteed quote.</span>
             </div>
             <Link
               href="/enquire"
@@ -355,36 +351,25 @@ export default function FaresPage() {
             Clear Answers
           </span>
           <h2 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
-            Fares &amp; Billing FAQs
+            Common Fare &amp; Payment Questions
           </h2>
         </div>
 
         <div className="space-y-4">
-          {fareFAQs.map((faq, idx) => (
-            <div key={idx} className="p-6 bg-zinc-950 border border-zinc-800 rounded-2xl">
-              <h3 className="text-sm sm:text-base font-bold text-white mb-2 flex items-start gap-2.5">
-                <HelpCircle className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
+          {fareFAQs.map((faq, i) => (
+            <div key={i} className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
+              <h3 className="font-bold text-white text-sm sm:text-base mb-2 flex items-start gap-2">
+                <HelpCircle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
                 <span>{faq.q}</span>
               </h3>
-              <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-normal pl-7">
+              <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-normal pl-6">
                 {faq.a}
               </p>
             </div>
           ))}
         </div>
-
-        <div className="mt-10 flex justify-center gap-4">
-          <a
-            href={SITE_CONFIG.whatsappUrl("Hi, can I please get a fare quote for a wheelchair/maxi taxi trip in Perth?")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba59] text-white font-black text-xs uppercase tracking-wider px-6 py-3.5 rounded-full transition-colors"
-          >
-            <WhatsAppIcon className="w-4 h-4" aria-hidden="true" />
-            <span>Ask Quote on WhatsApp</span>
-          </a>
-        </div>
       </section>
     </div>
   );
 }
+
