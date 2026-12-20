@@ -27,6 +27,110 @@ export function generateStaticParams() {
   }));
 }
 
+const NEAREST_SUBURBS: Record<string, { slug: string; name: string }[]> = {
+  girrawheen: [
+    { slug: "stirling", name: "Stirling" },
+    { slug: "morley", name: "Morley" },
+    { slug: "hillarys", name: "Hillarys" },
+  ],
+  joondalup: [
+    { slug: "hillarys", name: "Hillarys" },
+    { slug: "scarborough", name: "Scarborough" },
+    { slug: "stirling", name: "Stirling" },
+    { slug: "girrawheen", name: "Girrawheen" },
+  ],
+  fremantle: [
+    { slug: "cottesloe", name: "Cottesloe" },
+    { slug: "applecross", name: "Applecross" },
+    { slug: "nedlands", name: "Nedlands" },
+  ],
+  scarborough: [
+    { slug: "hillarys", name: "Hillarys" },
+    { slug: "stirling", name: "Stirling" },
+    { slug: "cottesloe", name: "Cottesloe" },
+  ],
+  nedlands: [
+    { slug: "subiaco", name: "Subiaco" },
+    { slug: "perth-cbd", name: "Perth CBD" },
+    { slug: "cottesloe", name: "Cottesloe" },
+  ],
+  "perth-cbd": [
+    { slug: "mount-lawley", name: "Mount Lawley" },
+    { slug: "subiaco", name: "Subiaco" },
+    { slug: "burswood", name: "Burswood" },
+  ],
+  "perth-airport": [
+    { slug: "belmont", name: "Belmont" },
+    { slug: "victoria-park", name: "Victoria Park" },
+    { slug: "midland", name: "Midland" },
+  ],
+  "swan-valley": [
+    { slug: "midland", name: "Midland" },
+    { slug: "morley", name: "Morley" },
+    { slug: "perth-hills", name: "Perth Hills" },
+  ],
+  "perth-hills": [
+    { slug: "midland", name: "Midland" },
+    { slug: "swan-valley", name: "Swan Valley" },
+    { slug: "perth-airport", name: "Perth Airport" },
+  ],
+  subiaco: [
+    { slug: "nedlands", name: "Nedlands" },
+    { slug: "perth-cbd", name: "Perth CBD" },
+    { slug: "mount-lawley", name: "Mount Lawley" },
+  ],
+  morley: [
+    { slug: "mount-lawley", name: "Mount Lawley" },
+    { slug: "girrawheen", name: "Girrawheen" },
+    { slug: "swan-valley", name: "Swan Valley" },
+  ],
+  midland: [
+    { slug: "swan-valley", name: "Swan Valley" },
+    { slug: "perth-hills", name: "Perth Hills" },
+    { slug: "perth-airport", name: "Perth Airport" },
+  ],
+  cottesloe: [
+    { slug: "nedlands", name: "Nedlands" },
+    { slug: "fremantle", name: "Fremantle" },
+    { slug: "scarborough", name: "Scarborough" },
+  ],
+  "victoria-park": [
+    { slug: "burswood", name: "Burswood" },
+    { slug: "perth-cbd", name: "Perth CBD" },
+    { slug: "belmont", name: "Belmont" },
+  ],
+  stirling: [
+    { slug: "girrawheen", name: "Girrawheen" },
+    { slug: "scarborough", name: "Scarborough" },
+    { slug: "hillarys", name: "Hillarys" },
+  ],
+  hillarys: [
+    { slug: "joondalup", name: "Joondalup" },
+    { slug: "scarborough", name: "Scarborough" },
+    { slug: "stirling", name: "Stirling" },
+  ],
+  "mount-lawley": [
+    { slug: "perth-cbd", name: "Perth CBD" },
+    { slug: "morley", name: "Morley" },
+    { slug: "subiaco", name: "Subiaco" },
+  ],
+  burswood: [
+    { slug: "victoria-park", name: "Victoria Park" },
+    { slug: "perth-cbd", name: "Perth CBD" },
+    { slug: "belmont", name: "Belmont" },
+  ],
+  belmont: [
+    { slug: "perth-airport", name: "Perth Airport" },
+    { slug: "burswood", name: "Burswood" },
+    { slug: "victoria-park", name: "Victoria Park" },
+  ],
+  applecross: [
+    { slug: "fremantle", name: "Fremantle" },
+    { slug: "nedlands", name: "Nedlands" },
+    { slug: "victoria-park", name: "Victoria Park" },
+  ],
+};
+
 type Props = {
   params: Promise<{ suburb: string }>;
 };
@@ -311,6 +415,58 @@ export default async function SuburbPage({ params }: Props) {
             </div>
           </div>
         </div>
+
+        {data.slug === "joondalup" && (
+          <div className="mt-8 p-8 bg-zinc-950 border border-zinc-800 rounded-3xl space-y-4">
+            <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight">
+              Wheelchair taxi to Joondalup Health Campus and Joondalup
+            </h2>
+            <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+              Situated approx 14 km from base, Joondalup is a major northern Perth destination for our{" "}
+              <Link href="/services/wheelchair-accessible-taxi" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                wheelchair accessible taxi service
+              </Link>{" "}
+              and{" "}
+              <Link href="/services/medical-ndis-transport" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                NDIS and medical appointment transport
+              </Link>
+              . We provide door-to-door pickups and drop-offs for hospital and clinic appointments at Joondalup Health Campus, as well as transfers to Joondalup train station, Lakeside Joondalup Shopping City, and ECU Joondalup.
+            </p>
+            <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+              Before booking your trip, you can review{" "}
+              <Link href="/fares" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                wheelchair taxi fares in Perth
+              </Link>{" "}
+              or read our{" "}
+              <Link href="/guides/how-to-use-ptss-wheelchair-taxi-wa" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+                WA PTSS wheelchair taxi guide
+              </Link>
+              .
+            </p>
+          </div>
+        )}
+
+        {(NEAREST_SUBURBS[data.slug] ?? []).length > 0 && (
+          <div className="mt-8 p-6 bg-zinc-950 border border-zinc-800 rounded-2xl">
+            <h2 className="text-base sm:text-lg font-black text-white uppercase tracking-tight mb-2">
+              Nearby areas we serve
+            </h2>
+            <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+              We also provide 24/7 wheelchair accessible taxi and maxi cab pickups in nearby suburbs including{" "}
+              {(NEAREST_SUBURBS[data.slug] ?? []).map((n, i, arr) => (
+                <span key={n.slug}>
+                  <Link
+                    href={`/locations/${n.slug}`}
+                    className="text-amber-400 underline underline-offset-4 hover:text-amber-300 font-semibold"
+                  >
+                    wheelchair taxi {n.name}
+                  </Link>
+                  {i < arr.length - 2 ? ", " : i === arr.length - 2 ? ", and " : "."}
+                </span>
+              ))}
+            </p>
+          </div>
+        )}
       </section>
     </div>
   );

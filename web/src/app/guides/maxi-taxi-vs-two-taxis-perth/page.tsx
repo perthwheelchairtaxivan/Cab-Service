@@ -171,6 +171,47 @@ export default function MaxiTaxiVsTwoTaxisPage() {
           </ul>
         </div>
 
+        <div>
+          <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
+            Luggage Space: The Hidden Trap of Standard Sedans
+          </h2>
+          <p className="mb-3">
+            Standard 4-door sedans have limited trunk capacities (typically 400 to 500 litres). When four adults travel to Perth Airport with four full-size 23 kg suitcases, two carry-on bags, and personal backpacks, standard car boots simply cannot close.
+          </p>
+          <p>
+            By contrast, a long-wheelbase <strong>10-seater maxi cab</strong> features a high roof and expansive rear cargo volume. It easily swallows large luggage, sports bags, prams, and folding mobility aids without forcing passengers to hold heavy bags on their laps.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
+            Group Coordination &amp; Event Transport
+          </h2>
+          <p className="mb-3">
+            Whether attending a wedding in the Swan Valley, catching a concert at Optus Stadium, or celebrating a family reunion, keeping your party together is invaluable:
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
+            <div className="p-4 bg-zinc-950 border border-zinc-800 rounded-xl">
+              <strong className="text-white block mb-1">Swan Valley Wine Charters</strong>
+              <span className="text-zinc-400 text-xs">
+                Arrive together at{" "}
+                <Link href="/locations/swan-valley" className="text-amber-400 underline underline-offset-4">Swan Valley wineries</Link>{" "}
+                without waiting for stragglers or coordinating designated drivers.
+              </span>
+            </div>
+            <div className="p-4 bg-zinc-950 border border-zinc-800 rounded-xl">
+              <strong className="text-white block mb-1">Perth Airport Family Departures</strong>
+              <span className="text-zinc-400 text-xs">
+                Book{" "}
+                <Link href="/services/airport-transfers" className="text-amber-400 underline underline-offset-4">Perth Airport group transfers</Link>{" "}
+                to{" "}
+                <Link href="/locations/perth-airport" className="text-amber-400 underline underline-offset-4">Perth Airport (T1–T4)</Link>{" "}
+                so parents, grandparents, and children travel in one cabin.
+              </span>
+            </div>
+          </div>
+        </div>
+
         <div className="p-6 bg-zinc-950 border border-amber-400/40 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
             <h3 className="text-base font-bold text-white uppercase">Need a 10-Seater Maxi Cab in Perth?</h3>

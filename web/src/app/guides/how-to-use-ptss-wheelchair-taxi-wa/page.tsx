@@ -8,17 +8,17 @@ import { SITE_URL, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "How to Use PTSS (Formerly TUSS) Wheelchair Taxi | WA",
+    absolute: "How to Use PTSS in a Wheelchair Taxi in WA | Step-by-Step Guide",
   },
   description:
-    "Learn how WA PTSS smartcards replaced paper TUSS vouchers (50% up to $25, 75% up to $35 wheelchair), interstate voucher rules, and how to book in Perth.",
+    "Step-by-step guide to using your PTSS card for wheelchair taxi trips in Perth and WA: who can use it, how to pay, and how to book an accessible van.",
   alternates: {
     canonical: `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa`,
   },
   openGraph: {
-    title: "How to Use PTSS (Formerly TUSS) Wheelchair Taxi | WA",
+    title: "How to Use PTSS in a Wheelchair Taxi in WA | Step-by-Step Guide",
     description:
-      "Learn how WA PTSS smartcards replaced paper TUSS vouchers (50% up to $25, 75% up to $35 wheelchair), interstate voucher rules, and how to book in Perth.",
+      "Step-by-step guide to using your PTSS card for wheelchair taxi trips in Perth and WA: who can use it, how to pay, and how to book an accessible van.",
     url: `${SITE_URL}/guides/how-to-use-ptss-wheelchair-taxi-wa`,
     type: "article",
     siteName: SITE_CONFIG.name,
@@ -177,11 +177,65 @@ export default function HowToUsePTSSPage() {
 
         <div>
           <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
-            How much is the WA PTSS subsidy?
+            What is PTSS?
           </h2>
           <p className="mb-3">
             The WA Department of Transport sets two subsidy tiers based on participant eligibility and vehicle type:
           </p>
+          <p>
+            Instead of carrying physical paper voucher booklets, members now use a secure PTSS chip/tap card that is processed through authorized point-of-sale payment terminals inside registered on-demand passenger transport vehicles. See our{" "}
+            <Link href="/fares" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              wheelchair taxi fares and PTSS pricing page
+            </Link>{" "}
+            for fare details.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
+            How to use a PTSS card in a wheelchair taxi
+          </h2>
+          <p className="mb-3">
+            Let us know when booking a{" "}
+            <Link href="/services/wheelchair-accessible-taxi" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              wheelchair accessible taxi
+            </Link>{" "}
+            for trips to{" "}
+            <Link href="/locations/nedlands" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              Nedlands hospitals
+            </Link>{" "}
+            or{" "}
+            <Link href="/locations/perth-cbd" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              Perth CBD
+            </Link>{" "}
+            that you will be travelling with a PTSS card, and carry your card with you on the trip. At your destination, tap or insert your PTSS card into the driver&apos;s approved terminal and pay the remaining co-payment by card, EFTPOS, or cash.
+          </p>
+          {/* TODO: verify exact PTSS card terminal workflow with driver/operator */}
+        </div>
+
+        <div>
+          <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
+            How to get a taxi subsidy voucher in WA
+          </h2>
+          <p className="mb-3">
+            Paper TUSS voucher booklets were retired on 1 October 2025 and replaced by the electronic PTSS smartcard. To apply for PTSS, check eligibility, or activate a replacement card, visit the official WA Department of Transport page at{" "}
+            <a
+              href="https://transport.wa.gov.au/ptss"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-amber-400 underline underline-offset-4 hover:text-amber-300"
+            >
+              transport.wa.gov.au/ptss
+            </a>
+            .
+          </p>
+          {/* TODO: verify any updated WA DoT application steps or links */}
+        </div>
+
+        <div>
+          <h2 className="text-xl sm:text-2xl font-black text-white uppercase tracking-tight mb-3">
+            Subsidy Tiers &amp; Regulated Caps
+          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-4">
             <div className="p-5 bg-zinc-950 border border-zinc-800 rounded-xl">
               <span className="text-emerald-400 font-bold uppercase text-xs block mb-1">

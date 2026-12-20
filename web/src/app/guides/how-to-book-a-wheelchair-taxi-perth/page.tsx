@@ -127,7 +127,19 @@ export default function HowToBookWheelchairTaxiPage() {
             <Link href="/services/wheelchair-accessible-taxi" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
               wheelchair accessible taxi in Perth WA
             </Link>{" "}
-            is straightforward. Perth Wheelchair Taxi Van operates 24/7 across Western Australia by phone, WhatsApp, or online enquiry.
+            or{" "}
+            <Link href="/services/medical-ndis-transport" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              NDIS medical transport
+            </Link>{" "}
+            is straightforward. Perth Wheelchair Taxi Van operates 24/7 across Western Australia, including{" "}
+            <Link href="/locations/joondalup" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              Joondalup
+            </Link>{" "}
+            and{" "}
+            <Link href="/locations/perth-cbd" className="text-amber-400 underline underline-offset-4 hover:text-amber-300">
+              Perth CBD
+            </Link>
+            , by phone, WhatsApp, or online enquiry.
           </p>
         </SlideUp>
       </header>
@@ -222,3 +234,4 @@ export default function HowToBookWheelchairTaxiPage() {
     </article>
   );
 }
+
